@@ -1,0 +1,400 @@
+state,district,Party,predicted_winner,predicted_winner_vote_share,confidence,model_type,Incumbent (Y/N),NOTES
+AK,0,DEM,"PELTOLA, MARY",50.34,0.5114,House_OLS_Mean_Coefs,N,Valid match-up
+AL,1,REP,"MOORE, FELIX BARRY",72.61,0.9721,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,2,DEM,"FIGURES, SHOMARI C.",50.02,0.5006,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,3,REP,"ROGERS, MICHAEL",87.01,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,4,REP,"ADERHOLT, ROBERT B. REP.",86.97,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,5,REP,"STRONG, DALE WHITNEY",86.28,0.9989,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,6,REP,"PALMER, GARY",65.71,0.908,House_OLS_Mean_Coefs,Y,Valid match-up
+AL,7,DEM,"SEWELL, TERRI A.",60.86,0.8209,House_OLS_Mean_Coefs,Y,Valid match-up
+AR,1,REP,"CRAWFORD, ERIC ALAN RICK",68.98,0.9458,House_OLS_Mean_Coefs,Y,Valid match-up
+AR,2,REP,"HILL, JAMES FRENCH",58.01,0.7509,House_OLS_Mean_Coefs,Y,Valid match-up
+AR,3,REP,"WOMACK, STEPHEN A THE HON",63.1,0.8661,House_OLS_Mean_Coefs,Y,Valid match-up
+AR,4,REP,"WESTERMAN, BRUCE",67.81,0.934,House_OLS_Mean_Coefs,Y,Valid match-up
+AZ,1,REP,"FEELY, THOMAS JAMES",52.15,0.572,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AZ,2,REP,"CRANE, ELI",54.9,0.6609,House_OLS_Mean_Coefs,Y,Valid match-up
+AZ,3,DEM,"ANSARI, YASSAMIN",51.42,0.5479,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+AZ,4,DEM,"STANTON, GREG",54.68,0.6537,House_OLS_Mean_Coefs,Y,Valid match-up
+AZ,5,REP,"KEENAN, DANIEL",58.86,0.7732,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AZ,6,DEM,"MENDOZA, JOANNA",53.56,0.6185,House_OLS_Mean_Coefs,N,Valid match-up
+AZ,7,DEM,"GRIJALVA, ADELITA",61.79,0.8408,House_OLS_Mean_Coefs,Y,Valid match-up
+AZ,8,REP,"HAMADEH, ABRAHAM",55.68,0.6844,House_OLS_Mean_Coefs,Y,Valid match-up
+AZ,9,REP,"GOSAR, PAUL DR.",61.43,0.8331,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,1,REP,"GALLAGHER, JAMES",59.36,0.7858,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,10,DEM,"DESAULNIER, MARK",63.36,0.8707,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,11,DEM,"WIENER, SCOTT",53.54,0.6176,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,13,REP,"KRUTTIVENTI, VIN",51.08,0.5364,House_OLS_Mean_Coefs,N,Valid match-up
+CA,14,DEM,"HERNANDEZ, MELISSA",64.04,0.8825,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,15,DEM,"MULLIN, KEVIN",68.12,0.9373,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,16,DEM,"LICCARDO, SAM T.",51.9,0.5639,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+CA,17,DEM,"KHANNA, ROHIT",67.75,0.9333,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,18,DEM,"LOFGREN, ZOE",62.38,0.8525,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,19,DEM,"PANETTA, JIMMY",66.14,0.9139,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,2,DEM,"HUFFMAN, JARED",67.37,0.9291,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,20,REP,"FONG, VINCE",86.97,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,21,DEM,"COSTA, JIM",53.2,0.6066,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,22,DEM,"VILLEGAS, RANDY",57.0,0.7231,House_OLS_Mean_Coefs,N,Valid match-up
+CA,23,REP,"OBERNOLTE, JAY",58.4,0.7612,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,24,DEM,"CARBAJAL, SALUD O.",60.68,0.8169,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,25,DEM,"RUIZ, RAUL DR.",55.51,0.6796,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,26,DEM,"IRWIN, JACQUI V",55.75,0.6866,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,27,DEM,"WHITESIDES, GEORGE",53.53,0.6173,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,28,DEM,"CHU, JUDY",62.39,0.8527,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,3,REP,"TUCKER, ROBB",52.18,0.573,House_OLS_Mean_Coefs,N,Valid match-up
+CA,30,DEM,"FRIEDMAN, LAURA",64.7,0.8932,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,31,DEM,"CISNEROS, GILBERT",58.37,0.7606,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+CA,32,DEM,"SHERMAN, BRAD",65.27,0.9018,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,33,DEM,"AGUILAR, PETE",59.56,0.7907,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,34,DEM,"GOMEZ, JIMMY",51.22,0.5411,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+CA,35,DEM,"TORRES, NORMA",57.67,0.7418,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,36,DEM,"LIEU, TED",65.36,0.9031,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,4,DEM,"JONES, ERIC",63.73,0.8773,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,40,DEM,"VARET, ESTHER KIM",50.34,0.5114,House_OLS_Mean_Coefs,N,Valid match-up
+CA,42,DEM,"GARCIA, ROBERT",64.91,0.8964,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,44,DEM,"BARRAGAN, NANETTE",67.16,0.9267,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,45,DEM,"TRAN, DEREK",51.18,0.5396,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,46,DEM,"CORREA, LOU",61.21,0.8285,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,47,DEM,"MIN, DAVE",53.26,0.6088,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,48,REP,"DESMOND, JIM",56.75,0.716,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,49,DEM,"LEVIN, MIKE",53.88,0.6286,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,5,REP,"MCCLINTOCK, THOMAS",59.22,0.7824,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,52,DEM,"VARGAS, JUAN C.",63.17,0.8674,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,6,DEM,"BABB TOMLINSON, LAUREN",57.84,0.7464,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,8,DEM,"GARAMENDI, JOHN",68.68,0.943,House_OLS_Mean_Coefs,Y,Valid match-up
+CA,9,DEM,"HARDER, JOSH",53.04,0.6014,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,1,DEM,"DEGETTE, DIANA L",72.33,0.9705,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,3,REP,"HURD, JEFFREY",52.61,0.5874,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,4,DEM,"LAUBACHER, EILEEN",50.89,0.5299,House_OLS_Mean_Coefs,N,Valid match-up
+CO,5,REP,"CRANK, JEFF",54.29,0.6416,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,6,DEM,"CROW, JASON",59.93,0.7995,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,7,DEM,"PETTERSEN, BRITTANY LOUISE",57.17,0.7278,House_OLS_Mean_Coefs,Y,Valid match-up
+CO,8,DEM,"RUTINEL, MANNY",59.29,0.7839,House_OLS_Mean_Coefs,N,Valid match-up
+CT,1,DEM,"BRONIN, LUKE",61.61,0.837,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CT,2,DEM,"COURTNEY, JOSEPH",57.1,0.7259,House_OLS_Mean_Coefs,Y,Valid match-up
+CT,3,DEM,"DELAURO, ROSA L",58.83,0.7725,House_OLS_Mean_Coefs,Y,Valid match-up
+CT,4,DEM,"HIMES, JIM",60.39,0.8103,House_OLS_Mean_Coefs,Y,Valid match-up
+CT,5,DEM,"HAYES, JAHANA",53.04,0.6014,House_OLS_Mean_Coefs,Y,Valid match-up
+DE,0,DEM,"MCBRIDE, SARAH ELIZABETH",58.23,0.7569,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,1,REP,"PATRONIS, JIMMY JR.",64.39,0.8882,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+FL,11,REP,"STRADA, JOE",59.64,0.7926,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,12,REP,"BILIRAKIS, GUS M",65.58,0.9062,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,13,REP,"PAULINA LUNA, ANNA",52.85,0.5952,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,14,DEM,"CASTOR, KATHY",50.73,0.5247,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,15,REP,"LEE, LAUREL",56.09,0.6969,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,16,REP,"GRUTERS, SYDNEY",57.4,0.7343,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,17,REP,"STEUBE, GREG",60.93,0.8224,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,18,REP,"FRANKLIN, SCOTT MR.",61.79,0.8406,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,19,REP,"OBERWEIS, JAMES MR.",62.54,0.8557,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,2,REP,"GROSS, KEITH",63.72,0.8771,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,20,DEM,"WASSERMAN SCHULTZ, DEBBIE",88.38,0.9994,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,21,REP,"MAST, BRIAN",59.93,0.7994,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,22,DEM,"DANDIYA, PIA",54.49,0.6481,House_OLS_Mean_Coefs,N,Open Seat Matchup
+FL,23,DEM,"FRANKEL, LOIS J.",53.69,0.6225,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,24,DEM,"JONES, SHEVRIN",63.45,0.8724,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,25,DEM,"LARKIN, OLIVER ADAMS",51.9,0.564,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,26,REP,"DIAZ-BALART, MARIO",66.07,0.9129,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,27,REP,"SALAZAR, MARIA ELVIRA",57.87,0.7471,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,28,REP,"GIMENEZ, CARLOS",61.11,0.8262,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,3,REP,"CAMMACK, KAT",59.71,0.7944,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,4,REP,"BEAN, AARON P.",55.89,0.6909,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,5,REP,"RUTHERFORD, JOHN",60.11,0.8038,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,6,REP,"FINE, RANDY",59.55,0.7903,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,7,REP,"MILLS, CORY",53.43,0.6143,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,8,REP,"HARIDOPOLOS, MIKE",59.27,0.7836,House_OLS_Mean_Coefs,Y,Valid match-up
+FL,9,DEM,"SOTO, DARREN",52.97,0.5993,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,1,REP,"CARTER, EARL LEROY",64.35,0.8877,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,10,REP,"COLLINS, MICHAEL A JR",62.21,0.8491,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,11,REP,"COWAN, JOHN",64.35,0.8875,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+GA,12,REP,"ALLEN, RICHARD W",58.41,0.7616,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,13,DEM,"CLARK, JASMINE",69.71,0.9523,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+GA,14,REP,"FULLER, CLAY",55.7,0.6851,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,2,DEM,"BISHOP, SANFORD",56.06,0.6959,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,3,REP,"JACK, BRIAN",62.8,0.8605,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,6,DEM,"MCBATH, LUCIA KAY MS.",69.49,0.9504,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,7,REP,"MCCORMICK, RICHARD DEAN DR.",61.77,0.8403,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,8,REP,"SCOTT, JAMES AUSTIN",64.51,0.8901,House_OLS_Mean_Coefs,Y,Valid match-up
+GA,9,REP,"COUVILLON, SAM",64.38,0.8881,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+HI,2,DEM,"TOKUDA, JILL NAOMI",64.98,0.8975,House_OLS_Mean_Coefs,Y,Valid match-up
+IA,1,DEM,"BOHANNAN, CHRISTINA",53.77,0.6252,House_OLS_Mean_Coefs,N,Valid match-up
+IA,2,REP,"ARENHOLZ, ASHLEY HINSON",53.31,0.6104,House_OLS_Mean_Coefs,Y,Valid match-up
+IA,3,DEM,"TRONE GARRIOTT, SARAH",50.08,0.5028,House_OLS_Mean_Coefs,N,Valid match-up
+IA,4,REP,"FEENSTRA, RANDALL",63.98,0.8815,House_OLS_Mean_Coefs,Y,Valid match-up
+ID,1,REP,"FULCHER, RUSSELL",67.64,0.9322,House_OLS_Mean_Coefs,Y,Valid match-up
+ID,2,REP,"SIMPSON, MICHAEL",62.71,0.8588,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,1,DEM,"JACKSON, JONATHAN",62.8,0.8605,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,11,DEM,"FOSTER, G. WILLIAM (BILL)",55.64,0.6834,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,12,REP,"BOST, MICHAEL",68.27,0.9389,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,13,DEM,"BUDZINSKI, NIKKI",57.87,0.7471,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,14,DEM,"UNDERWOOD, LAUREN",56.05,0.6957,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,15,REP,"MILLER, MARY",86.87,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,16,REP,"LAHOOD, DARIN MCKAY",87.55,0.9993,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,17,DEM,"SORENSEN, ERIC",54.72,0.655,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,2,DEM,"MILLER, DONNA",65.6,0.9065,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,3,DEM,"RAMIREZ, DELIA",64.15,0.8843,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,4,DEM,"GARCIA, JESUS",50.93,0.5314,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+IL,6,DEM,"CASTEN, SEAN",54.81,0.6578,House_OLS_Mean_Coefs,Y,Valid match-up
+IL,7,DEM,"CONYEARS-ERVIN, MELISSA",75.54,0.9846,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,8,DEM,"BEAN, MELISSA LUBURICH",59.49,0.789,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,9,DEM,"FINE, LAURA",65.87,0.9103,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IN,1,DEM,"MRVAN, FRANK J.",54.41,0.6455,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,2,REP,"YAKYM, RUDY C. III",63.3,0.8697,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,3,REP,"STUTZMAN, MARLIN A",63.36,0.8708,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+IN,4,REP,"BAIRD, JAMES R DR.",63.59,0.8749,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,5,REP,"SPARTZ, VICTORIA",57.44,0.7354,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,6,REP,"SHREVE, JEFFERSON",63.13,0.8666,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,8,REP,"MESSMER, MARK MR.",65.11,0.8994,House_OLS_Mean_Coefs,Y,Valid match-up
+IN,9,REP,"HOUCHIN, ERIN",62.87,0.8618,House_OLS_Mean_Coefs,Y,Valid match-up
+KS,1,REP,"MANN, TRACEY ROBERT",64.76,0.8941,House_OLS_Mean_Coefs,Y,Valid match-up
+KS,2,REP,"SCHMIDT, DEREK",57.5,0.737,House_OLS_Mean_Coefs,Y,Valid match-up
+KS,3,DEM,"DAVIDS, SHARICE",56.51,0.7091,House_OLS_Mean_Coefs,Y,Valid match-up
+KS,4,REP,"ESTES, RON",61.99,0.8447,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,1,REP,"COMER, JAMES",69.26,0.9484,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,2,REP,"GUTHRIE, S. BRETT BRETT HON.",68.85,0.9445,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,3,DEM,"MCGARVEY, MORGAN",60.37,0.8098,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,4,REP,"MASSIE, THOMAS H.",72.16,0.9695,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,5,REP,"ROGERS, HAROLD DALLAS",86.75,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+KY,6,REP,"BARR, GARLAND ANDY",66.67,0.9207,House_OLS_Mean_Coefs,Y,Valid match-up
+LA,1,REP,"SCALISE, STEVE MR",74.37,0.9804,House_OLS_Mean_Coefs,Y,Valid match-up
+LA,3,REP,"HIGGINS, CLAY CAPTAIN",68.57,0.9419,House_OLS_Mean_Coefs,Y,Valid match-up
+LA,4,REP,"JOHNSON, JAMES MICHAEL",92.52,0.9998,House_OLS_Mean_Coefs,Y,Valid match-up
+LA,5,REP,"ECHOLS, MICHAEL CHARLES",68.62,0.9424,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+LA,6,DEM,"GARCIA, LINDSAY",57.01,0.7233,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MA,1,DEM,"NEAL, RICHARD E",51.38,0.5465,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+MA,3,DEM,"TRAHAN, LORI",87.69,0.9993,House_OLS_Mean_Coefs,Y,Valid match-up
+MA,4,DEM,"AUCHINCLOSS, JAKE",87.74,0.9993,House_OLS_Mean_Coefs,Y,Valid match-up
+MA,6,DEM,"MOULTON, SETH",89.95,0.9996,House_OLS_Mean_Coefs,Y,Valid match-up
+MA,8,DEM,"LYNCH, STEPHEN",51.67,0.5561,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+MA,9,DEM,"KEATING, WILLIAM R",56.12,0.6976,House_OLS_Mean_Coefs,Y,Valid match-up
+MD,1,REP,"HARRIS, ANDREW P",58.75,0.7704,House_OLS_Mean_Coefs,Y,Valid match-up
+MD,2,DEM,"OLSZEWSKI, JOHN ANTHONY JR.",58.4,0.7612,House_OLS_Mean_Coefs,Y,Valid match-up
+MD,3,DEM,"ELFRETH, SARAH KELLY",59.58,0.7912,House_OLS_Mean_Coefs,Y,Valid match-up
+MD,5,DEM,"BOAFO, ADRIAN",70.9,0.9615,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MD,6,DEM,"TRONE, DAVID",65.95,0.9113,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MD,8,DEM,"RASKIN, JAMIE",74.3,0.9801,House_OLS_Mean_Coefs,Y,Valid match-up
+ME,1,DEM,"PINGREE, CHELLIE M",59.82,0.797,House_OLS_Mean_Coefs,Y,Valid match-up
+ME,2,DEM,"WOOD, JORDAN",54.24,0.64,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,1,REP,"DENOTTER, MATTHEW",59.17,0.781,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,10,REP,"LULGJURAJ, ROBERT",50.45,0.5151,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,11,DEM,"MOSS, JEREMY",58.83,0.7724,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,12,DEM,"TLAIB, RASHIDA",69.75,0.9526,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,13,DEM,"THANEDAR, SHRI",69.53,0.9507,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,2,REP,"MOOLENAAR, JOHN MR.",63.44,0.8722,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,3,DEM,"SCHOLTEN, HILLARY",54.51,0.6485,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,4,REP,"HUIZENGA, WILLIAM P",50.38,0.5127,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,5,REP,"WALBERG, TIMOTHY L REP",63.38,0.8711,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,7,DEM,"BRINK,, BRIDGET",52.04,0.5686,House_OLS_Mean_Coefs,N,Valid match-up
+MI,8,DEM,"MCDONALD RIVET, KRISTEN",54.12,0.6362,House_OLS_Mean_Coefs,Y,Valid match-up
+MI,9,REP,"MCCLAIN, LISA",66.67,0.9208,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,1,REP,"FINSTAD, BRAD",84.23,0.9981,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,2,DEM,"KLEIN, MATTHEW DAVID",57.53,0.7381,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MN,3,REP,"WITTROCK, QUENTIN",83.98,0.998,House_OLS_Mean_Coefs,N,Valid match-up
+MN,4,DEM,"MCCOLLUM, BETTY",64.34,0.8874,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,5,DEM,"OMAR, ILHAN",70.69,0.96,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,6,REP,"EMMER, THOMAS EARL JR.",89.68,0.9996,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,7,REP,"FISCHBACH, MICHELLE",86.55,0.999,House_OLS_Mean_Coefs,Y,Valid match-up
+MN,8,REP,"STAUBER, PETER ALLEN",86.81,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,2,REP,"WAGNER, ANN L.",55.36,0.6749,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,3,REP,"ONDER, ROBERT FOR JR.",60.51,0.813,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,4,REP,"ALFORD, MARK",67.19,0.927,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,5,DEM,"CLEAVER II, EMANUEL",59.71,0.7943,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,6,REP,"GRAVES, SAMUEL B. JR.",65.85,0.91,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,7,REP,"BURLISON, ERIC",67.72,0.933,House_OLS_Mean_Coefs,Y,Valid match-up
+MO,8,REP,"SMITH, JASON T",72.29,0.9703,House_OLS_Mean_Coefs,Y,Valid match-up
+MS,1,REP,"KELLY, JOHN TRENT",64.75,0.8939,House_OLS_Mean_Coefs,Y,Valid match-up
+MS,2,DEM,"THOMPSON, BENNIE G.",60.1,0.8034,House_OLS_Mean_Coefs,Y,Valid match-up
+MS,3,REP,"GUEST, MICHAEL PATRICK",86.41,0.999,House_OLS_Mean_Coefs,Y,Valid match-up
+MS,4,REP,"EZELL, WALTER MICHAEL",68.24,0.9386,House_OLS_Mean_Coefs,Y,Valid match-up
+MT,1,REP,"FLINT, AARON",53.42,0.614,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+MT,2,REP,"DOWNING, TROY",62.86,0.8616,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,1,DEM,"DAVIS, DON",50.75,0.5253,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,10,REP,"HARRIGAN, PAT",58.1,0.7533,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,11,REP,"SMITH, ADAM R.",53.73,0.6239,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NC,12,DEM,"ADAMS, ALMA SHEALEY",68.58,0.9419,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,13,REP,"KNOTT, BRAD",56.75,0.7161,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,14,REP,"MOORE, TIM",56.81,0.7176,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,2,DEM,"ROSS, DEBORAH",51.3,0.5436,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+NC,3,REP,"MURPHY, GREGORY FRANCIS DR.",86.5,0.999,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,4,DEM,"FOUSHEE, VALERIE",69.43,0.9499,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,5,REP,"FOXX, VIRGINIA ANN",57.36,0.7333,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,6,REP,"MCDOWELL, ADDISON",86.61,0.999,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,7,REP,"ROUZER, DAVID",57.17,0.728,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,8,REP,"HARRIS, MARK E",57.57,0.7391,House_OLS_Mean_Coefs,Y,Valid match-up
+NC,9,REP,"HUDSON, RICHARD L. JR.",56.63,0.7125,House_OLS_Mean_Coefs,Y,Valid match-up
+ND,0,REP,"FEDORCHAK, JULIE",86.92,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+NE,1,REP,"FLOOD, MIKE",57.77,0.7445,House_OLS_Mean_Coefs,Y,Valid match-up
+NE,2,DEM,"POWELL, DENISE",50.76,0.5256,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NE,3,REP,"SMITH, ADRIAN",73.34,0.9758,House_OLS_Mean_Coefs,Y,Valid match-up
+NH,1,DEM,"PAPPAS, CHRIS",53.71,0.6232,House_OLS_Mean_Coefs,Y,Valid match-up
+NH,2,DEM,"GOODLANDER, MAGGIE",53.62,0.6202,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,1,DEM,"NORCROSS, DONALD W",58.32,0.7591,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,10,DEM,"MCIVER, LAMONICA",71.34,0.9645,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,11,DEM,"WAY, TAHESHA",57.54,0.7382,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NJ,12,DEM,"HAMAWY, ADAM",61.87,0.8422,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+NJ,2,REP,"VAN DREW, JEFF MR",56.62,0.7122,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,3,DEM,"CONAWAY, HERB MD",54.61,0.6516,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,4,REP,"SMITH, CHRISTOPHER H",63.73,0.8772,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,5,DEM,"GOTTHEIMER, JOSH",61.88,0.8424,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,6,DEM,"PALLONE, FRANK JR",58.26,0.7576,House_OLS_Mean_Coefs,Y,Valid match-up
+NJ,7,DEM,"BENNETT, REBECCA",51.37,0.546,House_OLS_Mean_Coefs,N,Valid match-up
+NJ,8,DEM,"MENENDEZ, ROBERT J.",52.26,0.5757,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+NJ,9,DEM,"POU, NELIDA",53.07,0.6025,House_OLS_Mean_Coefs,Y,Valid match-up
+NM,1,DEM,"STANSBURY, MELANIE",56.34,0.7043,House_OLS_Mean_Coefs,Y,Valid match-up
+NM,2,DEM,"VASQUEZ, GABRIEL",51.63,0.5548,House_OLS_Mean_Coefs,Y,Valid match-up
+NM,3,DEM,"LEGER FERNANDEZ, TERESA",56.08,0.6965,House_OLS_Mean_Coefs,Y,Valid match-up
+NV,1,DEM,"TITUS, DINA",53.47,0.6155,House_OLS_Mean_Coefs,Y,Valid match-up
+NV,2,REP,"FLIPPO, DAVID",87.25,0.9992,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NV,3,DEM,"LEE, SUSIE",52.11,0.5708,House_OLS_Mean_Coefs,Y,Valid match-up
+NV,4,DEM,"HORSFORD, STEVEN ALEXZANDER",55.5,0.6792,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,1,REP,"NICK, LALOTA",53.24,0.608,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,10,DEM,"GOLDMAN, DANIEL",79.98,0.9944,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,11,REP,"MALLIOTAKIS, NICOLE",59.92,0.7993,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,12,DEM,"BORES, ALEXANDER",74.61,0.9813,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NY,14,DEM,"OCASIO-CORTEZ, ALEXANDRIA",74.31,0.9801,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,15,DEM,"TORRES, RITCHIE JOHN",55.15,0.6686,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+NY,17,DEM,"CHATZKY, PETER",58.77,0.7708,House_OLS_Mean_Coefs,N,Valid match-up
+NY,18,DEM,"RYAN, PATRICK",57.73,0.7435,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,19,DEM,"RILEY, JOSH",52.09,0.5701,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,2,REP,"GARBARINO, ANDREW",57.47,0.7363,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,20,DEM,"TONKO, PAUL DAVID",60.6,0.8151,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,21,REP,"CONSTANTINO, ANTHONY THOMAS",60.43,0.8112,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NY,22,DEM,"MANNION, JOHN W",55.8,0.6883,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,23,REP,"LANGWORTHY, NICK",60.06,0.8027,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,24,REP,"TENNEY, CLAUDIA",60.41,0.8108,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,25,DEM,"MORELLE, JOSEPH D",58.71,0.7692,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,3,REP,"LIPETRI, MIKE",52.82,0.5943,House_OLS_Mean_Coefs,N,Valid match-up
+NY,4,DEM,"GILLEN, LAURA",54.3,0.6419,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+NY,6,DEM,"MENG, GRACE",61.82,0.8413,House_OLS_Mean_Coefs,Y,Valid match-up
+NY,7,DEM,"VALDEZ, CLAIRE",52.21,0.5742,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NY,9,DEM,"CLARKE, YVETTE D",71.36,0.9646,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,1,DEM,"LANDSMAN, GREG",53.99,0.6321,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,10,REP,"TURNER, MICHAEL R REP.",55.26,0.6718,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,12,REP,"BALDERSON, WILLIAM TROY",64.35,0.8876,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,13,DEM,"SYKES, EMILIA",52.93,0.598,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,14,REP,"JOYCE, DAVID P.",60.73,0.818,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,15,REP,"CAREY, MIKE",55.11,0.6671,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,2,REP,"TAYLOR, DAVID",67.86,0.9346,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,4,REP,"JORDAN, JAMES D.",66.79,0.9223,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,5,REP,"LATTA, ROBERT EDWARD",63.68,0.8764,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,6,REP,"RULLI, MICHAEL",62.99,0.8641,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,7,REP,"MILLER, MAX",52.78,0.5931,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,8,REP,"DAVIDSON, WARREN",60.02,0.8016,House_OLS_Mean_Coefs,Y,Valid match-up
+OH,9,DEM,"KAPTUR, MARCY HON. M.C.",51.0,0.5338,House_OLS_Mean_Coefs,Y,Valid match-up
+OK,1,REP,"HERN, KEVIN",61.26,0.8296,House_OLS_Mean_Coefs,Y,Valid match-up
+OK,2,REP,"BRECHEEN, JOSH",70.43,0.958,House_OLS_Mean_Coefs,Y,Valid match-up
+OK,3,REP,"LUCAS, FRANK D.",86.86,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+OK,4,REP,"COLE, TOM",66.35,0.9166,House_OLS_Mean_Coefs,Y,Valid match-up
+OK,5,REP,"BICE, STEPHANIE",58.54,0.7649,House_OLS_Mean_Coefs,Y,Valid match-up
+OR,1,DEM,"BONAMICI, SUZANNE MS.",66.66,0.9206,House_OLS_Mean_Coefs,Y,Valid match-up
+OR,2,REP,"BENTZ, CLIFF",62.37,0.8524,House_OLS_Mean_Coefs,Y,Valid match-up
+OR,3,DEM,"DEXTER, MAXINE",51.4,0.5473,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+OR,4,DEM,"HOYLE, VALERIE",54.15,0.6372,House_OLS_Mean_Coefs,Y,Valid match-up
+OR,5,DEM,"BYNUM, JANELLE",53.45,0.6149,House_OLS_Mean_Coefs,Y,Valid match-up
+OR,6,DEM,"SALINAS, ANDREA",54.17,0.6378,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,1,REP,"FITZPATRICK, BRIAN",55.56,0.6809,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,10,DEM,"STELSON, JANELLE",56.15,0.6984,House_OLS_Mean_Coefs,N,Valid match-up
+PA,11,REP,"SMUCKER, LLOYD K.",60.52,0.8132,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,12,DEM,"LEE, SUMMER",56.29,0.7025,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,13,REP,"JOYCE, JOHN",68.83,0.9444,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,14,REP,"RESCHENTHALER, GUY MR.",64.26,0.8861,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,15,REP,"THOMPSON, GLENN MR.",66.85,0.9229,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,16,REP,"KELLY, GEORGE J JR",60.8,0.8196,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,17,DEM,"DELUZIO, CHRISTOPHER",55.05,0.6652,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,3,DEM,"STANFORD, ALA DR.",53.15,0.6051,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+PA,4,DEM,"DEAN, MADELEINE",58.36,0.7602,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,5,DEM,"SCANLON, MARY GAY",62.65,0.8577,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,6,DEM,"HOULAHAN, CHRISSY",56.11,0.6975,House_OLS_Mean_Coefs,Y,Valid match-up
+PA,7,DEM,"CROSSWELL, RYAN",51.93,0.5649,House_OLS_Mean_Coefs,N,Valid match-up
+PA,8,DEM,"COGNETTI, PAIGE",52.4,0.5805,House_OLS_Mean_Coefs,N,Valid match-up
+PA,9,REP,"MEUSER, DANIEL",65.89,0.9106,House_OLS_Mean_Coefs,Y,Valid match-up
+RI,1,DEM,"AMO, GABRIEL F",63.36,0.8708,House_OLS_Mean_Coefs,Y,Valid match-up
+RI,2,DEM,"MAGAZINER, SETH",55.05,0.6655,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,1,REP,"MCCOWN, SAM DR",55.31,0.6733,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+SC,2,REP,"WILSON, JOE THE HON.",57.88,0.7474,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,3,REP,"BIGGS, SHERI",67.87,0.9347,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,4,REP,"TIMMONS, WILLIAM R IV",59.9,0.7988,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,5,REP,"NORMAN, RALPH W. JR.",60.6,0.815,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,6,DEM,"CLYBURN, JAMES E",60.47,0.8121,House_OLS_Mean_Coefs,Y,Valid match-up
+SC,7,REP,"FRY, RUSSELL",61.75,0.8398,House_OLS_Mean_Coefs,Y,Valid match-up
+SD,0,REP,"JOHNSON, DUSTY",66.56,0.9193,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,1,REP,"HARSHBARGER, DIANA",72.43,0.9711,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,2,REP,"BURCHETT, TIM",65.19,0.9006,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,3,REP,"FLEISCHMANN, CHARLES J",65.06,0.8986,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,4,REP,"DESJARLAIS, SCOTT HON.",66.2,0.9146,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,5,REP,"OGLES, ANDY",56.29,0.7027,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,6,REP,"GARRETT, JOHNNY",64.44,0.889,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TN,7,REP,"VAN EPPS, MATTHEW ROBERT",57.09,0.7255,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,8,REP,"KUSTOFF, DAVID",68.07,0.9368,House_OLS_Mean_Coefs,Y,Valid match-up
+TN,9,DEM,"PEARSON, JUSTIN J.",67.51,0.9307,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,1,REP,"MORAN, NATHANIEL QUENTIN",87.16,0.9992,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,10,REP,"GOBER, CHRIS",63.28,0.8693,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,11,REP,"PFLUGER, AUGUST LEE II",87.64,0.9993,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,12,REP,"GOLDMAN, CRAIG",60.94,0.8227,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,13,REP,"JACKSON, RONNY LYNN",87.31,0.9992,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,14,REP,"WEBER, RANDY",64.29,0.8867,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,15,DEM,"PULIDO, BOBBY",50.22,0.5073,House_OLS_Mean_Coefs,N,Valid match-up
+TX,16,DEM,"ESCOBAR, VERONICA",58.46,0.763,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,17,REP,"SESSIONS, PETE",62.58,0.8563,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,18,DEM,"MENEFEE, CHRISTIAN",70.61,0.9594,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,19,REP,"SELL, TOM",87.82,0.9993,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,2,REP,"CRENSHAW, DANIEL",60.7,0.8172,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,20,DEM,"CASTRO, JOAQUIN",87.24,0.9992,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,21,REP,"TEIXEIRA, MARK CHARLES",62.21,0.8492,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,22,REP,"NEHLS, TROY",59.53,0.7899,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,23,REP,"GONZALES, ERNEST ANTHONY TONY II",60.46,0.812,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,24,REP,"VAN DUYNE, ELIZABETH ANN",58.75,0.7703,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,25,REP,"WILLIAMS, ROGER",86.96,0.9991,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,26,REP,"GILL, BRANDON",61.67,0.8382,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,27,REP,"CLOUD, MICHAEL",62.44,0.8537,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,28,DEM,"VILLARREAL, RICARDO",52.99,0.5998,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,3,REP,"SELF, KEITH ALAN",59.48,0.7887,House_OLS_Mean_Coefs,Y,Open Seat Matchup
+TX,30,DEM,"CROCKETT, JASMINE",89.2,0.9995,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,31,REP,"CARTER, JOHN R REP.",61.43,0.8332,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,32,DEM,"CORNWALLIS, ALEX",56.33,0.7038,House_OLS_Mean_Coefs,N,Open Seat Matchup
+TX,33,DEM,"ALLRED, COLIN",66.81,0.9225,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,34,DEM,"ROSAS, ETIENNE PH.D.",51.46,0.5493,House_OLS_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,35,DEM,"GARCIA, JOHNNY",63.18,0.8676,House_OLS_Mean_Coefs,N,Open Seat Matchup
+TX,36,REP,"BABIN, BRIAN",64.62,0.8919,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,37,DEM,"CASAR, GREG",70.15,0.9559,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,38,REP,"HUNT, WESLEY",61.9,0.8429,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,4,REP,"FALLON, PATRICK",64.02,0.8822,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,5,REP,"GOODEN, LANCE",61.14,0.8271,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,6,REP,"ELLZEY, JOHN KEVIN SR.",63.51,0.8734,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,7,DEM,"FLETCHER, ELIZABETH",59.63,0.7924,House_OLS_Mean_Coefs,Y,Valid match-up
+TX,8,REP,"STEINMANN, JESSICA HART",65.53,0.9056,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,9,DEM,"VIRTS, TERRY",82.78,0.9972,House_OLS_Mean_Coefs,N,Open Seat Matchup
+UT,1,REP,"OWEN, RILEY MONTGOMERY",57.97,0.7498,House_OLS_Mean_Coefs,N,Open Seat Matchup
+UT,2,REP,"MOORE, BLAKE",61.16,0.8274,House_OLS_Mean_Coefs,Y,Valid match-up
+UT,3,REP,"MALOY, CELESTE",63.31,0.8698,House_OLS_Mean_Coefs,Y,Valid match-up
+UT,4,REP,"OWENS, BURGESS",63.7,0.8767,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,1,DEM,"TAYLOR, SHANNON LEIGH",50.15,0.505,House_OLS_Mean_Coefs,N,Valid match-up
+VA,10,DEM,"SUBRAMANYAM, SUHAS",53.06,0.6021,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,11,DEM,"CONNOLLY, GERALD EDWARD",65.3,0.9021,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,2,DEM,"LURIA, ELAINE",50.99,0.5333,House_OLS_Mean_Coefs,N,Valid match-up
+VA,3,DEM,"SCOTT, ROBERT C",65.99,0.9118,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,4,DEM,"MCCLELLAN, JENNIFER",51.47,0.5495,House_OLS_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+VA,5,REP,"MCGUIRE, JOHN J. MR. III",54.97,0.6629,House_OLS_Mean_Coefs,N,Open Seat Matchup
+VA,6,REP,"CLINE, BENJAMIN LEE",60.71,0.8175,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,7,DEM,"VINDMAN, YEVGENY 'EUGENE'",55.13,0.6678,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,8,DEM,"BEYER, DONALD STERNOFF JR.",69.64,0.9517,House_OLS_Mean_Coefs,Y,Valid match-up
+VA,9,REP,"GRIFFITH, H MORGAN",67.4,0.9295,House_OLS_Mean_Coefs,Y,Valid match-up
+VT,0,DEM,"BALINT, REBECCA 'BECCA'",87.22,0.9992,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,1,DEM,"DELBENE, SUZAN K",62.56,0.8559,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,2,DEM,"LARSEN, RICK",62.16,0.8481,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,3,DEM,"GLUESENKAMP PEREZ, MARIE",50.67,0.5227,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,4,REP,"MCKINNEY, AMANDA",87.55,0.9993,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+WA,5,REP,"BAUMGARTNER, MICHAEL JAMES",57.87,0.7473,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,6,DEM,"RANDALL, EMILY",56.64,0.7129,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,7,DEM,"JAYAPAL, PRAMILA",77.12,0.9891,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,8,DEM,"SCHRIER, KIM DR.",54.82,0.6582,House_OLS_Mean_Coefs,Y,Valid match-up
+WA,9,DEM,"SMITH, D. ADAM",87.82,0.9993,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,1,REP,"STEIL, BRYAN GEORGE",56.17,0.6992,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,2,DEM,"POCAN, MARK",66.16,0.9142,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,3,DEM,"COOKE, REBECCA",57.31,0.7317,House_OLS_Mean_Coefs,N,Valid match-up
+WI,4,DEM,"MOORE, GWEN S",71.09,0.9628,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,5,REP,"FITZGERALD, SCOTT",61.4,0.8326,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,6,REP,"GROTHMAN, GLENN S.",58.92,0.7747,House_OLS_Mean_Coefs,Y,Valid match-up
+WI,7,REP,"ALFONSO, MICHAEL",61.97,0.8443,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+WI,8,REP,"WIED, TONY",56.06,0.6959,House_OLS_Mean_Coefs,Y,Valid match-up
+WV,1,REP,"MILLER, CAROL DEVINE",66.72,0.9213,House_OLS_Mean_Coefs,Y,Valid match-up
+WV,2,REP,"MOORE, RILEY",65.78,0.909,House_OLS_Mean_Coefs,Y,Valid match-up
+WY,0,REP,"FRIESS, STEPHEN",69.22,0.948,House_OLS_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary

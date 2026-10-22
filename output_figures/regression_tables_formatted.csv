@@ -1,0 +1,212 @@
+Year,N,Model,Variable,Coefficient,t_ratio,Std_Coefficient,R_squared
+1972,296,Model 1 (CV OLS - House),Intercept (a),20.7,,,0.49
+1972,296,Model 1 (CV OLS - House),CE,0.112,9.42,0.51,0.49
+1972,296,Model 1 (CV OLS - House),IE,-0.002,-0.14,-0.01,0.49
+1972,296,Model 1 (CV OLS - House),P,-0.47,-0.61,-0.03,0.49
+1972,296,Model 1 (CV OLS - House),CPS,0.299,6.94,0.33,0.49
+1974,319,Model 1 (CV OLS - House),Intercept (a),15.6,,,0.65
+1974,319,Model 1 (CV OLS - House),CE,0.121,10.45,0.48,0.65
+1974,319,Model 1 (CV OLS - House),IE,-0.028,-2.34,-0.11,0.65
+1974,319,Model 1 (CV OLS - House),P,9.78,11.19,0.42,0.65
+1974,319,Model 1 (CV OLS - House),CPS,0.351,7.75,0.28,0.65
+1972,296,Model 2 (IE OLS - House),Intercept (a),28.08,,,0.39
+1972,296,Model 2 (IE OLS - House),CE,0.522,10.33,0.54,0.39
+1972,296,Model 2 (IE OLS - House),P,3.31,0.87,0.04,0.39
+1972,296,Model 2 (IE OLS - House),CPS,0.224,1.05,0.06,0.39
+1972,296,Model 2 (IE OLS - House),IP,10.5,2.69,0.13,0.39
+1972,296,Model 2 (IE OLS - House),YRS,-0.789,-2.69,-0.15,0.39
+1972,296,Model 2 (IE OLS - House),PO,3.1,0.69,0.03,0.39
+1972,296,Model 2 (IE OLS - House),L,0.89,0.14,0.01,0.39
+1974,319,Model 2 (IE OLS - House),Intercept (a),14.11,,,0.47
+1974,319,Model 2 (IE OLS - House),CE,0.495,10.3,0.51,0.47
+1974,319,Model 2 (IE OLS - House),P,12.69,2.88,0.14,0.47
+1974,319,Model 2 (IE OLS - House),CPS,0.673,3.05,0.14,0.47
+1974,319,Model 2 (IE OLS - House),IP,0.1,0.02,0.0,0.47
+1974,319,Model 2 (IE OLS - House),YRS,-0.035,-0.11,-0.01,0.47
+1974,319,Model 2 (IE OLS - House),PO,6.79,1.45,0.07,0.47
+1974,319,Model 2 (IE OLS - House),L,-12.5,-2.0,-0.1,0.47
+1972,25,Model 3 (CV Semilog - Senate),Intercept (a),41.8,,,0.47
+1972,25,Model 3 (CV Semilog - Senate),lnCE,5.55,4.15,0.78,0.47
+1972,25,Model 3 (CV Semilog - Senate),lnIE,-4.81,-2.77,-0.49,0.47
+1972,25,Model 3 (CV Semilog - Senate),P,2.49,0.81,0.14,0.47
+1974,22,Model 3 (CV Semilog - Senate),Intercept (a),35.4,,,0.81
+1974,22,Model 3 (CV Semilog - Senate),lnCE,3.77,3.69,0.78,0.81
+1974,22,Model 3 (CV Semilog - Senate),lnIE,-1.39,-0.98,-0.2,0.81
+1974,22,Model 3 (CV Semilog - Senate),P,8.26,5.18,0.55,0.81
+1998,252,Model 1 (CV OLS - House),Intercept (a),7.501,2.62,,0.466
+1998,252,Model 1 (CV OLS - House),CE,0.001,0.76,0.038,0.466
+1998,252,Model 1 (CV OLS - House),IE,-0.002,-1.44,-0.072,0.466
+1998,252,Model 1 (CV OLS - House),P,-1.353,-0.73,-0.034,0.466
+1998,252,Model 1 (CV OLS - House),CPS,0.862,14.62,0.685,0.466
+1998,252,Model 2 (IE OLS - House),Intercept (a),409.723,2.63,,0.157
+1998,252,Model 2 (IE OLS - House),CE,0.328,6.41,0.38,0.157
+1998,252,Model 2 (IE OLS - House),P,77.164,1.02,0.06,0.157
+1998,252,Model 2 (IE OLS - House),CPS,3.302,1.34,0.08,0.157
+1998,252,Model 2 (IE OLS - House),IP,-5.067,-0.04,-0.003,0.157
+1998,252,Model 2 (IE OLS - House),YRS,12.164,1.67,0.11,0.157
+1998,29,Model 3 (CV Semilog - Senate),Intercept (a),-111.952,-2.88,,0.47
+1998,29,Model 3 (CV Semilog - Senate),lnCE,-0.58,-0.47,-0.116,0.47
+1998,29,Model 3 (CV Semilog - Senate),lnIE,10.533,3.14,0.769,0.47
+1998,29,Model 3 (CV Semilog - Senate),P,-1.224,-0.39,-0.057,0.47
+2000,277,Model 1 (CV OLS - House),Intercept (a),14.81,9.01,,0.638
+2000,277,Model 1 (CV OLS - House),CE,0.004,2.58,0.142,0.638
+2000,277,Model 1 (CV OLS - House),IE,-0.002,-1.51,-0.083,0.638
+2000,277,Model 1 (CV OLS - House),P,3.292,2.45,0.09,0.638
+2000,277,Model 1 (CV OLS - House),CPS,0.641,20.92,0.775,0.638
+2000,277,Model 2 (IE OLS - House),Intercept (a),531.177,4.79,,0.555
+2000,277,Model 2 (IE OLS - House),CE,0.875,17.64,0.741,0.555
+2000,277,Model 2 (IE OLS - House),P,-0.262,-0.0,-0.0,0.555
+2000,277,Model 2 (IE OLS - House),CPS,1.188,0.87,0.036,0.555
+2000,277,Model 2 (IE OLS - House),IP,24.482,0.23,0.01,0.555
+2000,277,Model 2 (IE OLS - House),YRS,0.957,0.17,0.008,0.555
+2000,28,Model 3 (CV Semilog - Senate),Intercept (a),-74.475,-0.86,,0.115
+2000,28,Model 3 (CV Semilog - Senate),lnCE,-2.774,-0.98,-0.268,0.115
+2000,28,Model 3 (CV Semilog - Senate),lnIE,10.629,1.44,0.402,0.115
+2000,28,Model 3 (CV Semilog - Senate),P,-12.303,-1.35,-0.267,0.115
+2002,28,Model 3 (CV Semilog - Senate),Intercept (a),394.203,2.91,,0.236
+2002,28,Model 3 (CV Semilog - Senate),lnCE,4.071,1.5,0.486,0.236
+2002,28,Model 3 (CV Semilog - Senate),lnIE,-26.062,-2.44,-0.826,0.236
+2002,28,Model 3 (CV Semilog - Senate),P,-15.349,-1.76,-0.342,0.236
+2004,287,Model 1 (CV OLS - House),Intercept (a),15.146,8.62,,0.624
+2004,287,Model 1 (CV OLS - House),CE,0.002,1.0,0.046,0.624
+2004,287,Model 1 (CV OLS - House),IE,-0.002,-1.38,-0.064,0.624
+2004,287,Model 1 (CV OLS - House),P,2.806,2.02,0.075,0.624
+2004,287,Model 1 (CV OLS - House),CPS,0.663,21.44,0.798,0.624
+2004,287,Model 2 (IE OLS - House),Intercept (a),583.862,4.59,,0.386
+2004,287,Model 2 (IE OLS - House),CE,0.892,12.64,0.611,0.386
+2004,287,Model 2 (IE OLS - House),P,163.292,2.3,0.109,0.386
+2004,287,Model 2 (IE OLS - House),CPS,2.835,1.78,0.085,0.386
+2004,287,Model 2 (IE OLS - House),IP,10.948,0.09,0.005,0.386
+2004,287,Model 2 (IE OLS - House),YRS,5.663,0.94,0.05,0.386
+2004,25,Model 3 (CV Semilog - Senate),Intercept (a),-42.41,-0.81,,0.269
+2004,25,Model 3 (CV Semilog - Senate),lnCE,2.464,1.48,0.374,0.269
+2004,25,Model 3 (CV Semilog - Senate),lnIE,2.982,0.72,0.182,0.269
+2004,25,Model 3 (CV Semilog - Senate),P,-0.377,-0.07,-0.014,0.269
+2006,319,Model 1 (CV OLS - House),Intercept (a),12.01,6.98,,0.581
+2006,319,Model 1 (CV OLS - House),CE,0.003,2.68,0.147,0.581
+2006,319,Model 1 (CV OLS - House),IE,-0.001,-1.08,-0.06,0.581
+2006,319,Model 1 (CV OLS - House),P,12.367,9.54,0.355,0.581
+2006,319,Model 1 (CV OLS - House),CPS,0.552,17.78,0.657,0.581
+2006,319,Model 2 (IE OLS - House),Intercept (a),660.574,4.94,,0.566
+2006,319,Model 2 (IE OLS - House),CE,0.915,19.46,0.741,0.566
+2006,319,Model 2 (IE OLS - House),P,186.07,2.37,0.09,0.566
+2006,319,Model 2 (IE OLS - House),CPS,-0.901,-0.48,-0.018,0.566
+2006,319,Model 2 (IE OLS - House),IP,160.315,1.32,0.055,0.566
+2006,319,Model 2 (IE OLS - House),YRS,5.389,0.92,0.039,0.566
+2006,30,Model 3 (CV Semilog - Senate),Intercept (a),47.931,1.3,,0.167
+2006,30,Model 3 (CV Semilog - Senate),lnCE,0.181,0.13,0.025,0.167
+2006,30,Model 3 (CV Semilog - Senate),lnIE,-0.926,-0.36,-0.074,0.167
+2006,30,Model 3 (CV Semilog - Senate),P,13.454,2.09,0.387,0.167
+2008,304,Model 1 (CV OLS - House),Intercept (a),12.314,6.75,,0.573
+2008,304,Model 1 (CV OLS - House),CE,-0.0,-0.39,-0.017,0.573
+2008,304,Model 1 (CV OLS - House),IE,0.001,1.17,0.051,0.573
+2008,304,Model 1 (CV OLS - House),P,0.312,0.22,0.009,0.573
+2008,304,Model 1 (CV OLS - House),CPS,0.699,19.06,0.748,0.573
+2008,304,Model 2 (IE OLS - House),Intercept (a),1136.898,7.23,,0.245
+2008,304,Model 2 (IE OLS - House),CE,0.391,8.93,0.459,0.245
+2008,304,Model 2 (IE OLS - House),P,59.529,0.65,0.033,0.245
+2008,304,Model 2 (IE OLS - House),CPS,4.438,1.85,0.097,0.245
+2008,304,Model 2 (IE OLS - House),IP,-204.472,-1.42,-0.081,0.245
+2008,304,Model 2 (IE OLS - House),YRS,4.266,0.62,0.036,0.245
+2008,28,Model 3 (CV Semilog - Senate),Intercept (a),-27.111,-0.85,,0.417
+2008,28,Model 3 (CV Semilog - Senate),lnCE,4.221,3.77,0.671,0.417
+2008,28,Model 3 (CV Semilog - Senate),lnIE,0.514,0.25,0.042,0.417
+2008,28,Model 3 (CV Semilog - Senate),P,-2.429,-0.55,-0.098,0.417
+2010,353,Model 1 (CV OLS - House),Intercept (a),23.045,15.31,,0.599
+2010,353,Model 1 (CV OLS - House),CE,0.001,2.08,0.088,0.599
+2010,353,Model 1 (CV OLS - House),IE,-0.0,-0.61,-0.025,0.599
+2010,353,Model 1 (CV OLS - House),P,-11.957,-8.85,-0.318,0.599
+2010,353,Model 1 (CV OLS - House),CPS,0.627,21.41,0.745,0.599
+2010,353,Model 2 (IE OLS - House),Intercept (a),1090.291,4.79,,0.314
+2010,353,Model 2 (IE OLS - House),CE,0.61,12.17,0.576,0.314
+2010,353,Model 2 (IE OLS - House),P,118.333,0.88,0.042,0.314
+2010,353,Model 2 (IE OLS - House),CPS,-2.99,-1.03,-0.047,0.314
+2010,353,Model 2 (IE OLS - House),IP,129.084,0.62,0.03,0.314
+2010,353,Model 2 (IE OLS - House),YRS,3.351,0.4,0.02,0.314
+2010,23,Model 3 (CV Semilog - Senate),Intercept (a),17.68,0.28,,0.335
+2010,23,Model 3 (CV Semilog - Senate),lnCE,1.993,1.16,0.407,0.335
+2010,23,Model 3 (CV Semilog - Senate),lnIE,-0.133,-0.03,-0.009,0.335
+2010,23,Model 3 (CV Semilog - Senate),P,-6.184,-1.23,-0.264,0.335
+2012,22,Model 3 (CV Semilog - Senate),Intercept (a),105.898,1.14,,0.051
+2012,22,Model 3 (CV Semilog - Senate),lnCE,-0.401,-0.15,-0.054,0.051
+2012,22,Model 3 (CV Semilog - Senate),lnIE,-3.441,-0.47,-0.163,0.051
+2012,22,Model 3 (CV Semilog - Senate),P,-4.557,-0.51,-0.117,0.051
+2014,316,Model 1 (CV OLS - House),Intercept (a),10.78,5.03,,0.673
+2014,316,Model 1 (CV OLS - House),CE,-0.0,-0.35,-0.013,0.673
+2014,316,Model 1 (CV OLS - House),IE,0.0,0.46,0.017,0.673
+2014,316,Model 1 (CV OLS - House),P,-7.068,-4.79,-0.156,0.673
+2014,316,Model 1 (CV OLS - House),CPS,0.877,24.42,0.803,0.673
+2014,316,Model 2 (IE OLS - House),Intercept (a),1839.282,6.57,,0.221
+2014,316,Model 2 (IE OLS - House),CE,0.426,8.86,0.447,0.221
+2014,316,Model 2 (IE OLS - House),P,160.942,1.11,0.056,0.221
+2014,316,Model 2 (IE OLS - House),CPS,-9.315,-2.66,-0.134,0.221
+2014,316,Model 2 (IE OLS - House),IP,-408.192,-1.72,-0.091,0.221
+2014,316,Model 2 (IE OLS - House),YRS,21.549,2.16,0.115,0.221
+2014,28,Model 3 (CV Semilog - Senate),Intercept (a),112.031,1.84,,0.458
+2014,28,Model 3 (CV Semilog - Senate),lnCE,5.854,2.91,0.72,0.458
+2014,28,Model 3 (CV Semilog - Senate),lnIE,-9.404,-1.86,-0.482,0.458
+2014,28,Model 3 (CV Semilog - Senate),P,-18.288,-3.21,-0.521,0.458
+2016,305,Model 1 (CV OLS - House),Intercept (a),11.986,6.32,,0.677
+2016,305,Model 1 (CV OLS - House),CE,-0.0,-0.04,-0.002,0.677
+2016,305,Model 1 (CV OLS - House),IE,0.0,0.68,0.025,0.677
+2016,305,Model 1 (CV OLS - House),P,3.539,2.35,0.081,0.677
+2016,305,Model 1 (CV OLS - House),CPS,0.722,24.93,0.831,0.677
+2016,306,Model 2 (IE OLS - House),Intercept (a),1729.819,5.3,,0.22
+2016,306,Model 2 (IE OLS - House),CE,0.471,8.81,0.465,0.22
+2016,306,Model 2 (IE OLS - House),P,-328.162,-1.71,-0.091,0.22
+2016,306,Model 2 (IE OLS - House),CPS,2.88,0.78,0.04,0.22
+2016,306,Model 2 (IE OLS - House),IP,-324.387,-1.16,-0.064,0.22
+2016,306,Model 2 (IE OLS - House),YRS,-3.946,-0.29,-0.016,0.22
+2016,29,Model 3 (CV Semilog - Senate),Intercept (a),104.509,1.12,,0.045
+2016,29,Model 3 (CV Semilog - Senate),lnCE,2.005,0.95,0.355,0.045
+2016,29,Model 3 (CV Semilog - Senate),lnIE,-5.215,-0.72,-0.264,0.045
+2016,29,Model 3 (CV Semilog - Senate),P,-6.228,-0.85,-0.184,0.045
+2018,321,Model 1 (CV OLS - House),Intercept (a),12.879,6.91,,0.626
+2018,321,Model 1 (CV OLS - House),CE,0.0,0.76,0.033,0.626
+2018,321,Model 1 (CV OLS - House),IE,-0.0,-0.73,-0.031,0.626
+2018,321,Model 1 (CV OLS - House),P,8.647,5.43,0.194,0.626
+2018,321,Model 1 (CV OLS - House),CPS,0.675,21.95,0.757,0.626
+2018,321,Model 2 (IE OLS - House),Intercept (a),2049.216,7.4,,0.365
+2018,321,Model 2 (IE OLS - House),CE,0.282,12.39,0.58,0.365
+2018,321,Model 2 (IE OLS - House),P,-2.021,-0.01,-0.001,0.365
+2018,321,Model 2 (IE OLS - House),CPS,1.511,0.43,0.019,0.365
+2018,321,Model 2 (IE OLS - House),IP,-759.457,-3.1,-0.155,0.365
+2018,321,Model 2 (IE OLS - House),YRS,9.072,0.72,0.036,0.365
+2018,30,Model 3 (CV Semilog - Senate),Intercept (a),-15.809,-0.15,,0.019
+2018,30,Model 3 (CV Semilog - Senate),lnCE,-1.331,-0.39,-0.125,0.019
+2018,30,Model 3 (CV Semilog - Senate),lnIE,5.407,0.63,0.205,0.019
+2018,30,Model 3 (CV Semilog - Senate),P,3.554,0.32,0.064,0.019
+2020,371,Model 1 (CV OLS - House),Intercept (a),13.223,9.95,,0.692
+2020,371,Model 1 (CV OLS - House),CE,-0.0,-1.35,-0.046,0.692
+2020,371,Model 1 (CV OLS - House),IE,0.0,1.11,0.038,0.692
+2020,371,Model 1 (CV OLS - House),P,-3.54,-3.09,-0.094,0.692
+2020,371,Model 1 (CV OLS - House),CPS,0.734,28.06,0.852,0.692
+2020,372,Model 2 (IE OLS - House),Intercept (a),1385.113,2.93,,0.282
+2020,372,Model 2 (IE OLS - House),CE,0.523,11.35,0.51,0.282
+2020,372,Model 2 (IE OLS - House),P,-370.919,-1.32,-0.061,0.282
+2020,372,Model 2 (IE OLS - House),CPS,9.953,1.54,0.072,0.282
+2020,372,Model 2 (IE OLS - House),IP,346.449,0.81,0.039,0.282
+2020,372,Model 2 (IE OLS - House),YRS,-33.335,-1.72,-0.083,0.282
+2020,30,Model 3 (CV Semilog - Senate),Intercept (a),29.73,1.0,,0.502
+2020,30,Model 3 (CV Semilog - Senate),lnCE,4.942,3.13,1.06,0.502
+2020,30,Model 3 (CV Semilog - Senate),lnIE,-3.519,-1.18,-0.379,0.502
+2020,30,Model 3 (CV Semilog - Senate),P,-12.325,-2.96,-0.491,0.502
+2022,26,Model 3 (CV Semilog - Senate),Intercept (a),87.821,1.7,,0.081
+2022,26,Model 3 (CV Semilog - Senate),lnCE,2.516,1.23,0.361,0.081
+2022,26,Model 3 (CV Semilog - Senate),lnIE,-4.552,-1.11,-0.328,0.081
+2022,26,Model 3 (CV Semilog - Senate),P,-4.671,-0.68,-0.14,0.081
+2024,335,Model 1 (CV OLS - House),Intercept (a),9.205,5.7,,0.71
+2024,335,Model 1 (CV OLS - House),CE,0.0,0.16,0.006,0.71
+2024,335,Model 1 (CV OLS - House),IE,0.0,0.08,0.003,0.71
+2024,335,Model 1 (CV OLS - House),P,0.255,0.23,0.007,0.71
+2024,335,Model 1 (CV OLS - House),CPS,0.806,27.88,0.842,0.71
+2024,335,Model 2 (IE OLS - House),Intercept (a),3143.716,5.87,,0.347
+2024,335,Model 2 (IE OLS - House),CE,0.414,12.32,0.577,0.347
+2024,335,Model 2 (IE OLS - House),P,-609.107,-2.14,-0.098,0.347
+2024,335,Model 2 (IE OLS - House),CPS,-0.764,-0.1,-0.005,0.347
+2024,335,Model 2 (IE OLS - House),IP,-189.713,-0.44,-0.021,0.347
+2024,335,Model 2 (IE OLS - House),YRS,-30.386,-1.63,-0.08,0.347
+2024,22,Model 3 (CV Semilog - Senate),Intercept (a),68.119,0.62,,0.089
+2024,22,Model 3 (CV Semilog - Senate),lnCE,0.629,0.14,0.075,0.089
+2024,22,Model 3 (CV Semilog - Senate),lnIE,-1.376,-0.13,-0.073,0.089
+2024,22,Model 3 (CV Semilog - Senate),P,-17.72,-1.3,-0.305,0.089
