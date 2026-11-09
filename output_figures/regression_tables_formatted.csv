@@ -63,6 +63,15 @@ Year,N,Model,Variable,Coefficient,t_ratio,Std_Coefficient,R_squared
 2000,28,Model 3 (CV Semilog - Senate),lnCE,-2.774,-0.98,-0.268,0.115
 2000,28,Model 3 (CV Semilog - Senate),lnIE,10.629,1.44,0.402,0.115
 2000,28,Model 3 (CV Semilog - Senate),P,-12.303,-1.35,-0.267,0.115
+2002,270,Model 1 (CV OLS - House),Intercept (a),40.764,14.49,,0.022
+2002,270,Model 1 (CV OLS - House),CE,0.001,0.5,0.035,0.022
+2002,270,Model 1 (CV OLS - House),IE,0.003,1.27,0.087,0.022
+2002,270,Model 1 (CV OLS - House),P,-4.998,-1.79,-0.109,0.022
+2002,270,Model 2 (IE OLS - House),Intercept (a),773.595,9.51,,0.24
+2002,270,Model 2 (IE OLS - House),CE,0.439,9.06,0.492,0.24
+2002,270,Model 2 (IE OLS - House),P,12.125,0.16,0.009,0.24
+2002,270,Model 2 (IE OLS - House),IP,-25.966,-0.25,-0.018,0.24
+2002,270,Model 2 (IE OLS - House),YRS,11.744,1.59,0.113,0.24
 2002,28,Model 3 (CV Semilog - Senate),Intercept (a),394.203,2.91,,0.236
 2002,28,Model 3 (CV Semilog - Senate),lnCE,4.071,1.5,0.486,0.236
 2002,28,Model 3 (CV Semilog - Senate),lnIE,-26.062,-2.44,-0.826,0.236
@@ -127,6 +136,15 @@ Year,N,Model,Variable,Coefficient,t_ratio,Std_Coefficient,R_squared
 2010,23,Model 3 (CV Semilog - Senate),lnCE,1.993,1.16,0.407,0.335
 2010,23,Model 3 (CV Semilog - Senate),lnIE,-0.133,-0.03,-0.009,0.335
 2010,23,Model 3 (CV Semilog - Senate),P,-6.184,-1.23,-0.264,0.335
+2012,349,Model 1 (CV OLS - House),Intercept (a),44.375,22.08,,0.002
+2012,349,Model 1 (CV OLS - House),CE,0.0,0.46,0.026,0.002
+2012,349,Model 1 (CV OLS - House),IE,-0.0,-0.64,-0.036,0.002
+2012,349,Model 1 (CV OLS - House),P,0.948,0.39,0.021,0.002
+2012,349,Model 2 (IE OLS - House),Intercept (a),1410.476,5.96,,0.092
+2012,349,Model 2 (IE OLS - House),CE,0.409,5.67,0.296,0.092
+2012,349,Model 2 (IE OLS - House),P,163.272,0.69,0.036,0.092
+2012,349,Model 2 (IE OLS - House),IP,-296.439,-1.0,-0.064,0.092
+2012,349,Model 2 (IE OLS - House),YRS,17.891,1.02,0.066,0.092
 2012,22,Model 3 (CV Semilog - Senate),Intercept (a),105.898,1.14,,0.051
 2012,22,Model 3 (CV Semilog - Senate),lnCE,-0.401,-0.15,-0.054,0.051
 2012,22,Model 3 (CV Semilog - Senate),lnIE,-3.441,-0.47,-0.163,0.051
@@ -191,6 +209,15 @@ Year,N,Model,Variable,Coefficient,t_ratio,Std_Coefficient,R_squared
 2020,30,Model 3 (CV Semilog - Senate),lnCE,4.942,3.13,1.06,0.502
 2020,30,Model 3 (CV Semilog - Senate),lnIE,-3.519,-1.18,-0.379,0.502
 2020,30,Model 3 (CV Semilog - Senate),P,-12.325,-2.96,-0.491,0.502
+2022,358,Model 1 (CV OLS - House),Intercept (a),48.969,28.25,,0.024
+2022,358,Model 1 (CV OLS - House),CE,0.001,2.23,0.122,0.024
+2022,358,Model 1 (CV OLS - House),IE,-0.0,-2.16,-0.117,0.024
+2022,358,Model 1 (CV OLS - House),P,-2.778,-1.23,-0.065,0.024
+2022,358,Model 2 (IE OLS - House),Intercept (a),3847.206,6.11,,0.073
+2022,358,Model 2 (IE OLS - House),CE,0.512,4.54,0.236,0.073
+2022,358,Model 2 (IE OLS - House),P,-785.783,-1.32,-0.068,0.073
+2022,358,Model 2 (IE OLS - House),IP,-308.964,-0.4,-0.024,0.073
+2022,358,Model 2 (IE OLS - House),YRS,-61.066,-1.46,-0.088,0.073
 2022,26,Model 3 (CV Semilog - Senate),Intercept (a),87.821,1.7,,0.081
 2022,26,Model 3 (CV Semilog - Senate),lnCE,2.516,1.23,0.361,0.081
 2022,26,Model 3 (CV Semilog - Senate),lnIE,-4.552,-1.11,-0.328,0.081

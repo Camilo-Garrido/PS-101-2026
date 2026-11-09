@@ -14,6 +14,7 @@ from pathlib import Path
 # =========================================================
 GENERAL_ELECTION_ONLY = True
 MIN_SPENDING_THRESHOLD = 100
+REDISTRICTING_YEARS = {2002, 2012, 2022}
 
 # Set to True to re-process historical files with P = 0.5 neutral encoding
 FORCE_RECALCULATE_HISTORICAL = False
@@ -29,6 +30,9 @@ os.makedirs(cache_dir, exist_ok=True)
 
 cache_df_all_path = os.path.join(cache_dir, 'cached_df_all_1998_2024.csv')
 cache_df_macro_path = os.path.join(cache_dir, 'cached_df_macro_1998_2024.csv')
+cache_df_macro_chamber_path = os.path.join(
+    cache_dir, 'cached_df_macro_chamber_1998_2024.csv'
+)
 
 NON_VOTING_DELEGATE_STATES = ['AS', 'GU', 'MP', 'PR', 'VI', 'DC']
 
@@ -229,7 +233,8 @@ def load_year_fec_data(year, base_dir, general_only=True):
     final_df = df_webl[[
         'cand_id', 'cand_name', 'cand_label', 'cand_pty_aff', 'cand_ici', 'office_type', 
         'race_id', 'ttl_receipts', 'ttl_disb', 'trans_to_auth', 'trans_from_auth', 
-        'pol_pty_contrib', 'other_pol_cmte_contrib', 'gen_election', 'prim_election'
+        'pol_pty_contrib', 'other_pol_cmte_contrib', 'gen_election', 'prim_election',
+        'cvg_end_dt'
     ]].copy()
 
     final_df = final_df.merge(ie_agg[['cand_id', 'S', 'O']], on='cand_id', how='left')
@@ -320,7 +325,7 @@ else:
         vote_col_s = 'candidatevotes' if 'candidatevotes' in hist_yr_s.columns else 'votes'
         hist_yr_dem_rep_s = hist_yr_s[hist_yr_s[party_col_s].astype(str).str.upper().isin(['DEMOCRAT', 'DEMOCRATIC', 'REPUBLICAN', 'DEM', 'REP'])].copy()
 
-        is_redistricting_yr = yr in [2002, 2012, 2022]
+        is_redistricting_yr = yr in REDISTRICTING_YEARS
         hist_prev_h = df_hist_house[df_hist_house['year'] == (yr - 2)].copy()
         prev_party_shares = {}
         
@@ -397,6 +402,27 @@ else:
     df_all.to_csv(cache_df_all_path, index=False)
     df_macro.to_csv(cache_df_macro_path, index=False)
     print("--> CHECKPOINT CREATED: Saved 1998-2024 processed data to cache directory.")
+
+if (
+    not FORCE_RECALCULATE_HISTORICAL
+    and os.path.exists(cache_df_macro_chamber_path)
+):
+    df_macro_chamber = pd.read_csv(cache_df_macro_chamber_path)
+else:
+    macro_chamber_data = []
+    for yr in range(1998, 2025, 2):
+        fec_yr_df = load_year_fec_data(
+            yr, BASE_DIR, general_only=GENERAL_ELECTION_ONLY
+        )
+        for chamber, office_type in [('House', 'House'), ('Senate', 'Senate')]:
+            chamber_stats = compute_macro_stats(
+                fec_yr_df[fec_yr_df['office_type'] == office_type], yr
+            )
+            if chamber_stats:
+                chamber_stats['chamber'] = chamber
+                macro_chamber_data.append(chamber_stats)
+    df_macro_chamber = pd.DataFrame(macro_chamber_data)
+    df_macro_chamber.to_csv(cache_df_macro_chamber_path, index=False)
 
 # =========================================================
 # RUN REGRESSIONS & GENERATE TABLES
@@ -488,13 +514,59 @@ csv_table_data.extend([
     {'Year': 1974, 'N': 22, 'Model': 'Model 3 (CV Semilog - Senate)', 'Variable': 'P', 'Coefficient': 8.26, 't_ratio': 5.18, 'Std_Coefficient': .55, 'R_squared': .81},
 ])
 
+def add_jacobson_confidence_intervals(coefficient_rows, model_name, predictor_count):
+    """Approximate 95% standardized-coefficient CIs from Jacobson's rounded tables."""
+    for coefficient in coefficient_rows:
+        if coefficient['year'] >= 1998:
+            continue
+        table_row = next(
+            row for row in csv_table_data
+            if row['Year'] == coefficient['year']
+            and row['Model'] == model_name
+            and row['Variable'] == coefficient['variable']
+        )
+        degrees_freedom = table_row['N'] - predictor_count - 1
+        critical_value = stats.t.ppf(0.975, degrees_freedom)
+        std_coef = coefficient['std_coef']
+        t_ratio = table_row['t_ratio']
+
+        if std_coef == 0:
+            rounding_bound = 0.005
+            min_abs_t = max(abs(t_ratio) - 0.005, 0.005)
+            margin = (
+                critical_value * rounding_bound / min_abs_t
+                + rounding_bound
+            )
+        else:
+            margin = critical_value * abs(std_coef / t_ratio)
+
+        coefficient['std_ci_lower'] = std_coef - margin
+        coefficient['std_ci_upper'] = std_coef + margin
+
+
+add_jacobson_confidence_intervals(
+    model1_res, 'Model 1 (CV OLS - House)', predictor_count=4
+)
+add_jacobson_confidence_intervals(
+    model2_res, 'Model 2 (IE OLS - House)', predictor_count=7
+)
+add_jacobson_confidence_intervals(
+    model3_res, 'Model 3 (CV Semilog - Senate)', predictor_count=3
+)
 
 # --- MODERN DATA REGRESSION LOOP ---
 for y in reg_years:
     # Model 1: CV OLS (HOUSE ONLY)
-    sub = df_all[(df_all['year'] == y) & (df_all['chamber'] == 'H')].dropna(subset=['CV', 'CE', 'IE', 'P', 'CPS']).copy()
+    model1_variables = ['CE', 'IE', 'P']
+    if y not in REDISTRICTING_YEARS:
+        model1_variables.append('CPS')
+    sub = df_all[(df_all['year'] == y) & (df_all['chamber'] == 'H')].dropna(
+        subset=['CV', *model1_variables]
+    ).copy()
     if len(sub) > 20:
-        m1 = smf.ols("CV ~ CE + IE + P + CPS", data=sub).fit()
+        m1 = smf.ols(
+            f"CV ~ {' + '.join(model1_variables)}", data=sub
+        ).fit()
         rmses_m1.append(np.sqrt(m1.mse_resid))
         
         m1_dict = m1.params.to_dict()
@@ -508,7 +580,7 @@ for y in reg_years:
             'Std_Coefficient': np.nan, 'R_squared': round(m1.rsquared, 3)
         })
         
-        for var in ['CE', 'IE', 'P', 'CPS']:
+        for var in model1_variables:
             std_coef = m1.params[var] * (sub[var].std() / sub['CV'].std())
             model1_res.append({
                 'year': y, 'variable': var, 'std_coef': std_coef, 
@@ -523,16 +595,23 @@ for y in reg_years:
             })
 
     # Model 2: IE OLS (HOUSE ONLY)
-    sub2 = df_all[(df_all['year'] == y) & (df_all['chamber'] == 'H')].dropna(subset=['IE', 'CE', 'P', 'CPS', 'IP', 'YRS']).copy()
+    model2_variables = ['CE', 'P', 'IP', 'YRS']
+    if y not in REDISTRICTING_YEARS:
+        model2_variables.insert(2, 'CPS')
+    sub2 = df_all[(df_all['year'] == y) & (df_all['chamber'] == 'H')].dropna(
+        subset=['IE', *model2_variables]
+    ).copy()
     if len(sub2) > 20:
-        m2 = smf.ols("IE ~ CE + P + CPS + IP + YRS", data=sub2).fit()
+        m2 = smf.ols(
+            f"IE ~ {' + '.join(model2_variables)}", data=sub2
+        ).fit()
         csv_table_data.append({
             'Year': y, 'N': len(sub2), 'Model': 'Model 2 (IE OLS - House)', 'Variable': 'Intercept (a)',
             'Coefficient': round(m2.params['Intercept'], 3),
             't_ratio': round(m2.tvalues['Intercept'], 2),
             'Std_Coefficient': np.nan, 'R_squared': round(m2.rsquared, 3)
         })
-        for var in ['CE', 'P', 'CPS', 'IP', 'YRS']:
+        for var in model2_variables:
             std_c = m2.params[var] * (sub2[var].std() / sub2['IE'].std())
             model2_res.append({
                 'year': y, 'variable': var, 'std_coef': std_c, 
@@ -601,24 +680,56 @@ def plot_model_time_series(df_res, model_title, filename, vars_to_plot):
         
         # Plot 1970s Jacobson Reference Data
         if hist_mask.any():
-            ax.plot(vdf[hist_mask]['year'], vdf[hist_mask]['std_coef'], marker='s', color='#ff7f0e', linestyle='-', linewidth=2, label="Jacobson ('72-'74)")
+            reference_df = vdf.loc[hist_mask]
+            ax.errorbar(
+                reference_df['year'],
+                reference_df['std_coef'],
+                yerr=np.vstack((
+                    reference_df['std_coef'] - reference_df['std_ci_lower'],
+                    reference_df['std_ci_upper'] - reference_df['std_coef'],
+                )),
+                fmt='D',
+                color='#ff7f0e',
+                ecolor='#ff7f0e',
+                capsize=3,
+                linestyle='None',
+                label="Jacobson ('72-'74)"
+            )
             
-        # Plot 1998+ FEC Data
+        # Plot each FEC coefficient and its year-specific 95% confidence interval.
         if mod_mask.any():
-            ax.plot(vdf[mod_mask]['year'], vdf[mod_mask]['std_coef'], marker='o', color='#1f77b4', linestyle='-', linewidth=2, label='F.E.C. (1998-Present)')
-            ax.fill_between(vdf[mod_mask]['year'], vdf[mod_mask]['std_ci_lower'], vdf[mod_mask]['std_ci_upper'], color='#1f77b4', alpha=0.2, label='95% CI')
-        
-        # Draw a dashed line across the chronological gap
-        if hist_mask.any() and mod_mask.any():
-            gap_years = [vdf[hist_mask]['year'].max(), vdf[mod_mask]['year'].min()]
-            gap_coefs = [vdf[hist_mask]['std_coef'].iloc[-1], vdf[mod_mask]['std_coef'].iloc[0]]
-            ax.plot(gap_years, gap_coefs, color='gray', linestyle='--', linewidth=1.5, alpha=0.7)
+            fec_df = vdf.loc[mod_mask]
+            for is_redistricting, year_df in (
+                (False, fec_df[~fec_df['year'].isin(REDISTRICTING_YEARS)]),
+                (True, fec_df[fec_df['year'].isin(REDISTRICTING_YEARS)]),
+            ):
+                if year_df.empty:
+                    continue
+                ax.errorbar(
+                    year_df['year'],
+                    year_df['std_coef'],
+                    yerr=np.vstack((
+                        year_df['std_coef'] - year_df['std_ci_lower'],
+                        year_df['std_ci_upper'] - year_df['std_coef'],
+                    )),
+                    fmt='o',
+                    color='#1f77b4',
+                    ecolor='#1f77b4',
+                    capsize=3,
+                    linestyle='None',
+                    alpha=0.35 if is_redistricting else 1.0,
+                    label=(
+                        'Redistricting year (CPS omitted)'
+                        if is_redistricting
+                        else 'F.E.C. estimate (95% CI)'
+                    ),
+                )
 
         ax.axhline(0, color='red', linestyle='--', alpha=0.7)
         ax.set_title(f'Effect of {var} Over Time (Standardized)')
         ax.set_ylabel('Std. Coefficient (\u03B2)')
         ax.grid(True, linestyle=':', alpha=0.6)
-        ax.legend(loc='upper right')
+        ax.legend(loc='lower right')
         ax.set_ylim(-1, 1)
         if (df_macro['year'] > 2024).any():
             ax.axvline(2024, color='black', linestyle='--', alpha=0.5)
@@ -634,7 +745,7 @@ plot_model_time_series(pd.DataFrame(model1_res), "House Challenger Vote Share (C
 plot_model_time_series(pd.DataFrame(model2_res), "House Incumbent Expenditure (IE) OLS Standardized Coefficients", "model2_standardized.png", ['CE', 'P', 'CPS', 'IP', 'YRS'])
 plot_model_time_series(pd.DataFrame(model3_res), "Senate Challenger Vote Share (CV) Semilog Standardized Coefficients", "model3_standardized_senate.png", ['lnCE', 'lnIE', 'P'])
 
-def plot_macro_trends(df_macro):
+def plot_macro_trends(df_macro, title_scope='Congressional', filename_prefix='macro_'):
     
     def plot_trend(ax_or_plt, x, y, color, label, marker='o', linestyle='-', alpha=1.0, linewidth=1.5):
         hist_mask = x <= 2024
@@ -654,16 +765,17 @@ def plot_macro_trends(df_macro):
     if (df_macro['year'] > 2024).any():
         plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
         plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
-        plt.title('Percentage of Incumbents by Party (1998-2026)')
+        plt.title(f'Percentage of {title_scope} Incumbents by Party (1998-2026)', fontweight='bold')
     else:
-        plt.title('Percentage of Incumbents by Party (1998-2024)')
-        
+        plt.title(f'Percentage of {title_scope} Incumbents by Party (1998-2024)', fontweight='bold')
+
+    plt.gca().yaxis.set_major_locator(plt.MultipleLocator(10))
     plt.ylabel('Percentage (%)')
     plt.ylim(0, 100)
     plt.xlabel('Election Year')
     plt.legend(loc='upper left')
     plt.grid(True, linestyle=':', alpha=0.6)
-    plt.savefig(os.path.join(output_fig_dir, 'macro_incumbents_by_party.png'), dpi=300, bbox_inches='tight')
+    plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}incumbents_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
     # Figure 2: Incumbents vs Challengers Spline
@@ -671,7 +783,7 @@ def plot_macro_trends(df_macro):
     total_ici = df_macro['inc_exp'] + df_macro['chal_exp']
     plot_trend(plt, df_macro['year'], (df_macro['inc_exp'] / total_ici) * 100, 'purple', 'Incumbents')
     plot_trend(plt, df_macro['year'], (df_macro['chal_exp'] / total_ici) * 100, 'orange', 'Challengers')
-    plt.title('Share of Total Campaign Expenditures: Incumbents vs Challengers')
+    plt.title(f'Share of {title_scope} Campaign Expenditures: Incumbents vs Challengers', fontweight='bold')
     plt.ylabel('Share of Expenditure (%)')
     plt.ylim(0, 100)
     plt.xlabel('Election Year')
@@ -680,7 +792,7 @@ def plot_macro_trends(df_macro):
     if (df_macro['year'] > 2024).any():
             plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
             plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
-    plt.savefig(os.path.join(output_fig_dir, 'macro_expenditure_inc_vs_chal.png'), dpi=300, bbox_inches='tight')
+    plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}expenditure_inc_vs_chal.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
     # Figure 3: Expenditures by Party
@@ -689,7 +801,7 @@ def plot_macro_trends(df_macro):
     plot_trend(plt, df_macro['year'], (df_macro['dem_exp'] / total_party) * 100, 'blue', 'Democrats')
     plot_trend(plt, df_macro['year'], (df_macro['rep_exp'] / total_party) * 100, 'red', 'Republicans')
     plot_trend(plt, df_macro['year'], (df_macro['ind_exp'] / total_party) * 100, 'green', 'Other')
-    plt.title('Share of Total Campaign Expenditures by Party')
+    plt.title(f'Share of {title_scope} Campaign Expenditures by Party', fontweight='bold')
     plt.ylabel('Share of Expenditure (%)')
     plt.ylim(0, 100)
     plt.xlabel('Election Year')
@@ -698,7 +810,7 @@ def plot_macro_trends(df_macro):
     if (df_macro['year'] > 2024).any():
             plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
             plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
-    plt.savefig(os.path.join(output_fig_dir, 'macro_expenditure_by_party.png'), dpi=300, bbox_inches='tight')
+    plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}expenditure_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
     # Figure 4: Subplots for Spend Breakdown
@@ -711,7 +823,7 @@ def plot_macro_trends(df_macro):
         plot_trend(ax, df_macro['year'], (df_macro[dir_col]/tot)*100, color, 'Direct Spending', marker='o', linestyle='-')
         plot_trend(ax, df_macro['year'], (df_macro[com_col]/tot)*100, color, 'Committee Transfers', marker='s', linestyle='--', alpha=0.7)
         plot_trend(ax, df_macro['year'], (df_macro[ind_col]/tot)*100, 'black', 'Independent Expenditures', marker='^', linestyle=':')
-        ax.set_title(f'{title}: Spending Type Breakdown')
+        ax.set_title(f'{title}: Spending Type Breakdown', fontweight='bold')
         ax.set_ylabel('% of Total Party Spend')
         ax.grid(True, linestyle=':', alpha=0.6)
         ax.legend()
@@ -722,7 +834,7 @@ def plot_macro_trends(df_macro):
     
     plt.xlabel('Election Year')
     plt.tight_layout()
-    plt.savefig(os.path.join(output_fig_dir, 'macro_spend_types_by_party.png'), dpi=300, bbox_inches='tight')
+    plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}spend_types_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
     # Figure 5: Absolute Expenditures by Party
@@ -730,7 +842,7 @@ def plot_macro_trends(df_macro):
     plot_trend(plt, df_macro['year'], df_macro['dem_exp'] / 1e6, 'blue', 'Democrats', linewidth=2.0)
     plot_trend(plt, df_macro['year'], df_macro['rep_exp'] / 1e6, 'red', 'Republicans', linewidth=2.0)
     plot_trend(plt, df_macro['year'], df_macro['ind_exp'] / 1e6, 'green', 'Other', linewidth=2.0)
-    plt.title('Total Campaign Expenditures by Party')
+    plt.title(f'Total {title_scope} Campaign Expenditures by Party', fontweight='bold')
     plt.ylabel('Total Expenditure (Millions of USD)')
     plt.xlabel('Election Year')
     ax = plt.gca()
@@ -742,7 +854,7 @@ def plot_macro_trends(df_macro):
         
     plt.legend()
     plt.grid(True, linestyle=':', alpha=0.6)
-    plt.savefig(os.path.join(output_fig_dir, 'macro_total_expenditure_absolute_by_party.png'), dpi=300, bbox_inches='tight')
+    plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}total_expenditure_absolute_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
 # =========================================================
@@ -813,10 +925,220 @@ def generate_ecosystem_expenditure_plots(df, year_label, output_dir):
     for i, total in enumerate(totals):
         plt.text(p_indices[i], total + (max(totals) * 0.02), f"${total/1e9:,.2f}B" if total >= 1e9 else f"${total/1e6:,.1f}M", ha='center', va='bottom', fontweight='bold', fontsize=10)
 
+    plt.ylim(0, max(totals) * 1.15)
     plt.tight_layout()
     plt.savefig(os.path.join(output_dir, f'party_total_expenditures_itemized_{year_label}.png'), dpi=300, bbox_inches='tight')
     plt.close()
     print(f"--> Saved ecosystem figures for {year_label}")
+
+
+def generate_2026_spending_timeline_plots(candidate_summary, output_dir):
+    """Plot cumulative report snapshots and dated independent expenditures."""
+    candidate_required = {
+        'cand_id',
+        'cand_pty_aff',
+        'cvg_end_dt',
+        'candidate_raised_spending',
+        'party_committee_spending_total',
+    }
+    missing_candidate = candidate_required.difference(candidate_summary.columns)
+    if missing_candidate:
+        raise ValueError(
+            "2026 candidate summary is missing timeline fields: "
+            + ", ".join(sorted(missing_candidate))
+        )
+
+    party_map = {
+        'DEM': 'Democrats',
+        'DEMOCRATIC': 'Democrats',
+        'DEMOCRATIC PARTY': 'Democrats',
+        'DFL': 'Democrats',
+        'REP': 'Republicans',
+        'REPUBLICAN': 'Republicans',
+        'REPUBLICAN PARTY': 'Republicans',
+        'GOP': 'Republicans',
+    }
+    party_summaries = candidate_summary.copy()
+    party_summaries['party_group'] = (
+        party_summaries['cand_pty_aff'].astype(str).str.strip().str.upper()
+        .map(party_map)
+    )
+    party_summaries['report_end_date'] = pd.to_datetime(
+        party_summaries['cvg_end_dt'], format='%m/%d/%Y', errors='coerce'
+    )
+    party_summaries = party_summaries.dropna(
+        subset=['party_group', 'report_end_date']
+    ).copy()
+    party_summaries = (
+        party_summaries.sort_values('report_end_date')
+        .drop_duplicates('cand_id', keep='last')
+    )
+    party_summaries['report_month'] = (
+        party_summaries['report_end_date'].dt.to_period('M')
+    )
+
+    ie_path = (
+        BASE_DIR / 'independent_expenditures'
+        / 'independent_expenditure_2026.csv'
+    )
+    if not ie_path.exists():
+        raise FileNotFoundError(
+            f"Cannot create dated indirect-spending series; missing {ie_path}"
+        )
+    ie_data = pd.read_csv(ie_path, low_memory=False)
+    required_ie_fields = {
+        'spe_id', 'cand_id', 'cand_pty_aff', 'can_office', 'can_office_state',
+        'exp_amo', 'sup_opp', 'dissem_dt',
+    }
+    missing_ie = required_ie_fields.difference(ie_data.columns)
+    if missing_ie:
+        raise ValueError(
+            "2026 independent expenditure file is missing timeline fields: "
+            + ", ".join(sorted(missing_ie))
+        )
+    ie_data = ie_data.drop_duplicates(
+        subset=['spe_id', 'cand_id', 'dissem_dt', 'exp_amo'],
+        keep='last',
+    )
+    ie_data['dissem_date'] = pd.to_datetime(
+        ie_data['dissem_dt'], format='%d-%b-%y', errors='coerce'
+    )
+    ie_data['exp_amo'] = pd.to_numeric(ie_data['exp_amo'], errors='coerce')
+    ie_data['target_party'] = (
+        ie_data['cand_pty_aff'].astype(str).str.strip().str.upper()
+        .map(party_map)
+    )
+    ie_data['support_opposition'] = (
+        ie_data['sup_opp'].astype(str).str.strip().str.upper()
+    )
+    ie_data['party_group'] = ie_data['target_party']
+    opposition = ie_data['support_opposition'] == 'O'
+    ie_data.loc[opposition, 'party_group'] = (
+        ie_data.loc[opposition, 'target_party'].map({
+            'Democrats': 'Republicans',
+            'Republicans': 'Democrats',
+        })
+    )
+    ie_data = ie_data[
+        ie_data['can_office'].isin(['H', 'S'])
+        & ~ie_data['can_office_state'].isin(NON_VOTING_DELEGATE_STATES)
+        & ie_data['support_opposition'].isin(['S', 'O'])
+    ].dropna(subset=['party_group', 'dissem_date', 'exp_amo']).copy()
+    ie_data['report_month'] = ie_data['dissem_date'].dt.to_period('M')
+
+    latest_date = max(
+        party_summaries['report_end_date'].max(),
+        ie_data['dissem_date'].max(),
+    )
+    months = pd.period_range('2025-01', latest_date.to_period('M'), freq='M')
+    month_dates = months.to_timestamp(how='end').normalize()
+
+    def cumulative_monthly_values(data, value_column, party):
+        monthly = (
+            data.loc[data['party_group'] == party]
+            .groupby('report_month')[value_column]
+            .sum()
+        )
+        return monthly.reindex(months, fill_value=0).cumsum().to_numpy()
+
+    series = []
+    current_date = pd.Timestamp.now().normalize()
+    for party in ['Democrats', 'Republicans']:
+        direct = cumulative_monthly_values(
+            party_summaries, 'candidate_raised_spending', party,
+        )
+        committee = cumulative_monthly_values(
+            party_summaries, 'party_committee_spending_total', party,
+        )
+        indirect = cumulative_monthly_values(
+            ie_data, 'exp_amo', party,
+        )
+        for index, date in enumerate(month_dates):
+            if date <= current_date:
+                series.append({
+                    'date': date,
+                    'party': party,
+                    'direct': direct[index],
+                    'pac_party_committee': committee[index],
+                    'indirect': indirect[index],
+                    'total': direct[index] + committee[index] + indirect[index],
+                })
+    timeline = pd.DataFrame(series)
+    timeline.to_csv(
+        os.path.join(output_dir, '2026_spending_time_series.csv'), index=False
+    )
+
+    def format_millions(value, _position):
+        return f"${value / 1e6:,.0f}M"
+
+    def style_spending_axis(ax):
+        ax.yaxis.set_major_formatter(plt.FuncFormatter(format_millions))
+        ax.set_ylabel('Cumulative reported spending (USD)')
+        ax.grid(True, linestyle=':', alpha=0.6)
+        ax.legend()
+
+    fig, ax = plt.subplots(figsize=(11, 6))
+    for party, color in [('Democrats', '#1f77b4'), ('Republicans', '#d62728')]:
+        party_data = timeline[timeline['party'] == party]
+        ax.plot(
+            party_data['date'], party_data['total'],
+            color=color, linewidth=2, marker='o', markersize=3, label=party,
+        )
+    ax.set_title('2026 Midterm Spending by Party', fontweight='bold')
+    ax.set_xlabel('Month')
+    style_spending_axis(ax)
+    fig.text(
+        0.5, 0.01,
+        'Direct and PAC/party totals are latest cumulative candidate-summary '
+        'snapshots grouped by report coverage-end month (PAC/party values are '
+        'reported support, not itemized expenditures); indirect spending is '
+        'cumulative by FEC dissemination date.',
+        ha='center', fontsize=8, wrap=True,
+    )
+    fig.tight_layout(rect=(0, 0.06, 1, 1))
+    fig.savefig(
+        os.path.join(output_dir, '2026_party_spending_over_time.png'),
+        dpi=300, bbox_inches='tight',
+    )
+    plt.close(fig)
+
+    fig, axes = plt.subplots(2, 1, figsize=(11, 9), sharex=True)
+    spending_types = [
+        ('direct', 'Direct (candidate-raised)', '#1f77b4'),
+        ('pac_party_committee', 'PAC/party committee support', '#ff7f0e'),
+        ('indirect', 'Indirect (independent expenditures)', '#2ca02c'),
+    ]
+    for ax, party in zip(axes, ['Democrats', 'Republicans']):
+        party_data = timeline[timeline['party'] == party]
+        for column, label, color in spending_types:
+            ax.plot(
+                party_data['date'], party_data[column],
+                color=color, linewidth=1.8, marker='o', markersize=3,
+                label=label,
+            )
+        ax.set_title(party)
+        style_spending_axis(ax)
+    axes[-1].set_xlabel('Month')
+    fig.suptitle(
+        '2026 Midterm Spending by Type and Party',
+        fontsize=14, fontweight='bold',
+    )
+    fig.text(
+        0.5, 0.01,
+        'Direct and PAC/party totals are latest cumulative candidate-summary '
+        'snapshots grouped by report coverage-end month (PAC/party values are '
+        'reported support, not itemized expenditures); indirect spending is '
+        'cumulative by FEC dissemination date.',
+        ha='center', fontsize=8, wrap=True,
+    )
+    fig.tight_layout(rect=(0, 0.05, 1, 0.96))
+    fig.savefig(
+        os.path.join(output_dir, '2026_spending_types_by_party_over_time.png'),
+        dpi=300, bbox_inches='tight',
+    )
+    plt.close(fig)
+    print("--> Saved 2026 spending timeline figures and CSV.")
+
 
 # =========================================================
 # RUN DYNAMIC 2026 PREDICTIONS 
@@ -831,6 +1153,12 @@ if fec_2026.empty:
     print("    [Warning] No 2026 FEC general election data found. Cannot generate predictions.")
     # Plot historical macros anyway
     plot_macro_trends(df_macro)
+for chamber in ['House', 'Senate']:
+    plot_macro_trends(
+        df_macro_chamber[df_macro_chamber['chamber'] == chamber],
+        title_scope=chamber,
+        filename_prefix=f'macro_{chamber.lower()}_',
+    )
 else:
     # 1. Update and plot macro trends incorporating 2026 data
     macro_2026 = compute_macro_stats(fec_2026, 2026)
@@ -840,9 +1168,31 @@ else:
         df_macro_full = df_macro.copy()
         
     plot_macro_trends(df_macro_full)
+
+    macro_chamber_2026 = []
+    for chamber, office_type in [('House', 'House'), ('Senate', 'Senate')]:
+        chamber_stats = compute_macro_stats(
+            fec_2026[fec_2026['office_type'] == office_type], 2026
+        )
+        if chamber_stats:
+            chamber_stats['chamber'] = chamber
+            macro_chamber_2026.append(chamber_stats)
+    df_macro_chamber_full = pd.concat(
+        [df_macro_chamber, pd.DataFrame(macro_chamber_2026)],
+        ignore_index=True,
+    )
+    for chamber in ['House', 'Senate']:
+        plot_macro_trends(
+            df_macro_chamber_full[
+                df_macro_chamber_full['chamber'] == chamber
+            ],
+            title_scope=chamber,
+            filename_prefix=f'macro_{chamber.lower()}_',
+        )
     
     # 2. Render ecosystem figures
     generate_ecosystem_expenditure_plots(fec_2026, "2026", output_fig_dir)
+    generate_2026_spending_timeline_plots(fec_2026, output_fig_dir)
     
     # ---------------------------------------------------------
     # 3. HOUSE 2026 PREDICTIONS (PARTY-SPECIFIC MATCHUPS)
@@ -1024,7 +1374,13 @@ else:
     rmse_m1 = rmses_m1[-1] if rmses_m1 else 1.0
     rmse_m3 = rmses_m3[-1] if rmses_m3 else 1.0
 
-    cMean_m1 = df_coefs_m1.drop('year', axis=1, errors='ignore').mean() if not df_coefs_m1.empty else None
+    cMean_m1 = (
+        df_coefs_m1.loc[df_coefs_m1['CPS'].notna()]
+        .drop('year', axis=1, errors='ignore')
+        .mean()
+        if not df_coefs_m1.empty
+        else None
+    )
     cMean_m3 = df_coefs_m3.drop('year', axis=1, errors='ignore').mean() if not df_coefs_m3.empty else None
     rmse_mean_m1 = np.mean(rmses_m1) if rmses_m1 else 1.0
     rmse_mean_m3 = np.mean(rmses_m3) if rmses_m3 else 1.0
