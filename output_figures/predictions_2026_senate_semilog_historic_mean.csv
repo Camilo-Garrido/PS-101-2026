@@ -1,36 +1,36 @@
-state,Party,predicted_winner,predicted_winner_vote_share,confidence,model_type,Incumbent (Y/N),NOTES
-AK,DEM,"PELTOLA, MARY",52.42,0.5624,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-AL,REP,"MOORE, FELIX BARRY",60.47,0.7518,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-AR,REP,"COTTON, THOMAS",59.09,0.7225,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-CO,DEM,"HICKENLOOPER, JOHN W.",56.29,0.6585,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-DE,DEM,"COONS, CHRISTOPHER A.",55.86,0.6482,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-FL,REP,"MOODY, ASHLEY",56.79,0.6704,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-GA,DEM,"OSSOFF, T. JONATHAN",53.71,0.5951,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-IA,DEM,"TUREK, JOSHUA",51.64,0.5425,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-ID,REP,"LAVE, DENNY",61.14,0.7654,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IL,DEM,"KRISHNAMOORTHI, S",52.15,0.5555,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-KS,REP,"MARSHALL, ROGER W",53.6,0.5925,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-KY,REP,"BARR, GARLAND ANDY",58.06,0.6998,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-LA,REP,"LETLOW, JULIA",57.6,0.6893,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MA,DEM,"MOULTON, SETH",51.77,0.5459,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-ME,REP,"CALABRESE, CARMEM VINCENT MR.",57.56,0.6883,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MI,REP,"ROGERS, MICHAEL J",58.13,0.7014,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MN,DEM,"CRAIG, ANGIE",52.4,0.5619,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MS,REP,"HYDE-SMITH, CINDY",54.65,0.6186,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-MT,REP,"ALME, KURT",58.41,0.7077,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NC,DEM,"COOPER, ROY",51.45,0.5376,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NE,REP,"RICKETTS, PETE",56.59,0.6658,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-NH,REP,"SUNUNU, JOHN E",57.32,0.6827,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NJ,DEM,"BOOKER, CORY A.",57.93,0.6968,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-NM,DEM,"LUJAN, BEN RAY",57.99,0.698,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-OH,REP,"HUSTED, JON",55.74,0.6455,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-OK,REP,"HERN, KEVIN",62.67,0.7948,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-OR,DEM,"MERKLEY, JEFFREY ALAN",55.22,0.6327,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-RI,DEM,"REED, JOHN F.",55.94,0.6502,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-SC,DEM,"ANDREWS, ANNIE",52.67,0.5688,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-SD,REP,"ROUNDS, MIKE",59.36,0.7285,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-TN,REP,"HAGERTY, BILL",66.4,0.8566,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-TX,REP,"PAXTON, WARREN KENNETH JR.",57.65,0.6904,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-VA,DEM,"WARNER, MARK ROBERT",56.34,0.6599,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-WV,REP,"CAPITO, SHELLEY MOORE",61.16,0.7657,Senate_Semilog_Mean_Coefs,Y,Valid match-up
-WY,REP,"HAGEMAN, HARRIET",64.12,0.8205,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+state,Party,predicted_winner,predicted_two_party_share,confidence_head_to_head,reported_actual_party_partial,reported_actual_winner_partial,reported_actual_total_vote_share_partial,plurality_win_under_50pct,model_type,Incumbent (Y/N),NOTES
+AK,REP,"SULLIVAN, DAN",54.85,0.6241,DEM,Mary Sattler Peltola,50.28,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+AL,REP,"MOORE, FELIX BARRY",59.19,0.7256,REP,"Felix Barry ""Barry"" Moore",54.69,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AR,REP,"COTTON, THOMAS",58.82,0.7175,REP,"Thomas B. ""Tom"" Cotton",54.21,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+CO,DEM,"HICKENLOOPER, JOHN W.",55.82,0.6479,DEM,John W. Hickenlooper,60.5,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+DE,DEM,"COONS, CHRISTOPHER A.",56.46,0.6632,DEM,"Christopher A. ""Chris"" Coons",63.38,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+FL,REP,"MOODY, ASHLEY",56.22,0.6575,REP,Ashley Moody,50.86,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+GA,DEM,"OSSOFF, T. JONATHAN",51.44,0.5373,DEM,"Thomas Jonathan ""Jon"" Ossoff",59.03,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+IA,REP,"ARENHOLZ, ASHLEY HINSON",50.8,0.5207,DEM,"Joshua ""Josh"" Turek",50.51,False,Senate_Semilog_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+ID,REP,"LAVE, DENNY",63.9,0.8178,REP,"James E. ""Jim"" Risch",56.5,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,DEM,"KRISHNAMOORTHI, S",50.9,0.5233,DEM,Juliana Stratton,62.03,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+KS,REP,"MARSHALL, ROGER W",54.53,0.6164,DEM,Adam Hamilton,51.02,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+KY,REP,"BARR, GARLAND ANDY",56.81,0.6717,REP,"Garland ""Andy"" Barr",54.99,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+LA,REP,"LETLOW, JULIA",56.49,0.664,REP,Julia Letlow,50.88,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MA,DEM,"MOULTON, SETH",51.47,0.5382,DEM,"Edward John ""Ed"" Markey",63.42,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+ME,REP,"COLLINS, SUSAN M.",55.47,0.6395,DEM,Troy Dale Jackson,52.99,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+MI,REP,"ROGERS, MICHAEL J",54.97,0.6272,DEM,"Abdulrahman Mohamed El-Sayed ""Abdul"" El-Sayed",52.55,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MN,DEM,"CRAIG, ANGIE",53.14,0.5813,DEM,"Margaret ""Peggy"" Flanagan",53.72,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MS,REP,"HYDE-SMITH, CINDY",55.22,0.6333,DEM,Scott Colom,49.38,True,Senate_Semilog_Mean_Coefs,Y,Plurality Win (<50% of Total Vote: 49.4%)
+MT,REP,"ALME, KURT",57.92,0.6974,REP,Kurt Alme,48.17,True,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 48.2%)
+NC,REP,"WHATLEY, MICHAEL",50.41,0.5106,DEM,Roy Asberry Cooper,58.75,False,Senate_Semilog_Mean_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NE,REP,"RICKETTS, PETE",52.94,0.5761,REP,Pete Ricketts,50.14,False,Senate_Semilog_Mean_Coefs,Y,Third-Party / Independent Challenger Matchup
+NH,REP,"SUNUNU, JOHN E",55.51,0.6405,DEM,"Christopher C. ""Chris"" Pappas",55.87,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NJ,DEM,"BOOKER, CORY A.",57.41,0.6856,DEM,Cory A. Booker,62.66,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+NM,DEM,"LUJAN, BEN RAY",57.99,0.699,DEM,Ben Ray LujÃ¡n,63.26,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+OH,REP,"HUSTED, JON",54.46,0.6145,DEM,Sherrod Brown,50.0,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+OK,REP,"HERN, KEVIN",61.86,0.7806,REP,Kevin R. Hern,57.2,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+OR,DEM,"MERKLEY, JEFFREY ALAN",55.81,0.6477,DEM,"Jeffrey Alan ""Jeff"" Merkley",58.07,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+RI,DEM,"REED, JOHN F.",56.39,0.6616,DEM,"John Francis ""Jack"" Reed",66.78,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+SC,REP,"GRAHAM, LINDSEY O.",55.07,0.6296,DEM,"Anne Lintzenich ""Annie"" Andrews",51.14,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+SD,REP,"ROUNDS, MIKE",59.32,0.7285,REP,"Marion Michael ""Mike"" Rounds",60.5,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+TN,REP,"HAGERTY, BILL",65.83,0.8491,REP,Bill Hagerty,55.08,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+TX,REP,"PAXTON, WARREN KENNETH JR.",54.16,0.6071,DEM,James Talarico,55.06,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+VA,DEM,"WARNER, MARK ROBERT",55.29,0.6351,DEM,Mark Robert Warner,61.6,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+WV,REP,"CAPITO, SHELLEY MOORE",61.01,0.7637,REP,Shelley Moore Capito,58.3,False,Senate_Semilog_Mean_Coefs,Y,Valid match-up
+WY,REP,"HAGEMAN, HARRIET",64.0,0.8195,REP,Harriet Maxine Hageman,63.73,False,Senate_Semilog_Mean_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary

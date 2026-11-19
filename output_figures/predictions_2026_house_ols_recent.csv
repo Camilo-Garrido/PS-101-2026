@@ -1,409 +1,392 @@
-state,district,Party,predicted_winner,predicted_winner_vote_share,confidence,model_type,Incumbent (Y/N),NOTES
-AK,0,REP,"BEGICH, NICHOLAS III",50.3,0.5125,House_OLS_2024_Coefs,Y,Valid match-up
-AL,1,REP,"MOORE, FELIX BARRY",73.12,0.9915,House_OLS_2024_Coefs,Y,Valid match-up
-AL,2,DEM,"FIGURES, SHOMARI C.",53.84,0.654,House_OLS_2024_Coefs,Y,Valid match-up
-AL,3,REP,"ROGERS, MICHAEL",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-AL,4,REP,"ADERHOLT, ROBERT B. REP.",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-AL,5,REP,"STRONG, DALE WHITNEY",90.5,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-AL,6,REP,"PALMER, GARY",66.64,0.957,House_OLS_2024_Coefs,Y,Valid match-up
-AL,7,DEM,"SEWELL, TERRI A.",61.47,0.8816,House_OLS_2024_Coefs,Y,Valid match-up
-AR,1,REP,"CRAWFORD, ERIC ALAN RICK",70.54,0.983,House_OLS_2024_Coefs,Y,Valid match-up
-AR,2,REP,"HILL, JAMES FRENCH",57.22,0.7717,House_OLS_2024_Coefs,Y,Valid match-up
-AR,3,REP,"WOMACK, STEPHEN A THE HON",63.7,0.9213,House_OLS_2024_Coefs,Y,Valid match-up
-AR,4,REP,"WESTERMAN, BRUCE",68.66,0.9729,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,1,REP,"FEELY, THOMAS JAMES",51.0,0.5409,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-AZ,2,REP,"CRANE, ELI",53.35,0.6352,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,3,DEM,"ANSARI, YASSAMIN",50.33,0.5135,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-AZ,4,DEM,"STANTON, GREG",53.41,0.6374,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,5,REP,"KEENAN, DANIEL",58.55,0.8111,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-AZ,6,REP,"CISCOMANI, JUAN",50.54,0.5223,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,7,DEM,"GRIJALVA, ADELITA",61.26,0.8774,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,8,REP,"HAMADEH, ABRAHAM",55.44,0.7127,House_OLS_2024_Coefs,Y,Valid match-up
-AZ,9,REP,"GOSAR, PAUL DR.",62.54,0.902,House_OLS_2024_Coefs,Y,Valid match-up
-CA,1,REP,"GALLAGHER, JAMES",61.97,0.8917,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,10,DEM,"DESAULNIER, MARK",63.74,0.9219,House_OLS_2024_Coefs,Y,Valid match-up
-CA,11,DEM,"WIENER, SCOTT",50.21,0.5086,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,13,DEM,"GRAY, ADAM C.",50.34,0.5138,House_OLS_2024_Coefs,Y,Valid match-up
-CA,14,DEM,"HERNANDEZ, MELISSA",64.61,0.9341,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,15,DEM,"MULLIN, KEVIN",69.09,0.9755,House_OLS_2024_Coefs,Y,Valid match-up
-CA,16,DEM,"LICCARDO, SAM T.",90.76,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-CA,17,DEM,"KHANNA, ROHIT",64.56,0.9334,House_OLS_2024_Coefs,Y,Valid match-up
-CA,18,DEM,"LOFGREN, ZOE",62.24,0.8966,House_OLS_2024_Coefs,Y,Valid match-up
-CA,19,DEM,"PANETTA, JIMMY",65.99,0.9505,House_OLS_2024_Coefs,Y,Valid match-up
-CA,2,DEM,"HUFFMAN, JARED",68.1,0.9691,House_OLS_2024_Coefs,Y,Valid match-up
-CA,20,REP,"FONG, VINCE",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-CA,21,DEM,"COSTA, JIM",52.52,0.6024,House_OLS_2024_Coefs,Y,Valid match-up
-CA,22,REP,"VALADAO, DAVID",52.3,0.5939,House_OLS_2024_Coefs,Y,Valid match-up
-CA,23,REP,"OBERNOLTE, JAY",58.36,0.8059,House_OLS_2024_Coefs,Y,Valid match-up
-CA,24,DEM,"CARBAJAL, SALUD O.",60.69,0.8649,House_OLS_2024_Coefs,Y,Valid match-up
-CA,25,DEM,"RUIZ, RAUL DR.",55.46,0.7135,House_OLS_2024_Coefs,Y,Valid match-up
-CA,26,DEM,"IRWIN, JACQUI V",55.33,0.7087,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,27,DEM,"WHITESIDES, GEORGE",51.48,0.5605,House_OLS_2024_Coefs,Y,Valid match-up
-CA,28,DEM,"CHU, JUDY",62.49,0.9013,House_OLS_2024_Coefs,Y,Valid match-up
-CA,3,REP,"TUCKER, ROBB",53.97,0.6589,House_OLS_2024_Coefs,N,Valid match-up
-CA,30,DEM,"FRIEDMAN, LAURA",65.28,0.9425,House_OLS_2024_Coefs,Y,Valid match-up
-CA,31,DEM,"CISNEROS, GILBERT",58.31,0.8042,House_OLS_2024_Coefs,Y,Valid match-up
-CA,32,DEM,"SHERMAN, BRAD",63.45,0.9174,House_OLS_2024_Coefs,Y,Valid match-up
-CA,33,DEM,"AGUILAR, PETE",57.48,0.7797,House_OLS_2024_Coefs,Y,Valid match-up
-CA,34,DEM,"GOMEZ, JIMMY",50.33,0.5136,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-CA,35,DEM,"TORRES, NORMA",57.24,0.7724,House_OLS_2024_Coefs,Y,Valid match-up
-CA,36,DEM,"LIEU, TED",65.54,0.9455,House_OLS_2024_Coefs,Y,Valid match-up
-CA,39,DEM,"TAKANO, MARK",55.85,0.727,House_OLS_2024_Coefs,Y,Valid match-up
-CA,4,DEM,"JONES, ERIC",63.26,0.9143,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,40,REP,"KIM, YOUNG",53.93,0.6574,House_OLS_2024_Coefs,Y,Valid match-up
-CA,41,REP,"CLEMMONS, MITCHELL",50.93,0.538,House_OLS_2024_Coefs,N,Valid match-up
-CA,42,DEM,"GARCIA, ROBERT",65.05,0.9398,House_OLS_2024_Coefs,Y,Valid match-up
-CA,43,DEM,"WATERS, MAXINE MS",70.67,0.9835,House_OLS_2024_Coefs,Y,Valid match-up
-CA,44,DEM,"BARRAGAN, NANETTE",67.69,0.966,House_OLS_2024_Coefs,Y,Valid match-up
-CA,45,DEM,"TRAN, DEREK",50.42,0.5171,House_OLS_2024_Coefs,Y,Valid match-up
-CA,46,DEM,"CORREA, LOU",61.28,0.8777,House_OLS_2024_Coefs,Y,Valid match-up
-CA,47,DEM,"MIN, DAVE",51.58,0.5646,House_OLS_2024_Coefs,Y,Valid match-up
-CA,48,REP,"DESMOND, JIM",57.4,0.7774,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,49,DEM,"LEVIN, MIKE",52.18,0.589,House_OLS_2024_Coefs,Y,Valid match-up
-CA,5,REP,"MCCLINTOCK, THOMAS",59.68,0.841,House_OLS_2024_Coefs,Y,Valid match-up
-CA,50,DEM,"PETERS, SCOTT",61.96,0.8913,House_OLS_2024_Coefs,Y,Valid match-up
-CA,52,DEM,"VARGAS, JUAN C.",63.62,0.92,House_OLS_2024_Coefs,Y,Valid match-up
-CA,6,DEM,"PAN, RICHARD DR.",56.52,0.7495,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CA,7,DEM,"MATSUI, DORIS",63.83,0.9231,House_OLS_2024_Coefs,Y,Valid match-up
-CA,8,DEM,"GARAMENDI, JOHN",69.79,0.9794,House_OLS_2024_Coefs,Y,Valid match-up
-CA,9,DEM,"HARDER, JOSH",51.9,0.5777,House_OLS_2024_Coefs,Y,Valid match-up
-CO,1,DEM,"DEGETTE, DIANA L",72.98,0.9911,House_OLS_2024_Coefs,Y,Valid match-up
-CO,2,DEM,"NEGUSE, JOSEPH",66.78,0.9583,House_OLS_2024_Coefs,Y,Valid match-up
-CO,3,REP,"HURD, JEFFREY",52.11,0.5862,House_OLS_2024_Coefs,Y,Valid match-up
-CO,4,REP,"BOEBERT, LAUREN",54.75,0.688,House_OLS_2024_Coefs,Y,Valid match-up
-CO,5,REP,"CRANK, JEFF",55.79,0.7247,House_OLS_2024_Coefs,Y,Valid match-up
-CO,6,DEM,"CROW, JASON",58.92,0.8212,House_OLS_2024_Coefs,Y,Valid match-up
-CO,7,DEM,"PETTERSEN, BRITTANY LOUISE",56.37,0.7446,House_OLS_2024_Coefs,Y,Valid match-up
-CO,8,DEM,"RUTINEL, MANNY",50.29,0.512,House_OLS_2024_Coefs,N,Valid match-up
-CT,1,DEM,"BRONIN, LUKE",61.02,0.8722,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-CT,2,DEM,"COURTNEY, JOSEPH",56.92,0.7623,House_OLS_2024_Coefs,Y,Valid match-up
-CT,3,DEM,"DELAURO, ROSA L",58.36,0.8059,House_OLS_2024_Coefs,Y,Valid match-up
-CT,4,DEM,"HIMES, JIM",60.17,0.853,House_OLS_2024_Coefs,Y,Valid match-up
-CT,5,DEM,"HAYES, JAHANA",52.17,0.5887,House_OLS_2024_Coefs,Y,Valid match-up
-DE,0,DEM,"MCBRIDE, SARAH ELIZABETH",56.76,0.7571,House_OLS_2024_Coefs,Y,Valid match-up
-FL,1,REP,"PATRONIS, JIMMY JR.",63.04,0.9108,House_OLS_2024_Coefs,Y,Valid match-up
-FL,11,REP,"STRADA, JOE",58.5,0.8097,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,12,REP,"BILIRAKIS, GUS M",67.12,0.9613,House_OLS_2024_Coefs,Y,Valid match-up
-FL,13,REP,"PAULINA LUNA, ANNA",53.83,0.6535,House_OLS_2024_Coefs,Y,Valid match-up
-FL,14,DEM,"CASTOR, KATHY",56.22,0.7393,House_OLS_2024_Coefs,Y,Valid match-up
-FL,15,REP,"LEE, LAUREL",55.16,0.7028,House_OLS_2024_Coefs,Y,Valid match-up
-FL,16,REP,"GRUTERS, SYDNEY",57.74,0.7878,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,17,REP,"STEUBE, GREG",61.41,0.8805,House_OLS_2024_Coefs,Y,Valid match-up
-FL,18,REP,"FRANKLIN, SCOTT MR.",62.55,0.9023,House_OLS_2024_Coefs,Y,Valid match-up
-FL,19,REP,"OBERWEIS, JAMES MR.",63.28,0.9147,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,2,REP,"GROSS, KEITH",59.36,0.8328,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,20,DEM,"WASSERMAN SCHULTZ, DEBBIE",90.72,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-FL,21,REP,"MAST, BRIAN",59.64,0.8401,House_OLS_2024_Coefs,Y,Valid match-up
-FL,22,DEM,"DANDIYA, PIA",53.74,0.6502,House_OLS_2024_Coefs,Y,Open Seat Matchup
-FL,23,DEM,"FRANKEL, LOIS J.",52.4,0.5978,House_OLS_2024_Coefs,Y,Valid match-up
-FL,24,DEM,"JONES, SHEVRIN",64.6,0.934,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,25,DEM,"LARKIN, OLIVER ADAMS",53.32,0.6338,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,26,REP,"DIAZ-BALART, MARIO",67.03,0.9605,House_OLS_2024_Coefs,Y,Valid match-up
-FL,27,REP,"SALAZAR, MARIA ELVIRA",58.46,0.8086,House_OLS_2024_Coefs,Y,Valid match-up
-FL,28,REP,"GIMENEZ, CARLOS",61.95,0.8912,House_OLS_2024_Coefs,Y,Valid match-up
-FL,3,REP,"CAMMACK, KAT",59.54,0.8376,House_OLS_2024_Coefs,Y,Valid match-up
-FL,4,REP,"BEAN, AARON P.",56.03,0.7331,House_OLS_2024_Coefs,Y,Valid match-up
-FL,5,REP,"RUTHERFORD, JOHN",60.74,0.8661,House_OLS_2024_Coefs,Y,Valid match-up
-FL,6,REP,"FINE, RANDY",63.36,0.916,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,7,REP,"ELIJAH, RYAN",54.93,0.6946,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-FL,8,REP,"HARIDOPOLOS, MIKE",60.03,0.8496,House_OLS_2024_Coefs,Y,Valid match-up
-FL,9,DEM,"SOTO, DARREN",55.48,0.7141,House_OLS_2024_Coefs,Y,Valid match-up
-GA,1,REP,"CARTER, EARL LEROY",59.7,0.8416,House_OLS_2024_Coefs,Y,Valid match-up
-GA,10,REP,"COLLINS, MICHAEL A JR",60.58,0.8624,House_OLS_2024_Coefs,Y,Valid match-up
-GA,11,REP,"COWAN, JOHN",64.11,0.9273,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-GA,12,REP,"ALLEN, RICHARD W",58.52,0.8104,House_OLS_2024_Coefs,Y,Valid match-up
-GA,13,DEM,"CLARK, JASMINE",67.97,0.9682,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-GA,14,REP,"FULLER, CLAY",61.51,0.8825,House_OLS_2024_Coefs,Y,Valid match-up
-GA,2,DEM,"BISHOP, SANFORD",55.55,0.7167,House_OLS_2024_Coefs,Y,Valid match-up
-GA,3,REP,"JACK, BRIAN",63.33,0.9155,House_OLS_2024_Coefs,Y,Valid match-up
-GA,6,DEM,"MCBATH, LUCIA KAY MS.",70.35,0.9821,House_OLS_2024_Coefs,Y,Valid match-up
-GA,7,REP,"MCCORMICK, RICHARD DEAN DR.",62.15,0.8951,House_OLS_2024_Coefs,Y,Valid match-up
-GA,8,REP,"SCOTT, JAMES AUSTIN",65.45,0.9446,House_OLS_2024_Coefs,Y,Valid match-up
-GA,9,REP,"COUVILLON, SAM",65.53,0.9454,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-HI,2,DEM,"TOKUDA, JILL NAOMI",65.6,0.9462,House_OLS_2024_Coefs,Y,Valid match-up
-IA,1,DEM,"BOHANNAN, CHRISTINA",50.27,0.5111,House_OLS_2024_Coefs,N,Valid match-up
-IA,2,REP,"ARENHOLZ, ASHLEY HINSON",55.98,0.7314,House_OLS_2024_Coefs,Y,Valid match-up
-IA,3,REP,"NUNN, ZACH",51.31,0.5539,House_OLS_2024_Coefs,Y,Valid match-up
-IA,4,REP,"FEENSTRA, RANDALL",64.06,0.9266,House_OLS_2024_Coefs,Y,Valid match-up
-ID,1,REP,"FULCHER, RUSSELL",69.24,0.9764,House_OLS_2024_Coefs,Y,Valid match-up
-ID,2,REP,"SIMPSON, MICHAEL",63.48,0.9178,House_OLS_2024_Coefs,Y,Valid match-up
-IL,1,DEM,"JACKSON, JONATHAN",63.25,0.9141,House_OLS_2024_Coefs,Y,Valid match-up
-IL,11,DEM,"FOSTER, G. WILLIAM (BILL)",54.95,0.6951,House_OLS_2024_Coefs,Y,Valid match-up
-IL,12,REP,"BOST, MICHAEL",69.71,0.979,House_OLS_2024_Coefs,Y,Valid match-up
-IL,13,DEM,"BUDZINSKI, NIKKI",56.96,0.7637,House_OLS_2024_Coefs,Y,Valid match-up
-IL,14,DEM,"UNDERWOOD, LAUREN",54.54,0.6802,House_OLS_2024_Coefs,Y,Valid match-up
-IL,15,REP,"MILLER, MARY",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-IL,16,REP,"LAHOOD, DARIN MCKAY",90.46,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-IL,17,DEM,"SORENSEN, ERIC",54.01,0.6605,House_OLS_2024_Coefs,Y,Valid match-up
-IL,2,DEM,"MILLER, DONNA",64.47,0.9323,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IL,3,DEM,"RAMIREZ, DELIA",64.4,0.9313,House_OLS_2024_Coefs,Y,Valid match-up
-IL,4,DEM,"GARCIA, JESUS",50.33,0.5136,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-IL,6,DEM,"CASTEN, SEAN",53.82,0.6534,House_OLS_2024_Coefs,Y,Valid match-up
-IL,7,DEM,"CONYEARS-ERVIN, MELISSA",77.16,0.9975,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IL,8,DEM,"BEAN, MELISSA LUBURICH",55.96,0.7306,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IL,9,DEM,"FINE, LAURA",65.11,0.9405,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IN,1,DEM,"MRVAN, FRANK J.",53.86,0.6548,House_OLS_2024_Coefs,Y,Valid match-up
-IN,2,REP,"YAKYM, RUDY C. III",61.73,0.8869,House_OLS_2024_Coefs,Y,Valid match-up
-IN,3,REP,"STUTZMAN, MARLIN A",64.26,0.9293,House_OLS_2024_Coefs,Y,Open Seat Matchup
-IN,4,REP,"BAIRD, JAMES R DR.",64.47,0.9322,House_OLS_2024_Coefs,Y,Valid match-up
-IN,5,REP,"SPARTZ, VICTORIA",57.97,0.7947,House_OLS_2024_Coefs,Y,Valid match-up
-IN,6,REP,"SHREVE, JEFFERSON",63.78,0.9225,House_OLS_2024_Coefs,Y,Valid match-up
-IN,8,REP,"MESSMER, MARK MR.",66.13,0.952,House_OLS_2024_Coefs,Y,Valid match-up
-IN,9,REP,"HOUCHIN, ERIN",63.31,0.9151,House_OLS_2024_Coefs,Y,Valid match-up
-KS,1,REP,"MANN, TRACEY ROBERT",65.63,0.9466,House_OLS_2024_Coefs,Y,Valid match-up
-KS,2,REP,"SCHMIDT, DEREK",58.16,0.8,House_OLS_2024_Coefs,Y,Valid match-up
-KS,3,DEM,"DAVIDS, SHARICE",54.94,0.6948,House_OLS_2024_Coefs,Y,Valid match-up
-KS,4,REP,"ESTES, RON",62.31,0.898,House_OLS_2024_Coefs,Y,Valid match-up
-KY,1,REP,"COMER, JAMES",70.08,0.9808,House_OLS_2024_Coefs,Y,Valid match-up
-KY,2,REP,"GUTHRIE, S. BRETT BRETT HON.",68.76,0.9735,House_OLS_2024_Coefs,Y,Valid match-up
-KY,3,DEM,"MCGARVEY, MORGAN",60.09,0.8511,House_OLS_2024_Coefs,Y,Valid match-up
-KY,4,REP,"MASSIE, THOMAS H.",89.8,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-KY,5,REP,"ROGERS, HAROLD DALLAS",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-KY,6,REP,"BARR, GARLAND ANDY",60.14,0.8523,House_OLS_2024_Coefs,Y,Valid match-up
-LA,1,REP,"SCALISE, STEVE MR",70.57,0.9831,House_OLS_2024_Coefs,Y,Valid match-up
-LA,2,DEM,"CARTER, TROY A. SR.",50.32,0.5131,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-LA,3,REP,"HIGGINS, CLAY CAPTAIN",70.12,0.981,House_OLS_2024_Coefs,Y,Valid match-up
-LA,4,REP,"JOHNSON, JAMES MICHAEL",90.16,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-LA,5,REP,"ECHOLS, MICHAEL CHARLES",69.57,0.9783,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-LA,6,DEM,"GARCIA, LINDSAY",59.84,0.8451,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MA,1,DEM,"NEAL, RICHARD E",50.23,0.5094,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-MA,3,DEM,"TRAHAN, LORI",90.77,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MA,4,DEM,"AUCHINCLOSS, JAKE",90.77,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MA,6,DEM,"MOULTON, SETH",90.64,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MA,8,DEM,"ROATH, PATRICK THOMAS",50.32,0.5131,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MA,9,DEM,"KEATING, WILLIAM R",55.71,0.7223,House_OLS_2024_Coefs,Y,Valid match-up
-MD,1,REP,"HARRIS, ANDREW P",59.33,0.8322,House_OLS_2024_Coefs,Y,Valid match-up
-MD,2,DEM,"OLSZEWSKI, JOHN ANTHONY JR.",58.15,0.7999,House_OLS_2024_Coefs,Y,Valid match-up
-MD,3,DEM,"ELFRETH, SARAH KELLY",59.34,0.8324,House_OLS_2024_Coefs,Y,Valid match-up
-MD,4,DEM,"IVEY, GLENN FREDERICK",50.34,0.5138,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup
-MD,5,DEM,"BOAFO, ADRIAN",64.68,0.935,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MD,6,DEM,"TRONE, DAVID",52.57,0.6044,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MD,8,DEM,"RASKIN, JAMIE",73.72,0.9928,House_OLS_2024_Coefs,Y,Valid match-up
-ME,1,DEM,"PINGREE, CHELLIE M",59.92,0.847,House_OLS_2024_Coefs,Y,Valid match-up
-ME,2,DEM,"WOOD, JORDAN",50.25,0.5102,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MI,1,REP,"BERGMAN, JOHN",58.96,0.8223,House_OLS_2024_Coefs,Y,Valid match-up
-MI,10,REP,"BOUCHARD, MICHAEL",52.56,0.604,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MI,11,DEM,"MOSS, JEREMY",58.1,0.7984,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MI,12,DEM,"TLAIB, RASHIDA",69.15,0.9759,House_OLS_2024_Coefs,Y,Valid match-up
-MI,13,DEM,"THANEDAR, SHRI",69.44,0.9775,House_OLS_2024_Coefs,Y,Valid match-up
-MI,2,REP,"MOOLENAAR, JOHN MR.",64.11,0.9272,House_OLS_2024_Coefs,Y,Valid match-up
-MI,3,DEM,"SCHOLTEN, HILLARY",54.49,0.6783,House_OLS_2024_Coefs,Y,Valid match-up
-MI,4,REP,"HUIZENGA, WILLIAM P",54.49,0.6784,House_OLS_2024_Coefs,Y,Valid match-up
-MI,5,REP,"WALBERG, TIMOTHY L REP",63.67,0.9207,House_OLS_2024_Coefs,Y,Valid match-up
-MI,7,REP,"BARRETT, THOMAS MORE",51.02,0.5419,House_OLS_2024_Coefs,Y,Valid match-up
-MI,8,DEM,"MCDONALD RIVET, KRISTEN",53.16,0.6277,House_OLS_2024_Coefs,Y,Valid match-up
-MI,9,REP,"MCCLAIN, LISA",65.74,0.9478,House_OLS_2024_Coefs,Y,Valid match-up
-MN,1,REP,"FINSTAD, BRAD",90.28,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MN,2,DEM,"KLEIN, MATTHEW DAVID",55.94,0.7301,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MN,3,REP,"WITTROCK, QUENTIN",89.87,1.0,House_OLS_2024_Coefs,N,Valid match-up
-MN,4,DEM,"MCCOLLUM, BETTY",64.45,0.932,House_OLS_2024_Coefs,Y,Valid match-up
-MN,5,DEM,"OMAR, ILHAN",70.64,0.9834,House_OLS_2024_Coefs,Y,Valid match-up
-MN,6,REP,"EMMER, THOMAS EARL JR.",90.36,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MN,7,REP,"FISCHBACH, MICHELLE",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MN,8,REP,"STAUBER, PETER ALLEN",90.48,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MO,2,REP,"WAGNER, ANN L.",55.05,0.6989,House_OLS_2024_Coefs,Y,Valid match-up
-MO,3,REP,"ONDER, ROBERT FOR JR.",61.06,0.8731,House_OLS_2024_Coefs,Y,Valid match-up
-MO,4,REP,"ALFORD, MARK",68.67,0.973,House_OLS_2024_Coefs,Y,Valid match-up
-MO,5,DEM,"CLEAVER II, EMANUEL",60.32,0.8565,House_OLS_2024_Coefs,Y,Valid match-up
-MO,6,REP,"GRAVES, SAMUEL B. JR.",68.24,0.9701,House_OLS_2024_Coefs,Y,Valid match-up
-MO,7,REP,"BURLISON, ERIC",68.86,0.9742,House_OLS_2024_Coefs,Y,Valid match-up
-MO,8,REP,"SMITH, JASON T",72.51,0.9899,House_OLS_2024_Coefs,Y,Valid match-up
-MS,1,REP,"KELLY, JOHN TRENT",66.16,0.9522,House_OLS_2024_Coefs,Y,Valid match-up
-MS,2,DEM,"THOMPSON, BENNIE G.",60.14,0.8522,House_OLS_2024_Coefs,Y,Valid match-up
-MS,3,REP,"GUEST, MICHAEL PATRICK",90.52,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-MS,4,REP,"EZELL, WALTER MICHAEL",69.51,0.9779,House_OLS_2024_Coefs,Y,Valid match-up
-MT,1,REP,"FLINT, AARON",53.17,0.628,House_OLS_2024_Coefs,Y,Open Seat Matchup
-MT,2,REP,"DOWNING, TROY",63.08,0.9113,House_OLS_2024_Coefs,Y,Valid match-up
-NC,1,DEM,"DAVIS, DON",50.73,0.5299,House_OLS_2024_Coefs,Y,Valid match-up
-NC,10,REP,"HARRIGAN, PAT",58.32,0.8048,House_OLS_2024_Coefs,Y,Valid match-up
-NC,11,REP,"BALKCOM, JENNIFER",55.43,0.7122,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NC,12,DEM,"ADAMS, ALMA SHEALEY",69.84,0.9796,House_OLS_2024_Coefs,Y,Valid match-up
-NC,13,REP,"KNOTT, BRAD",57.15,0.7697,House_OLS_2024_Coefs,Y,Valid match-up
-NC,14,REP,"MOORE, TIM",56.68,0.7548,House_OLS_2024_Coefs,Y,Valid match-up
-NC,2,DEM,"ROSS, DEBORAH",50.33,0.5137,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-NC,3,REP,"MURPHY, GREGORY FRANCIS DR.",90.47,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-NC,4,DEM,"FOUSHEE, VALERIE",69.22,0.9763,House_OLS_2024_Coefs,Y,Valid match-up
-NC,5,REP,"FOXX, VIRGINIA ANN",57.81,0.7897,House_OLS_2024_Coefs,Y,Valid match-up
-NC,6,REP,"MCDOWELL, ADDISON",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-NC,7,REP,"ROUZER, DAVID",57.1,0.7681,House_OLS_2024_Coefs,Y,Valid match-up
-NC,8,REP,"HARRIS, MARK E",57.95,0.7938,House_OLS_2024_Coefs,Y,Valid match-up
-NC,9,REP,"HUDSON, RICHARD L. JR.",58.02,0.7961,House_OLS_2024_Coefs,Y,Valid match-up
-ND,0,REP,"FEDORCHAK, JULIE",90.5,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-NE,1,REP,"FLOOD, MIKE",58.23,0.802,House_OLS_2024_Coefs,Y,Valid match-up
-NE,2,REP,"HARDING, BRINKER",50.58,0.5237,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NE,3,REP,"SMITH, ADRIAN",74.71,0.9946,House_OLS_2024_Coefs,Y,Valid match-up
-NH,1,DEM,"PAPPAS, CHRIS",53.09,0.6252,House_OLS_2024_Coefs,Y,Valid match-up
-NH,2,DEM,"GOODLANDER, MAGGIE",52.8,0.6135,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,1,DEM,"NORCROSS, DONALD W",57.81,0.7897,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,10,DEM,"MCIVER, LAMONICA",72.21,0.989,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,11,DEM,"WAY, TAHESHA",56.45,0.7471,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NJ,12,DEM,"HAMAWY, ADAM",60.63,0.8636,House_OLS_2024_Coefs,Y,Open Seat Matchup
-NJ,2,REP,"VAN DREW, JEFF MR",56.97,0.7639,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,3,DEM,"CONAWAY, HERB MD",54.0,0.6599,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,4,REP,"SMITH, CHRISTOPHER H",64.75,0.936,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,5,DEM,"GOTTHEIMER, JOSH",54.89,0.693,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,6,DEM,"PALLONE, FRANK JR",57.0,0.765,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,7,REP,"KEAN, THOMAS H. JR.",52.06,0.5843,House_OLS_2024_Coefs,Y,Valid match-up
-NJ,8,DEM,"MENENDEZ, ROBERT J.",50.3,0.5124,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-NJ,9,DEM,"POU, NELIDA",52.46,0.6001,House_OLS_2024_Coefs,Y,Valid match-up
-NM,1,DEM,"STANSBURY, MELANIE",55.58,0.7176,House_OLS_2024_Coefs,Y,Valid match-up
-NM,2,DEM,"VASQUEZ, GABRIEL",51.96,0.5801,House_OLS_2024_Coefs,Y,Valid match-up
-NM,3,DEM,"LEGER FERNANDEZ, TERESA",55.51,0.7151,House_OLS_2024_Coefs,Y,Valid match-up
-NV,1,DEM,"TITUS, DINA",53.5,0.6409,House_OLS_2024_Coefs,Y,Valid match-up
-NV,2,REP,"FLIPPO, DAVID",90.32,1.0,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NV,3,DEM,"LEE, SUSIE",51.32,0.5541,House_OLS_2024_Coefs,Y,Valid match-up
-NV,4,DEM,"HORSFORD, STEVEN ALEXZANDER",53.69,0.6484,House_OLS_2024_Coefs,Y,Valid match-up
-NY,1,REP,"NICK, LALOTA",52.16,0.5881,House_OLS_2024_Coefs,Y,Valid match-up
-NY,10,DEM,"GOLDMAN, DANIEL",78.19,0.9982,House_OLS_2024_Coefs,Y,Valid match-up
-NY,11,REP,"MALLIOTAKIS, NICOLE",59.91,0.8468,House_OLS_2024_Coefs,Y,Valid match-up
-NY,12,DEM,"BORES, ALEXANDER",73.5,0.9923,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NY,14,DEM,"OCASIO-CORTEZ, ALEXANDRIA",65.05,0.9397,House_OLS_2024_Coefs,Y,Valid match-up
-NY,15,DEM,"TORRES, RITCHIE JOHN",50.2,0.5081,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-NY,17,REP,"LAWLER, MICHAEL VINCENT",50.39,0.5161,House_OLS_2024_Coefs,Y,Valid match-up
-NY,18,DEM,"RYAN, PATRICK",56.69,0.7549,House_OLS_2024_Coefs,Y,Valid match-up
-NY,19,DEM,"RILEY, JOSH",51.1,0.545,House_OLS_2024_Coefs,Y,Valid match-up
-NY,2,REP,"GARBARINO, ANDREW",56.7,0.7554,House_OLS_2024_Coefs,Y,Valid match-up
-NY,20,DEM,"TONKO, PAUL DAVID",60.31,0.8563,House_OLS_2024_Coefs,Y,Valid match-up
-NY,21,REP,"CONSTANTINO, ANTHONY THOMAS",59.11,0.8263,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NY,22,DEM,"MANNION, JOHN W",55.0,0.6968,House_OLS_2024_Coefs,Y,Valid match-up
-NY,23,REP,"LANGWORTHY, NICK",60.25,0.8548,House_OLS_2024_Coefs,Y,Valid match-up
-NY,24,REP,"TENNEY, CLAUDIA",60.39,0.8581,House_OLS_2024_Coefs,Y,Valid match-up
-NY,25,DEM,"MORELLE, JOSEPH D",57.42,0.778,House_OLS_2024_Coefs,Y,Valid match-up
-NY,26,DEM,"KENNEDY, TIMOTHY",63.94,0.9248,House_OLS_2024_Coefs,Y,Valid match-up
-NY,3,DEM,"SUOZZI, THOMAS",52.97,0.6202,House_OLS_2024_Coefs,Y,Valid match-up
-NY,4,DEM,"GILLEN, LAURA",52.72,0.6105,House_OLS_2024_Coefs,Y,Open Seat Matchup
-NY,6,DEM,"MENG, GRACE",61.17,0.8754,House_OLS_2024_Coefs,Y,Valid match-up
-NY,7,DEM,"VALDEZ, CLAIRE",50.3,0.5124,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NY,9,DEM,"CLARKE, YVETTE D",72.3,0.9893,House_OLS_2024_Coefs,Y,Valid match-up
-OH,1,DEM,"LANDSMAN, GREG",53.95,0.6583,House_OLS_2024_Coefs,Y,Valid match-up
-OH,10,REP,"TURNER, MICHAEL R REP.",57.64,0.7849,House_OLS_2024_Coefs,Y,Valid match-up
-OH,12,REP,"BALDERSON, WILLIAM TROY",65.1,0.9404,House_OLS_2024_Coefs,Y,Valid match-up
-OH,13,DEM,"SYKES, EMILIA",51.29,0.5529,House_OLS_2024_Coefs,Y,Valid match-up
-OH,14,REP,"JOYCE, DAVID P.",61.0,0.8717,House_OLS_2024_Coefs,Y,Valid match-up
-OH,15,REP,"CAREY, MIKE",55.15,0.7025,House_OLS_2024_Coefs,Y,Valid match-up
-OH,2,REP,"TAYLOR, DAVID",69.2,0.9762,House_OLS_2024_Coefs,Y,Valid match-up
-OH,4,REP,"JORDAN, JAMES D.",64.97,0.9387,House_OLS_2024_Coefs,Y,Valid match-up
-OH,5,REP,"LATTA, ROBERT EDWARD",64.31,0.9301,House_OLS_2024_Coefs,Y,Valid match-up
-OH,6,REP,"RULLI, MICHAEL",63.7,0.9212,House_OLS_2024_Coefs,Y,Valid match-up
-OH,7,REP,"MILLER, MAX",56.71,0.7558,House_OLS_2024_Coefs,Y,Valid match-up
-OH,8,REP,"DAVIDSON, WARREN",60.54,0.8615,House_OLS_2024_Coefs,Y,Valid match-up
-OH,9,DEM,"KAPTUR, MARCY HON. M.C.",50.41,0.5167,House_OLS_2024_Coefs,Y,Valid match-up
-OK,1,REP,"TEDFORD, MARK",61.17,0.8754,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-OK,2,REP,"BRECHEEN, JOSH",72.45,0.9897,House_OLS_2024_Coefs,Y,Valid match-up
-OK,3,REP,"LUCAS, FRANK D.",90.52,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-OK,4,REP,"COLE, TOM",66.09,0.9516,House_OLS_2024_Coefs,Y,Valid match-up
-OK,5,REP,"BICE, STEPHANIE",58.78,0.8175,House_OLS_2024_Coefs,Y,Valid match-up
-OR,1,DEM,"BONAMICI, SUZANNE MS.",67.35,0.9633,House_OLS_2024_Coefs,Y,Valid match-up
-OR,2,REP,"BENTZ, CLIFF",63.16,0.9127,House_OLS_2024_Coefs,Y,Valid match-up
-OR,3,DEM,"DEXTER, MAXINE",50.33,0.5135,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-OR,4,DEM,"HOYLE, VALERIE",53.69,0.6481,House_OLS_2024_Coefs,Y,Valid match-up
-OR,5,DEM,"BYNUM, JANELLE",51.58,0.5648,House_OLS_2024_Coefs,Y,Valid match-up
-OR,6,DEM,"SALINAS, ANDREA",53.22,0.6302,House_OLS_2024_Coefs,Y,Valid match-up
-PA,1,REP,"FITZPATRICK, BRIAN",54.84,0.6912,House_OLS_2024_Coefs,Y,Valid match-up
-PA,10,REP,"PERRY, SCOTT",50.17,0.5072,House_OLS_2024_Coefs,Y,Valid match-up
-PA,11,REP,"SMUCKER, LLOYD K.",60.57,0.8623,House_OLS_2024_Coefs,Y,Valid match-up
-PA,12,DEM,"LEE, SUMMER",55.63,0.7193,House_OLS_2024_Coefs,Y,Valid match-up
-PA,13,REP,"JOYCE, JOHN",69.69,0.9789,House_OLS_2024_Coefs,Y,Valid match-up
-PA,14,REP,"RESCHENTHALER, GUY MR.",63.49,0.918,House_OLS_2024_Coefs,Y,Valid match-up
-PA,15,REP,"THOMPSON, GLENN MR.",67.49,0.9644,House_OLS_2024_Coefs,Y,Valid match-up
-PA,16,REP,"KELLY, GEORGE J JR",61.2,0.8761,House_OLS_2024_Coefs,Y,Valid match-up
-PA,17,DEM,"DELUZIO, CHRISTOPHER",53.55,0.6428,House_OLS_2024_Coefs,Y,Valid match-up
-PA,3,DEM,"STANFORD, ALA DR.",50.27,0.5113,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-PA,4,DEM,"DEAN, MADELEINE",57.76,0.7883,House_OLS_2024_Coefs,Y,Valid match-up
-PA,5,DEM,"SCANLON, MARY GAY",62.78,0.9064,House_OLS_2024_Coefs,Y,Valid match-up
-PA,6,DEM,"HOULAHAN, CHRISSY",55.44,0.7128,House_OLS_2024_Coefs,Y,Valid match-up
-PA,7,REP,"MACKENZIE, RYAN EDWARD",50.08,0.5032,House_OLS_2024_Coefs,Y,Valid match-up
-PA,8,REP,"BRESNAHAN, ROB",50.32,0.5132,House_OLS_2024_Coefs,Y,Valid match-up
-PA,9,REP,"MEUSER, DANIEL",66.7,0.9576,House_OLS_2024_Coefs,Y,Valid match-up
-RI,1,DEM,"AMO, GABRIEL F",63.63,0.9201,House_OLS_2024_Coefs,Y,Valid match-up
-RI,2,DEM,"MAGAZINER, SETH",57.12,0.7688,House_OLS_2024_Coefs,Y,Valid match-up
-SC,1,REP,"MCCOWN, SAM DR",56.54,0.75,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-SC,2,REP,"WILSON, JOE THE HON.",58.0,0.7954,House_OLS_2024_Coefs,Y,Valid match-up
-SC,3,REP,"BIGGS, SHERI",69.48,0.9778,House_OLS_2024_Coefs,Y,Valid match-up
-SC,4,REP,"TIMMONS, WILLIAM R IV",59.54,0.8374,House_OLS_2024_Coefs,Y,Valid match-up
-SC,5,REP,"CLIMER, WES",61.18,0.8756,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-SC,6,DEM,"CLYBURN, JAMES E",59.99,0.8487,House_OLS_2024_Coefs,Y,Valid match-up
-SC,7,REP,"FRY, RUSSELL",62.25,0.8968,House_OLS_2024_Coefs,Y,Valid match-up
-SD,0,REP,"JACKLEY, MARTY",67.97,0.9681,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TN,1,REP,"HARSHBARGER, DIANA",74.48,0.9942,House_OLS_2024_Coefs,Y,Valid match-up
-TN,2,REP,"BURCHETT, TIM",65.69,0.9472,House_OLS_2024_Coefs,Y,Valid match-up
-TN,3,REP,"FLEISCHMANN, CHARLES J",66.08,0.9515,House_OLS_2024_Coefs,Y,Valid match-up
-TN,4,REP,"DESJARLAIS, SCOTT HON.",68.2,0.9698,House_OLS_2024_Coefs,Y,Valid match-up
-TN,5,REP,"HATCHER, CHARLIE",56.9,0.7619,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TN,6,REP,"GARRETT, JOHNNY",64.67,0.9349,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TN,7,REP,"VAN EPPS, MATTHEW ROBERT",58.9,0.8209,House_OLS_2024_Coefs,Y,Valid match-up
-TN,8,REP,"KUSTOFF, DAVID",69.43,0.9775,House_OLS_2024_Coefs,Y,Valid match-up
-TN,9,DEM,"PEARSON, JUSTIN J.",69.23,0.9764,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,1,REP,"MORAN, NATHANIEL QUENTIN",90.5,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,10,REP,"GOBER, CHRIS",62.36,0.8988,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,11,REP,"PFLUGER, AUGUST LEE II",90.47,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,12,REP,"GOLDMAN, CRAIG",61.04,0.8727,House_OLS_2024_Coefs,Y,Valid match-up
-TX,13,REP,"JACKSON, RONNY LYNN",90.49,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,14,REP,"WEBER, RANDY",65.28,0.9425,House_OLS_2024_Coefs,Y,Valid match-up
-TX,15,REP,"DE LA CRUZ, MONICA",55.34,0.7093,House_OLS_2024_Coefs,Y,Valid match-up
-TX,16,DEM,"ESCOBAR, VERONICA",58.15,0.7999,House_OLS_2024_Coefs,Y,Valid match-up
-TX,17,REP,"SESSIONS, PETE",63.39,0.9164,House_OLS_2024_Coefs,Y,Valid match-up
-TX,18,DEM,"MENEFEE, CHRISTIAN",65.97,0.9502,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,19,REP,"SELL, TOM",90.48,1.0,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,2,REP,"CRENSHAW, DANIEL",62.65,0.9041,House_OLS_2024_Coefs,Y,Valid match-up
-TX,20,DEM,"CASTRO, JOAQUIN",90.78,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,21,REP,"TEIXEIRA, MARK CHARLES",60.75,0.8663,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,22,REP,"NEHLS, TROY",59.98,0.8485,House_OLS_2024_Coefs,Y,Valid match-up
-TX,23,REP,"HERRERA, BRANDON",59.89,0.8463,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,24,REP,"VAN DUYNE, ELIZABETH ANN",58.46,0.8087,House_OLS_2024_Coefs,Y,Valid match-up
-TX,25,REP,"WILLIAMS, ROGER",90.51,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,26,REP,"GILL, BRANDON",61.0,0.8719,House_OLS_2024_Coefs,Y,Valid match-up
-TX,27,REP,"CLOUD, MICHAEL",63.13,0.9123,House_OLS_2024_Coefs,Y,Valid match-up
-TX,28,DEM,"VILLARREAL, RICARDO",52.57,0.6045,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,3,REP,"SELF, KEITH ALAN",60.24,0.8545,House_OLS_2024_Coefs,Y,Open Seat Matchup
-TX,30,DEM,"CROCKETT, JASMINE",90.7,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-TX,31,REP,"CARTER, JOHN R REP.",61.83,0.8888,House_OLS_2024_Coefs,Y,Valid match-up
-TX,32,DEM,"BARRIOS, DAN F.",59.57,0.8383,House_OLS_2024_Coefs,N,Open Seat Matchup
-TX,33,DEM,"ALLRED, COLIN",65.54,0.9455,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,34,DEM,"ROSAS, ETIENNE PH.D.",51.33,0.5547,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,35,DEM,"GARCIA, JOHNNY",64.41,0.9314,House_OLS_2024_Coefs,N,Open Seat Matchup
-TX,36,REP,"BABIN, BRIAN",65.81,0.9486,House_OLS_2024_Coefs,Y,Valid match-up
-TX,37,DEM,"CASAR, GREG",71.33,0.9861,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,38,REP,"HUNT, WESLEY",60.42,0.8588,House_OLS_2024_Coefs,Y,Valid match-up
-TX,4,REP,"FALLON, PATRICK",65.03,0.9395,House_OLS_2024_Coefs,Y,Valid match-up
-TX,5,REP,"GOODEN, LANCE",61.56,0.8835,House_OLS_2024_Coefs,Y,Valid match-up
-TX,6,REP,"ELLZEY, JOHN KEVIN SR.",62.79,0.9065,House_OLS_2024_Coefs,Y,Valid match-up
-TX,7,DEM,"FLETCHER, ELIZABETH",59.54,0.8375,House_OLS_2024_Coefs,Y,Valid match-up
-TX,8,REP,"STEINMANN, JESSICA HART",64.84,0.9371,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-TX,9,DEM,"VIRTS, TERRY",90.31,1.0,House_OLS_2024_Coefs,N,Open Seat Matchup
-UT,1,REP,"OWEN, RILEY MONTGOMERY",62.78,0.9063,House_OLS_2024_Coefs,N,Open Seat Matchup
-UT,2,REP,"MOORE, BLAKE",60.55,0.8619,House_OLS_2024_Coefs,Y,Valid match-up
-UT,3,REP,"MALOY, CELESTE",63.38,0.9162,House_OLS_2024_Coefs,Y,Valid match-up
-UT,4,REP,"KENNEDY, MIKE",64.51,0.9328,House_OLS_2024_Coefs,Y,Valid match-up
-VA,1,REP,"WITTMAN, ROBERT J. MR.",54.82,0.6906,House_OLS_2024_Coefs,Y,Valid match-up
-VA,10,DEM,"SUBRAMANYAM, SUHAS",52.29,0.5934,House_OLS_2024_Coefs,Y,Valid match-up
-VA,11,DEM,"CONNOLLY, GERALD EDWARD",64.1,0.9271,House_OLS_2024_Coefs,Y,Valid match-up
-VA,2,REP,"KIGGANS, JENNIFER",51.27,0.5523,House_OLS_2024_Coefs,Y,Valid match-up
-VA,3,DEM,"SCOTT, ROBERT C",66.67,0.9573,House_OLS_2024_Coefs,Y,Valid match-up
-VA,4,DEM,"MCCLELLAN, JENNIFER",50.32,0.5134,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-VA,5,REP,"MCGUIRE, JOHN J. MR. III",55.82,0.726,House_OLS_2024_Coefs,N,Open Seat Matchup
-VA,6,REP,"CLINE, BENJAMIN LEE",61.79,0.8881,House_OLS_2024_Coefs,Y,Valid match-up
-VA,7,DEM,"VINDMAN, YEVGENY 'EUGENE'",51.33,0.5546,House_OLS_2024_Coefs,Y,Valid match-up
-VA,8,DEM,"BEYER, DONALD STERNOFF JR.",70.08,0.9809,House_OLS_2024_Coefs,Y,Valid match-up
-VA,9,REP,"GRIFFITH, H MORGAN",68.43,0.9714,House_OLS_2024_Coefs,Y,Valid match-up
-VT,0,DEM,"BALINT, REBECCA 'BECCA'",90.78,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-WA,1,DEM,"DELBENE, SUZAN K",61.01,0.872,House_OLS_2024_Coefs,Y,Valid match-up
-WA,2,DEM,"LARSEN, RICK",61.75,0.8873,House_OLS_2024_Coefs,Y,Valid match-up
-WA,3,DEM,"GLUESENKAMP PEREZ, MARIE",51.63,0.5666,House_OLS_2024_Coefs,Y,Valid match-up
-WA,4,REP,"MCKINNEY, AMANDA",90.47,1.0,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-WA,5,REP,"BAUMGARTNER, MICHAEL JAMES",58.75,0.8167,House_OLS_2024_Coefs,Y,Valid match-up
-WA,6,DEM,"RANDALL, EMILY",55.95,0.7303,House_OLS_2024_Coefs,Y,Valid match-up
-WA,7,DEM,"JAYAPAL, PRAMILA",77.98,0.9981,House_OLS_2024_Coefs,Y,Valid match-up
-WA,8,DEM,"SCHRIER, KIM DR.",53.72,0.6496,House_OLS_2024_Coefs,Y,Valid match-up
-WA,9,DEM,"SMITH, D. ADAM",90.76,1.0,House_OLS_2024_Coefs,Y,Valid match-up
-WI,1,REP,"STEIL, BRYAN GEORGE",54.02,0.6608,House_OLS_2024_Coefs,Y,Valid match-up
-WI,2,DEM,"POCAN, MARK",66.7,0.9575,House_OLS_2024_Coefs,Y,Valid match-up
-WI,3,REP,"VAN ORDEN, DERRICK F. MR.",50.46,0.519,House_OLS_2024_Coefs,Y,Valid match-up
-WI,4,DEM,"MOORE, GWEN S",72.17,0.9889,House_OLS_2024_Coefs,Y,Valid match-up
-WI,5,REP,"FITZGERALD, SCOTT",61.86,0.8895,House_OLS_2024_Coefs,Y,Valid match-up
-WI,6,REP,"GROTHMAN, GLENN S.",59.31,0.8315,House_OLS_2024_Coefs,Y,Valid match-up
-WI,7,REP,"ALFONSO, MICHAEL",61.09,0.8738,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-WI,8,REP,"WIED, TONY",56.11,0.7357,House_OLS_2024_Coefs,Y,Valid match-up
-WV,1,REP,"MILLER, CAROL DEVINE",67.71,0.9662,House_OLS_2024_Coefs,Y,Valid match-up
-WV,2,REP,"MOORE, RILEY",66.94,0.9598,House_OLS_2024_Coefs,Y,Valid match-up
-WY,0,REP,"FRIESS, STEPHEN",70.45,0.9826,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+state,district,Party,predicted_winner,predicted_two_party_share,confidence_head_to_head,reported_actual_party_partial,reported_actual_winner_partial,reported_actual_total_vote_share_partial,plurality_win_under_50pct,model_type,Incumbent (Y/N),NOTES
+AK,0,REP,"BEGICH, NICHOLAS III",50.38,0.5155,REP,"Nicholas ""Nick"" Begich",47.61,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 47.6%)
+AL,1,REP,"MOORE, FELIX BARRY",72.98,0.9912,REP,Jerry Lee Carl,59.03,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,2,DEM,"FIGURES, SHOMARI C.",53.88,0.6558,DEM,Shomari C. Figures,53.67,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,3,REP,"ROGERS, MICHAEL",90.21,1.0,REP,"Michael Dennis ""Mike"" Rogers",63.86,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,4,REP,"ADERHOLT, ROBERT B. REP.",90.21,1.0,REP,Robert Brown Aderholt,74.8,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,5,REP,"STRONG, DALE WHITNEY",90.21,1.0,REP,Dale Whitney Strong,53.19,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,6,REP,"PALMER, GARY",66.61,0.957,REP,Gary Palmer,57.41,False,House_OLS_2024_Coefs,Y,Valid match-up
+AL,7,DEM,"SEWELL, TERRI A.",61.52,0.883,DEM,"Terrycina Andrea ""Terri"" Sewell",69.35,False,House_OLS_2024_Coefs,Y,Valid match-up
+AR,1,REP,"CRAWFORD, ERIC ALAN RICK",70.47,0.9828,REP,"Eric Alan ""Rick"" Crawford",65.41,False,House_OLS_2024_Coefs,Y,Valid match-up
+AR,2,REP,"HILL, JAMES FRENCH",57.1,0.7684,REP,"James French ""French"" Hill",50.81,False,House_OLS_2024_Coefs,Y,Valid match-up
+AR,3,REP,"WOMACK, STEPHEN A THE HON",63.7,0.9216,REP,"Stephen A. ""Steve"" Womack",54.83,False,House_OLS_2024_Coefs,Y,Valid match-up
+AR,4,REP,"WESTERMAN, BRUCE",68.6,0.9727,REP,Bruce Westerman,65.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+AZ,1,REP,"FEELY, THOMAS JAMES",50.92,0.538,DEM,Amish Shah,52.36,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AZ,2,REP,"CRANE, ELI",53.14,0.6271,REP,Eli Crane,49.58,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.6%)
+AZ,4,DEM,"STANTON, GREG",53.54,0.6429,DEM,Greg Stanton,62.3,False,House_OLS_2024_Coefs,Y,Valid match-up
+AZ,5,REP,"KEENAN, DANIEL",58.59,0.8127,REP,Mark Lamb,51.59,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AZ,6,REP,"CISCOMANI, JUAN",50.62,0.5254,DEM,"JoAnna ""Jo"" Mendoza",52.91,False,House_OLS_2024_Coefs,Y,Valid match-up
+AZ,7,DEM,"GRIJALVA, ADELITA",61.3,0.8786,DEM,Adelita Grijalva,71.84,False,House_OLS_2024_Coefs,Y,Valid match-up
+AZ,8,REP,"HAMADEH, ABRAHAM",55.54,0.7164,REP,"Abraham ""Abe"" Hamadeh",51.08,False,House_OLS_2024_Coefs,Y,Valid match-up
+AZ,9,REP,"GOSAR, PAUL DR.",62.57,0.903,REP,Paul Anthony Gosar,57.41,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,1,REP,"GALLAGHER, JAMES",61.66,0.8858,DEM,Mike McGuire,34.64,True,House_OLS_2024_Coefs,N,Plurality Win (<50% of Total Vote: 34.6%)
+CA,10,DEM,"DESAULNIER, MARK",63.8,0.923,DEM,Mark DeSaulnier,69.7,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,13,DEM,"GRAY, ADAM C.",50.41,0.5169,DEM,Adam C. Gray,62.69,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,14,DEM,"HERNANDEZ, MELISSA",64.57,0.9339,DEM,Aisha Wahab,39.47,True,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 39.5%)
+CA,15,DEM,"MULLIN, KEVIN",69.08,0.9757,DEM,Kevin Mullin,79.95,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,16,DEM,"LICCARDO, SAM T.",50.46,0.5192,DEM,Sam T. Liccardo,77.99,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+CA,17,DEM,"KHANNA, ROHIT",64.41,0.9318,DEM,"Rohit ""Ro"" Khanna",72.77,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,18,DEM,"LOFGREN, ZOE",62.29,0.8979,DEM,Zoe Lofgren,73.07,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,19,DEM,"PANETTA, JIMMY",65.98,0.9506,DEM,"James Varni ""Jimmy"" Panetta",71.99,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,2,DEM,"HUFFMAN, JARED",68.1,0.9693,DEM,Jared W. Huffman,66.52,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,20,REP,"FONG, VINCE",90.2,1.0,REP,Vince Fong,61.24,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,21,DEM,"COSTA, JIM",52.69,0.6094,DEM,Jim Costa,64.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,22,REP,"VALADAO, DAVID",52.41,0.5985,DEM,Randy Villegas,67.84,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,23,REP,"OBERNOLTE, JAY",58.42,0.8078,REP,Jay Obernolte,50.82,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,24,DEM,"CARBAJAL, SALUD O.",60.77,0.8671,DEM,Salud O. Carbajal,66.3,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,25,DEM,"RUIZ, RAUL DR.",55.6,0.7186,DEM,Raul Ruiz,65.91,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,26,DEM,"IRWIN, JACQUI V",55.47,0.7142,DEM,Jacqui V. Irwin,63.46,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,27,DEM,"WHITESIDES, GEORGE",51.61,0.566,DEM,George Whitesides,64.22,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,28,DEM,"CHU, JUDY",62.55,0.9026,DEM,Judy Chu,69.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,3,REP,"TUCKER, ROBB",53.73,0.6502,DEM,"Amerish ""Ami"" Bera",58.71,False,House_OLS_2024_Coefs,N,Valid match-up
+CA,30,DEM,"FRIEDMAN, LAURA",65.32,0.9432,DEM,Laura Friedman,77.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,31,DEM,"CISNEROS, GILBERT",58.42,0.808,DEM,"Gilbert ""Gil"" Cisneros",66.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,32,DEM,"SHERMAN, BRAD",63.41,0.9172,DEM,Brad Sherman,67.12,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,33,DEM,"AGUILAR, PETE",57.48,0.7804,DEM,Pete Aguilar,68.95,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,34,DEM,"GOMEZ, JIMMY",50.51,0.521,DEM,Angela Gonzales-Torres,62.2,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+CA,35,DEM,"TORRES, NORMA",57.36,0.7766,DEM,Norma J. Torres,66.85,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,36,DEM,"LIEU, TED",65.55,0.946,DEM,Ted W. Lieu,73.03,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,39,DEM,"TAKANO, MARK",55.99,0.732,DEM,Mark A. Takano,69.01,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,4,DEM,"JONES, ERIC",63.0,0.9104,DEM,Eric Jones,52.54,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,40,REP,"KIM, YOUNG",53.91,0.657,REP,"Kenneth S. ""Ken"" Calvert",52.56,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,42,DEM,"GARCIA, ROBERT",65.06,0.9402,DEM,Robert Garcia,61.96,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,43,DEM,"WATERS, MAXINE MS",70.64,0.9835,DEM,Maxine Waters,82.97,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,44,DEM,"BARRAGAN, NANETTE",67.68,0.9662,DEM,Nanette Diaz BarragÃ¡n,81.77,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,45,DEM,"TRAN, DEREK",50.54,0.5224,DEM,Derek Tran,61.02,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,46,DEM,"CORREA, LOU",61.35,0.8797,DEM,"Jose Luis ""Lou"" Correa",71.55,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,47,DEM,"MIN, DAVE",51.73,0.5708,DEM,Dave Min,58.58,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,48,REP,"ISSA, DARRELL",57.34,0.7759,DEM,Marni von Wilpert,59.74,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,49,DEM,"LEVIN, MIKE",52.33,0.5951,DEM,Mike Levin,59.51,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,5,REP,"MCCLINTOCK, THOMAS",59.74,0.8428,REP,"Thomas ""Tom"" McClintock",55.65,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,52,DEM,"VARGAS, JUAN C.",63.68,0.9212,DEM,Juan Carlos Vargas,71.79,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,6,DEM,"PAN, RICHARD DR.",56.58,0.7519,DEM,Richard Pan,58.85,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CA,8,DEM,"GARAMENDI, JOHN",69.78,0.9795,DEM,John Raymond Garamendi,73.42,False,House_OLS_2024_Coefs,Y,Valid match-up
+CA,9,DEM,"HARDER, JOSH",52.08,0.5851,DEM,Josh Harder,67.15,False,House_OLS_2024_Coefs,Y,Valid match-up
+CO,1,DEM,"DEGETTE, DIANA L",50.4,0.5163,DEM,Melat Kiros,78.36,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+CO,2,DEM,"NEGUSE, JOSEPH",66.77,0.9584,DEM,"Joseph ""Joe"" Neguse",74.68,False,House_OLS_2024_Coefs,Y,Valid match-up
+CO,3,REP,"HURD, JEFFREY",52.1,0.5857,REP,"Jeffrey ""Jeff"" Hurd",49.25,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.2%)
+CO,4,REP,"BOEBERT, LAUREN",54.98,0.6965,DEM,Eileen Laubacher,48.8,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 48.8%)
+CO,5,REP,"CRANK, JEFF",55.73,0.7233,DEM,Jessica Willow Killin,50.7,False,House_OLS_2024_Coefs,Y,Valid match-up
+CO,6,DEM,"CROW, JASON",58.98,0.8233,DEM,Jason Crow,65.73,False,House_OLS_2024_Coefs,Y,Valid match-up
+CO,7,DEM,"PETTERSEN, BRITTANY LOUISE",56.49,0.7489,DEM,Brittany Louise Pettersen,60.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+CO,8,DEM,"RUTINEL, MANNY",50.32,0.5132,DEM,Manny Rutinel,55.51,False,House_OLS_2024_Coefs,N,Valid match-up
+CT,1,DEM,"BRONIN, LUKE",61.03,0.8727,DEM,Luke Bronin,67.28,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+CT,2,DEM,"COURTNEY, JOSEPH",57.05,0.7668,DEM,"Joseph D. ""Joe"" Courtney",62.42,False,House_OLS_2024_Coefs,Y,Valid match-up
+CT,3,DEM,"DELAURO, ROSA L",58.46,0.8089,DEM,Rosa L. DeLauro,61.21,False,House_OLS_2024_Coefs,Y,Valid match-up
+CT,4,DEM,"HIMES, JIM",60.25,0.8553,DEM,Jim Himes,65.58,False,House_OLS_2024_Coefs,Y,Valid match-up
+CT,5,DEM,"HAYES, JAHANA",52.35,0.5958,DEM,Jahana Hayes,57.83,False,House_OLS_2024_Coefs,Y,Valid match-up
+DE,0,DEM,"MCBRIDE, SARAH ELIZABETH",56.83,0.7599,DEM,Sarah Elizabeth McBride,64.31,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,1,REP,"PATRONIS, JIMMY JR.",62.96,0.9097,REP,Jimmy Patronis,62.51,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,11,REP,"STRADA, JOE",58.48,0.8097,REP,Joe Strada,52.92,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,12,REP,"BILIRAKIS, GUS M",67.07,0.9611,REP,Gus Michael Bilirakis,52.73,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,13,REP,"PAULINA LUNA, ANNA",53.82,0.6537,REP,Anna Paulina Luna,49.47,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.5%)
+FL,14,DEM,"CASTOR, KATHY",55.86,0.7277,DEM,"Katherine Anne ""Kathy"" Castor",51.23,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,15,REP,"LEE, LAUREL",55.24,0.7058,REP,Laurel Lee,54.28,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,16,REP,"GRUTERS, SYDNEY",57.75,0.7885,REP,Sydney Gruters,51.2,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,17,REP,"STEUBE, GREG",61.45,0.8816,REP,Greg W. Steube,58.45,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,18,REP,"FRANKLIN, SCOTT MR.",62.58,0.9032,REP,Scott Franklin,50.33,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,19,REP,"OBERWEIS, JAMES MR.",63.25,0.9145,REP,Jim Schwartzel,61.11,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,2,REP,"GROSS, KEITH",59.18,0.8287,REP,Austin Rogers,52.08,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,20,DEM,"WASSERMAN SCHULTZ, DEBBIE",90.39,1.0,DEM,Debbie Wasserman Schultz,74.36,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,21,REP,"MAST, BRIAN",59.63,0.8401,REP,Brian Mast,53.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,22,DEM,"DANDIYA, PIA",53.67,0.6476,DEM,Pia Dandiya,51.91,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+FL,23,DEM,"FRANKEL, LOIS J.",52.55,0.6038,DEM,Lois J. Frankel,65.66,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,24,DEM,"JONES, SHEVRIN",64.29,0.9301,DEM,Oliver G. Gilbert,80.65,False,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+FL,25,DEM,"MOSKOWITZ, JARED",53.03,0.6228,DEM,Jared E. Moskowitz,51.28,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,26,REP,"DIAZ-BALART, MARIO",66.96,0.9602,REP,Mario Diaz-Balart,49.85,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.9%)
+FL,27,REP,"SALAZAR, MARIA ELVIRA",58.52,0.8106,REP,MarÃ¬a Elvira Salazar,50.22,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,28,REP,"GIMENEZ, CARLOS",61.99,0.8922,REP,Carlos A. GimÃ©nez,52.89,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,3,REP,"CAMMACK, KAT",59.58,0.8389,REP,Kat Cammack,55.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,4,REP,"BEAN, AARON P.",56.11,0.7361,REP,Aaron P. Bean,50.21,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,5,REP,"RUTHERFORD, JOHN",60.79,0.8677,REP,John H. Rutherford,56.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,6,REP,"FINE, RANDY",62.99,0.9103,REP,Randy Fine,58.93,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,7,REP,"ELIJAH, RYAN",54.76,0.6885,REP,Ryan Elijah,49.71,True,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 49.7%)
+FL,8,REP,"HARIDOPOLOS, MIKE",60.06,0.8507,REP,Mike Haridopolos,53.16,False,House_OLS_2024_Coefs,Y,Valid match-up
+FL,9,DEM,"SOTO, DARREN",55.45,0.7133,DEM,Darren Soto,50.27,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,1,REP,"CARTER, EARL LEROY",59.56,0.8384,REP,"James Morris ""Jim"" Kingston",51.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,10,REP,"COLLINS, MICHAEL A JR",60.45,0.8599,REP,Houston Gaines,53.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,11,REP,"COWAN, JOHN",64.07,0.927,REP,John A. Cowan,55.36,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+GA,12,REP,"ALLEN, RICHARD W",58.59,0.8127,REP,"Richard Wallen ""Rick"" Allen",52.08,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,13,DEM,"CLARK, JASMINE",67.86,0.9675,DEM,Jasmine Clark,75.38,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+GA,14,REP,"FULLER, CLAY",61.52,0.883,REP,"Clayton McLean ""Clay"" Fuller",40.51,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 40.5%)
+GA,2,DEM,"BISHOP, SANFORD",55.7,0.7219,DEM,Sanford Dixon Bishop,60.81,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,3,REP,"JACK, BRIAN",63.33,0.9158,REP,Brian Jack,58.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,6,DEM,"MCBATH, LUCIA KAY MS.",70.32,0.9821,DEM,"Lucia Kay ""Lucy"" McBath",80.89,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,7,REP,"MCCORMICK, RICHARD DEAN DR.",62.17,0.8957,REP,"Richard Dean ""Rich"" McCormick",56.18,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,8,REP,"SCOTT, JAMES AUSTIN",65.44,0.9447,REP,"James Austin ""Austin"" Scott",60.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+GA,9,REP,"COUVILLON, SAM",65.53,0.9457,REP,Andrew S. Clyde,59.29,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+HI,2,DEM,"TOKUDA, JILL NAOMI",65.63,0.9468,DEM,Jill Naomi Tokuda,62.92,False,House_OLS_2024_Coefs,Y,Valid match-up
+IA,1,DEM,"BOHANNAN, CHRISTINA",50.14,0.5059,DEM,Christina Bohannan,52.97,False,House_OLS_2024_Coefs,N,Valid match-up
+IA,2,REP,"ARENHOLZ, ASHLEY HINSON",55.73,0.7233,DEM,Lindsay James,49.51,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.5%)
+IA,3,REP,"NUNN, ZACH",51.31,0.5537,DEM,Sarah Trone Garriott,53.51,False,House_OLS_2024_Coefs,Y,Valid match-up
+IA,4,REP,"FEENSTRA, RANDALL",64.04,0.9267,REP,Chris McGowan,58.97,False,House_OLS_2024_Coefs,Y,Valid match-up
+ID,1,REP,"FULCHER, RUSSELL",69.2,0.9764,REP,"Russell ""Russ"" Fulcher",64.17,False,House_OLS_2024_Coefs,Y,Valid match-up
+ID,2,REP,"SIMPSON, MICHAEL",63.49,0.9184,REP,"Michael Keith ""Mike"" Simpson",51.67,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,1,DEM,"JACKSON, JONATHAN",63.31,0.9155,DEM,Jonathan L. Jackson,72.52,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,11,DEM,"FOSTER, G. WILLIAM (BILL)",55.09,0.7005,DEM,"G. William ""Bill"" Foster",64.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,12,REP,"BOST, MICHAEL",69.65,0.9788,REP,"Michael J. ""Mike"" Bost",69.52,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,13,DEM,"BUDZINSKI, NIKKI",57.06,0.7671,DEM,Nikki Budzinski,62.68,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,14,DEM,"UNDERWOOD, LAUREN",54.65,0.6847,DEM,Lauren A. Underwood,62.94,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,15,REP,"MILLER, MARY",90.2,1.0,REP,Mary E. Miller,66.83,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,16,REP,"LAHOOD, DARIN MCKAY",90.11,1.0,REP,Darin McKay LaHood,58.81,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,17,DEM,"SORENSEN, ERIC",54.16,0.6665,DEM,Eric Sorensen,60.11,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,2,DEM,"MILLER, DONNA",64.4,0.9316,DEM,Donna Miller,73.09,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,3,DEM,"RAMIREZ, DELIA",64.43,0.9321,DEM,Delia C. Ramirez,77.59,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,4,DEM,"GARCIA, JESUS",50.53,0.5218,DEM,Patty GarcÃ­a,71.35,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+IL,6,DEM,"CASTEN, SEAN",53.96,0.6589,DEM,Sean Casten,62.96,False,House_OLS_2024_Coefs,Y,Valid match-up
+IL,7,DEM,"CONYEARS-ERVIN, MELISSA",76.98,0.9973,DEM,La Shawn K. Ford,89.35,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,8,DEM,"BEAN, MELISSA LUBURICH",55.95,0.7306,DEM,Melissa Luburich Bean,64.36,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,9,DEM,"FINE, LAURA",65.02,0.9397,DEM,Daniel Biss,76.96,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IN,1,DEM,"MRVAN, FRANK J.",54.01,0.6609,DEM,Frank J. Mrvan,63.01,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,2,REP,"YAKYM, RUDY C. III",61.64,0.8855,REP,"Rudolph C. ""Rudy"" Yakym",51.2,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,3,REP,"STUTZMAN, MARLIN A",64.26,0.9298,REP,Marlin A. Stutzman,54.85,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+IN,4,REP,"BAIRD, JAMES R DR.",64.47,0.9325,REP,"James R. ""Jim"" Baird",54.18,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,5,REP,"SPARTZ, VICTORIA",58.03,0.7967,DEM,"James David ""J.D."" Ford",51.66,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,6,REP,"SHREVE, JEFFERSON",63.78,0.9228,REP,Jefferson Shreve,55.08,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,8,REP,"MESSMER, MARK MR.",66.12,0.9521,REP,Mark Messmer,55.24,False,House_OLS_2024_Coefs,Y,Valid match-up
+IN,9,REP,"HOUCHIN, ERIN",63.3,0.9154,REP,Erin Houchin,54.06,False,House_OLS_2024_Coefs,Y,Valid match-up
+KS,1,REP,"MANN, TRACEY ROBERT",65.61,0.9466,REP,Tracey Robert Mann,59.43,False,House_OLS_2024_Coefs,Y,Valid match-up
+KS,2,REP,"SCHMIDT, DEREK",58.23,0.8026,REP,Derek Schmidt,51.21,False,House_OLS_2024_Coefs,Y,Valid match-up
+KS,3,DEM,"DAVIDS, SHARICE",55.04,0.6987,DEM,Sharice L. Davids,59.57,False,House_OLS_2024_Coefs,Y,Valid match-up
+KS,4,REP,"ESTES, RON",62.3,0.8981,REP,Ron Estes,53.54,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,1,REP,"COMER, JAMES",69.96,0.9804,REP,James R. Comer,67.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,2,REP,"GUTHRIE, S. BRETT BRETT HON.",68.63,0.9729,REP,"Steven Brett ""Brett"" Guthrie",62.81,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,3,DEM,"MCGARVEY, MORGAN",60.18,0.8535,DEM,Morgan McGarvey,70.33,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,4,REP,"MASSIE, THOMAS H.",89.46,1.0,REP,Ed Gallrein,54.22,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,5,REP,"ROGERS, HAROLD DALLAS",90.21,1.0,REP,"Harold Dallas ""Hal"" Rogers",71.16,False,House_OLS_2024_Coefs,Y,Valid match-up
+KY,6,REP,"BARR, GARLAND ANDY",59.7,0.8419,DEM,Zach Dembo,52.65,False,House_OLS_2024_Coefs,Y,Valid match-up
+LA,1,REP,"SCALISE, STEVE MR",70.26,0.9819,REP,"Stephen J. ""Steve"" Scalise",60.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+LA,3,REP,"HIGGINS, CLAY CAPTAIN",70.06,0.9809,REP,Clay Higgins,54.98,False,House_OLS_2024_Coefs,Y,Valid match-up
+LA,4,REP,"JOHNSON, JAMES MICHAEL",89.49,1.0,REP,"James Michael ""Mike"" Johnson",58.5,False,House_OLS_2024_Coefs,Y,Valid match-up
+LA,5,REP,"ECHOLS, MICHAEL CHARLES",69.48,0.978,DEM,"Patricia Ann ""Pat"" Moore",17.89,True,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 17.9%)
+LA,6,DEM,"FIELDS, CLEO",60.26,0.8554,DEM,Chauna Banks,19.41,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 19.4%)
+MA,1,DEM,"NEAL, RICHARD E",50.33,0.5137,DEM,Richard E. Neal,65.38,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+MA,4,DEM,"AUCHINCLOSS, JAKE",90.5,1.0,DEM,"Jacob D. ""Jake"" Auchincloss",66.37,False,House_OLS_2024_Coefs,Y,Valid match-up
+MA,6,DEM,"MOULTON, SETH",90.23,1.0,DEM,"Daniel Arrigg ""Dan"" Koh",63.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+MA,8,DEM,"ROATH, PATRICK THOMAS",50.48,0.52,DEM,Stephen F. Lynch,69.47,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MA,9,DEM,"KEATING, WILLIAM R",55.86,0.7276,DEM,"William Richard ""Bill"" Keating",60.9,False,House_OLS_2024_Coefs,Y,Valid match-up
+MD,1,REP,"HARRIS, ANDREW P",59.38,0.8337,REP,"Andrew P. ""Andy"" Harris",52.12,False,House_OLS_2024_Coefs,Y,Valid match-up
+MD,2,DEM,"OLSZEWSKI, JOHN ANTHONY JR.",58.27,0.8037,DEM,"John Anthony ""Johnny O"" Olszewski",65.04,False,House_OLS_2024_Coefs,Y,Valid match-up
+MD,3,DEM,"ELFRETH, SARAH KELLY",59.44,0.8352,DEM,Sarah Kelly Elfreth,67.75,False,House_OLS_2024_Coefs,Y,Valid match-up
+MD,4,DEM,"IVEY, GLENN FREDERICK",50.52,0.5216,DEM,Glenn Frederick Ivey,89.26,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup
+MD,5,DEM,"BOAFO, ADRIAN",64.44,0.9322,DEM,Adrian A. Boafo,70.6,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MD,6,DEM,"TRONE, DAVID",52.24,0.5915,DEM,April McClain Delaney,59.2,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MD,8,DEM,"RASKIN, JAMIE",73.54,0.9925,DEM,"Jamin B. ""Jamie"" Raskin",83.5,False,House_OLS_2024_Coefs,Y,Valid match-up
+ME,1,DEM,"PINGREE, CHELLIE M",60.02,0.8498,DEM,Chellie M. Pingree,65.85,False,House_OLS_2024_Coefs,Y,Valid match-up
+ME,2,DEM,"WOOD, JORDAN",50.24,0.5097,REP,Paul R. LePage,50.81,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,1,REP,"BERGMAN, JOHN",59.01,0.824,REP,"John W. ""Jack"" Bergman",53.77,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,10,REP,"BOUCHARD, MICHAEL",52.71,0.6104,DEM,Christina Bertrand Hines,52.45,False,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,11,DEM,"MOSS, JEREMY",58.19,0.8013,DEM,Jeremy Moss,60.87,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MI,13,DEM,"THANEDAR, SHRI",50.32,0.5131,DEM,Donavan McKinney,76.51,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+MI,2,REP,"MOOLENAAR, JOHN MR.",64.09,0.9273,REP,John R. Moolenaar,61.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,3,DEM,"SCHOLTEN, HILLARY",54.64,0.6841,DEM,Hillary Scholten,57.17,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,4,REP,"HUIZENGA, WILLIAM P",54.32,0.6725,DEM,Sean McCann,50.12,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,5,REP,"WALBERG, TIMOTHY L REP",63.66,0.9209,REP,"Timothy L. ""Tim"" Walberg",59.13,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,7,REP,"BARRETT, THOMAS MORE",50.72,0.5297,DEM,William Lawrence,51.05,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,8,DEM,"MCDONALD RIVET, KRISTEN",53.25,0.6317,DEM,Kristen McDonald Rivet,55.52,False,House_OLS_2024_Coefs,Y,Valid match-up
+MI,9,REP,"MCCLAIN, LISA",65.64,0.947,REP,Lisa McClain,62.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+MN,1,REP,"FINSTAD, BRAD",90.04,1.0,DEM,"Jacob ""Jake"" Johnson",49.99,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 50.0%)
+MN,2,DEM,"KLEIN, MATTHEW DAVID",56.02,0.7332,DEM,Matt Little,57.11,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MN,3,REP,"WITTROCK, QUENTIN",89.22,1.0,DEM,Kelly Louise Morrison,64.04,False,House_OLS_2024_Coefs,N,Valid match-up
+MN,4,DEM,"MCCOLLUM, BETTY",64.48,0.9327,DEM,Betty McCollum,73.07,False,House_OLS_2024_Coefs,Y,Valid match-up
+MN,5,DEM,"OMAR, ILHAN",70.52,0.983,DEM,Ilhan Omar,76.48,False,House_OLS_2024_Coefs,Y,Valid match-up
+MN,6,REP,"EMMER, THOMAS EARL JR.",89.88,1.0,REP,"Thomas Earl ""Tom"" Emmer",55.73,False,House_OLS_2024_Coefs,Y,Valid match-up
+MN,7,REP,"FISCHBACH, MICHELLE",90.21,1.0,REP,Michelle Fischbach,64.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+MN,8,REP,"STAUBER, PETER ALLEN",90.17,1.0,REP,"Peter Allen ""Pete"" Stauber",53.04,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,2,REP,"WAGNER, ANN L.",55.07,0.7,DEM,"Frederick Paul ""Fred"" ""FP"" Wellman",51.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,3,REP,"ONDER, ROBERT FOR JR.",61.11,0.8745,REP,"Robert Frank ""Bob"" Onder",52.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,4,REP,"ALFORD, MARK",68.62,0.9729,REP,Mark Alford,61.46,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,5,DEM,"CLEAVER II, EMANUEL",60.3,0.8563,DEM,Emanuel Cleaver,69.49,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,6,REP,"GRAVES, SAMUEL B. JR.",68.21,0.97,REP,Chris Stigall,58.65,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,7,REP,"BURLISON, ERIC",68.8,0.974,REP,Eric W. Burlison,62.15,False,House_OLS_2024_Coefs,Y,Valid match-up
+MO,8,REP,"SMITH, JASON T",72.35,0.9895,REP,Jason T. Smith,67.73,False,House_OLS_2024_Coefs,Y,Valid match-up
+MS,1,REP,"KELLY, JOHN TRENT",66.15,0.9524,REP,"John Trent ""Trent"" Kelly",58.01,False,House_OLS_2024_Coefs,Y,Valid match-up
+MS,2,DEM,"THOMPSON, BENNIE G.",60.22,0.8546,DEM,Bennie G. Thompson,67.91,False,House_OLS_2024_Coefs,Y,Valid match-up
+MS,3,REP,"GUEST, MICHAEL PATRICK",90.23,1.0,REP,Michael Patrick Guest,57.26,False,House_OLS_2024_Coefs,Y,Valid match-up
+MS,4,REP,"EZELL, WALTER MICHAEL",69.45,0.9778,REP,"Walter Michael ""Mike"" Ezell",60.87,False,House_OLS_2024_Coefs,Y,Valid match-up
+MT,1,REP,"FLINT, AARON",53.22,0.6305,DEM,"Samuel Kelley ""Sam"" Forstag",50.48,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+MT,2,REP,"DOWNING, TROY",63.07,0.9115,REP,Troy Downing,58.1,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,1,DEM,"DAVIS, DON",50.14,0.5056,DEM,"Donald Gene ""Don"" Davis",50.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,10,REP,"HARRIGAN, PAT",58.39,0.8071,REP,"Patrick Luke ""Pat"" Harrigan",49.63,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.6%)
+NC,11,REP,"EDWARDS, CHUCK",55.33,0.7091,DEM,"James Peterson ""Jamie"" Ager",57.13,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,12,DEM,"ADAMS, ALMA SHEALEY",69.83,0.9798,DEM,Alma Shealey Adams,81.23,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,13,REP,"KNOTT, BRAD",57.24,0.7728,DEM,Paul Jehu Barringer,50.55,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,14,REP,"MOORE, TIM",56.75,0.7572,DEM,LaKesha Shanese Womack,51.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,2,DEM,"ROSS, DEBORAH",50.52,0.5213,DEM,Deborah Koff Ross,75.08,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+NC,3,REP,"MURPHY, GREGORY FRANCIS DR.",90.14,1.0,DEM,Raymond Edward Smith,49.43,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.4%)
+NC,4,DEM,"FOUSHEE, VALERIE",69.15,0.9761,DEM,Valerie Paige Foushee,79.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,5,REP,"FOXX, VIRGINIA ANN",57.88,0.7922,DEM,"Charles Noble ""Chuck"" Hubbard",48.74,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 48.7%)
+NC,6,REP,"MCDOWELL, ADDISON",90.21,1.0,DEM,Cyril Anthony Jefferson,51.2,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,7,REP,"ROUZER, DAVID",57.16,0.7702,REP,David Cheston Rouzer,49.87,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.9%)
+NC,8,REP,"HARRIS, MARK E",58.02,0.7965,REP,Mark Everette Harris,50.36,False,House_OLS_2024_Coefs,Y,Valid match-up
+NC,9,REP,"HUDSON, RICHARD L. JR.",58.07,0.7978,DEM,Richard Neece Ojeda,51.15,False,House_OLS_2024_Coefs,Y,Valid match-up
+ND,0,REP,"FEDORCHAK, JULIE",90.2,1.0,REP,Julie Fedorchak,57.3,False,House_OLS_2024_Coefs,Y,Valid match-up
+NE,1,REP,"FLOOD, MIKE",58.3,0.8046,REP,Mike Flood,49.97,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 50.0%)
+NE,2,REP,"HARDING, BRINKER",50.51,0.5211,DEM,Denise Powell,56.64,False,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NE,3,REP,"SMITH, ADRIAN",74.56,0.9944,REP,Adrian M. Smith,71.04,False,House_OLS_2024_Coefs,Y,Valid match-up
+NH,1,DEM,"PAPPAS, CHRIS",52.81,0.6141,DEM,Stefany Amber Shaheen,56.95,False,House_OLS_2024_Coefs,Y,Valid match-up
+NH,2,DEM,"GOODLANDER, MAGGIE",52.93,0.6188,DEM,Maggie Goodlander,58.78,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,1,DEM,"NORCROSS, DONALD W",57.92,0.7933,DEM,Donald W. Norcross,70.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,10,DEM,"MCIVER, LAMONICA",72.14,0.9889,DEM,LaMonica R. McIver,84.75,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,11,DEM,"WAY, TAHESHA",56.55,0.7506,DEM,Analilia Mejia,42.1,True,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 42.1%)
+NJ,12,DEM,"HAMAWY, ADAM",60.66,0.8647,DEM,Adam Hamawy,70.61,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+NJ,2,REP,"VAN DREW, JEFF MR",57.04,0.7667,DEM,"Zachary ""Zack"" Mullock",51.13,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,3,DEM,"CONAWAY, HERB MD",54.16,0.6665,DEM,"Herbert ""Herb"" Conaway",62.92,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,4,REP,"SMITH, CHRISTOPHER H",64.76,0.9364,REP,"Christopher Henry ""Chris"" Smith",58.9,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,5,DEM,"GOTTHEIMER, JOSH",54.77,0.6889,DEM,"Joshua S. ""Josh"" Gottheimer",62.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,6,DEM,"PALLONE, FRANK JR",57.09,0.7681,DEM,Frank Pallone,69.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,7,REP,"KEAN, THOMAS H. JR.",52.03,0.5829,DEM,Rebecca Bennett,57.58,False,House_OLS_2024_Coefs,Y,Valid match-up
+NJ,9,DEM,"POU, NELIDA",52.61,0.6065,DEM,"Nelida ""Nellie"" Pou",67.04,False,House_OLS_2024_Coefs,Y,Valid match-up
+NM,1,DEM,"STANSBURY, MELANIE",55.71,0.7225,DEM,Melanie Ann Stansbury,63.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+NM,2,DEM,"VASQUEZ, GABRIEL",51.85,0.5758,DEM,"Gabriel ""Gabe"" Vasquez",58.75,False,House_OLS_2024_Coefs,Y,Valid match-up
+NM,3,DEM,"LEGER FERNANDEZ, TERESA",55.65,0.7204,DEM,Teresa Leger Fernandez,61.66,False,House_OLS_2024_Coefs,Y,Valid match-up
+NV,1,DEM,"TITUS, DINA",53.67,0.6476,DEM,"Alice Costandina ""Dina"" Titus",59.26,False,House_OLS_2024_Coefs,Y,Valid match-up
+NV,2,REP,"FLIPPO, DAVID",89.94,1.0,DEM,Teresa Francisca Benitez-Thompson,50.15,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NV,3,DEM,"LEE, SUSIE",51.43,0.5587,DEM,"Susan Kelley ""Susie"" Lee",59.51,False,House_OLS_2024_Coefs,Y,Valid match-up
+NV,4,DEM,"HORSFORD, STEVEN ALEXZANDER",53.78,0.652,DEM,Steven Alexzander Horsford,60.37,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,1,REP,"NICK, LALOTA",52.27,0.5928,REP,"Nicholas J. ""Nick"" LaLota",49.97,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 50.0%)
+NY,11,REP,"MALLIOTAKIS, NICOLE",59.95,0.848,REP,Nicole Malliotakis,54.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,12,DEM,"BORES, ALEXANDER",73.02,0.9913,DEM,Micah Charles Lasher,75.34,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NY,14,DEM,"OCASIO-CORTEZ, ALEXANDRIA",64.59,0.9342,DEM,Alexandria Ocasio-Cortez,76.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,15,DEM,"TORRES, RITCHIE JOHN",50.22,0.5089,DEM,Ritchie John Torres,74.04,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+NY,17,REP,"LAWLER, MICHAEL VINCENT",50.25,0.5104,DEM,"Caitlin ""Cait"" Conley",52.52,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,18,DEM,"RYAN, PATRICK",56.77,0.7581,DEM,"Patrick K. ""Pat"" Ryan",62.15,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,19,DEM,"RILEY, JOSH",51.23,0.5505,DEM,Josh Riley,56.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,2,REP,"GARBARINO, ANDREW",56.74,0.757,REP,Andrew R. Garbarino,49.67,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.7%)
+NY,20,DEM,"TONKO, PAUL DAVID",60.39,0.8586,DEM,Paul David Tonko,62.81,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,21,REP,"CONSTANTINO, ANTHONY THOMAS",58.98,0.8232,REP,Anthony Thomas Constantino,49.51,True,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 49.5%)
+NY,22,DEM,"MANNION, JOHN W",55.12,0.7015,DEM,John W. Mannion,57.76,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,23,REP,"LANGWORTHY, NICK",60.29,0.8561,REP,"Nicholas A. ""Nick"" Langworthy",59.34,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,24,REP,"TENNEY, CLAUDIA",60.41,0.859,REP,Claudia Tenney,59.42,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,25,DEM,"MORELLE, JOSEPH D",57.49,0.7807,DEM,"Joseph D. ""Joe"" Morelle",62.02,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,3,DEM,"SUOZZI, THOMAS",52.99,0.6215,DEM,"Thomas R. ""Tom"" Suozzi",53.86,False,House_OLS_2024_Coefs,Y,Valid match-up
+NY,4,DEM,"GILLEN, LAURA",52.83,0.6149,DEM,Laura Gillen,55.34,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+NY,7,DEM,"VALDEZ, CLAIRE",50.44,0.5183,DEM,Claire Valdez,80.39,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NY,9,DEM,"CLARKE, YVETTE D",72.24,0.9892,DEM,Yvette D. Clarke,77.11,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,1,DEM,"LANDSMAN, GREG",53.99,0.6598,DEM,Greg Landsman,54.38,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,10,REP,"TURNER, MICHAEL R REP.",57.64,0.785,DEM,Kristina Knickerbocker,49.34,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.3%)
+OH,12,REP,"BALDERSON, WILLIAM TROY",65.07,0.9403,REP,"William Troy ""Troy"" Balderson",59.39,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,13,DEM,"SYKES, EMILIA",51.41,0.558,DEM,Emilia Sykes,59.98,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,14,REP,"JOYCE, DAVID P.",61.01,0.8724,REP,"David P. ""Dave"" Joyce",55.03,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,15,REP,"CAREY, MIKE",55.14,0.7023,DEM,Don Ralph Leonard,51.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,4,REP,"JORDAN, JAMES D.",64.81,0.9371,REP,"James D. ""Jim"" Jordan",64.49,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,5,REP,"LATTA, ROBERT EDWARD",64.3,0.9302,REP,"Robert Edward ""Bob"" Latta",54.26,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,6,REP,"RULLI, MICHAEL",63.71,0.9217,REP,Michael A. Rulli,60.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,7,REP,"MILLER, MAX",56.83,0.7598,DEM,Brian K. Poindexter,54.89,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,8,REP,"DAVIDSON, WARREN",60.58,0.863,REP,Warren Davidson,52.14,False,House_OLS_2024_Coefs,Y,Valid match-up
+OH,9,DEM,"KAPTUR, MARCY HON. M.C.",50.3,0.5123,DEM,"Marcia Carolyn ""Marcy"" Kaptur",52.7,False,House_OLS_2024_Coefs,Y,Valid match-up
+OK,1,REP,"TEDFORD, MARK",61.18,0.876,REP,Mark Tedford,52.3,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+OK,2,REP,"BRECHEEN, JOSH",72.38,0.9896,REP,Josh Brecheen,67.96,False,House_OLS_2024_Coefs,Y,Valid match-up
+OK,3,REP,"LUCAS, FRANK D.",90.22,1.0,REP,Frank D. Lucas,63.96,False,House_OLS_2024_Coefs,Y,Valid match-up
+OK,4,REP,"COLE, TOM",66.01,0.951,REP,"Thomas Jeffery ""Tom"" Cole",57.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+OK,5,REP,"BICE, STEPHANIE",58.82,0.819,REP,Stephanie Bice,49.48,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.5%)
+OR,1,DEM,"BONAMICI, SUZANNE MS.",67.36,0.9636,DEM,Suzanne M. Bonamici,71.23,False,House_OLS_2024_Coefs,Y,Valid match-up
+OR,2,REP,"BENTZ, CLIFF",63.18,0.9134,REP,Cliff Bentz,61.42,False,House_OLS_2024_Coefs,Y,Valid match-up
+OR,3,DEM,"DEXTER, MAXINE",50.51,0.5209,DEM,Maxine E. Dexter,77.36,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
+OR,4,DEM,"HOYLE, VALERIE",53.84,0.6541,DEM,"Valerie ""Val"" Hoyle",53.65,False,House_OLS_2024_Coefs,Y,Valid match-up
+OR,5,DEM,"BYNUM, JANELLE",51.71,0.5703,DEM,Janelle S. Bynum,53.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+OR,6,DEM,"SALINAS, ANDREA",53.39,0.6368,DEM,Andrea Salinas,58.38,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,1,REP,"FITZPATRICK, BRIAN",54.72,0.687,DEM,"Robert J. ""Bob"" Harvie",52.88,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,10,REP,"PERRY, SCOTT",50.07,0.5027,DEM,Janelle Stelson,55.19,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,11,REP,"SMUCKER, LLOYD K.",60.59,0.863,REP,Lloyd K. Smucker,55.39,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,12,DEM,"LEE, SUMMER",55.77,0.7245,DEM,Summer Lynn Lee,65.68,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,13,REP,"JOYCE, JOHN",69.61,0.9786,REP,John Joyce,67.43,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,14,REP,"RESCHENTHALER, GUY MR.",63.41,0.9171,REP,Guy Lorin Reschenthaler,57.44,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,15,REP,"THOMPSON, GLENN MR.",67.42,0.9641,REP,"Glenn William ""G.T."" Thompson",63.78,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,16,REP,"KELLY, GEORGE J JR",61.23,0.8771,REP,"George Joseph ""Mike"" Kelly",53.83,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,17,DEM,"DELUZIO, CHRISTOPHER",53.67,0.6477,DEM,"Christopher Raphael ""Chris"" Deluzio",62.97,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,3,DEM,"STANFORD, ALA DR.",50.39,0.5159,DEM,"Christopher M. ""Chris"" Rabb",93.61,False,House_OLS_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+PA,4,DEM,"DEAN, MADELEINE",57.86,0.7918,DEM,Madeleine Dean Cunnane,67.26,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,5,DEM,"SCANLON, MARY GAY",62.84,0.9077,DEM,Mary Gay Scanlon,72.22,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,6,DEM,"HOULAHAN, CHRISSY",55.58,0.718,DEM,"Christina Jampoler ""Chrissy"" Houlahan",64.48,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,7,REP,"MACKENZIE, RYAN EDWARD",50.23,0.5093,DEM,"Robert R. ""Bob"" Brooks",56.29,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,8,REP,"BRESNAHAN, ROB",50.36,0.515,DEM,Paige Gebhardt Cognetti,54.48,False,House_OLS_2024_Coefs,Y,Valid match-up
+PA,9,REP,"MEUSER, DANIEL",66.66,0.9574,REP,"Daniel Philip ""Dan"" Meuser",61.44,False,House_OLS_2024_Coefs,Y,Valid match-up
+RI,1,DEM,"AMO, GABRIEL F",63.68,0.9213,DEM,"Gabriel Felix ""Gabe"" Amo",68.59,False,House_OLS_2024_Coefs,Y,Valid match-up
+RI,2,DEM,"MAGAZINER, SETH",57.29,0.7743,DEM,Seth M. Magaziner,61.92,False,House_OLS_2024_Coefs,Y,Valid match-up
+SC,1,REP,"MCCOWN, SAM DR",56.4,0.7457,DEM,Nancy S. Lacore,49.66,True,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 49.7%)
+SC,2,REP,"WILSON, JOE THE HON.",58.07,0.798,REP,"Addison Graves ""Joe"" Wilson",49.82,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.8%)
+SC,3,REP,"BIGGS, SHERI",69.44,0.9777,REP,"Sheryl S. ""Sheri"" Biggs",63.68,False,House_OLS_2024_Coefs,Y,Valid match-up
+SC,4,REP,"TIMMONS, WILLIAM R IV",59.57,0.8386,REP,William Richardson Timmons,51.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+SC,5,REP,"CLIMER, WES",61.22,0.8768,REP,"David W. ""Wes"" Climer",52.81,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+SC,6,DEM,"CLYBURN, JAMES E",60.07,0.8509,DEM,"James Enos ""Jim"" Clyburn",69.31,False,House_OLS_2024_Coefs,Y,Valid match-up
+SC,7,REP,"FRY, RUSSELL",62.25,0.8972,REP,Russell W. Fry,56.71,False,House_OLS_2024_Coefs,Y,Valid match-up
+SD,0,REP,"JACKLEY, MARTY",67.94,0.9681,REP,Marty J. Jackley,64.0,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TN,1,REP,"HARSHBARGER, DIANA",74.37,0.9941,REP,Diana Lynn Harshbarger,67.41,False,House_OLS_2024_Coefs,Y,Valid match-up
+TN,2,REP,"BURCHETT, TIM",65.64,0.9469,REP,Tim Burchett,57.73,False,House_OLS_2024_Coefs,Y,Valid match-up
+TN,3,REP,"FLEISCHMANN, CHARLES J",66.06,0.9515,REP,"Charles J. ""Chuck"" Fleischmann",57.59,False,House_OLS_2024_Coefs,Y,Valid match-up
+TN,4,REP,"DESJARLAIS, SCOTT HON.",68.18,0.9698,DEM,Victoria Isabel Broderick,48.87,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 48.9%)
+TN,5,REP,"HATCHER, CHARLIE",56.66,0.7543,REP,"Charles W. ""Charlie"" Hatcher",51.66,False,House_OLS_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TN,6,REP,"GARRETT, JOHNNY",64.62,0.9346,REP,Johnny C. Garrett,50.77,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TN,7,REP,"VAN EPPS, MATTHEW ROBERT",58.86,0.8199,REP,"Matthew Robert ""Matt"" Van Epps",50.27,False,House_OLS_2024_Coefs,Y,Valid match-up
+TN,8,REP,"KUSTOFF, DAVID",69.36,0.9773,REP,David Kustoff,51.63,False,House_OLS_2024_Coefs,Y,Valid match-up
+TN,9,DEM,"PEARSON, JUSTIN J.",69.13,0.976,REP,Brent Taylor,49.63,True,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 49.6%)
+TX,1,REP,"MORAN, NATHANIEL QUENTIN",90.19,1.0,REP,Nathaniel Quentin Moran,69.04,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,10,REP,"GOBER, CHRIS",62.31,0.8983,REP,Chris Gober,53.76,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,11,REP,"PFLUGER, AUGUST LEE II",90.11,1.0,REP,August Lee Pfluger,59.5,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,12,REP,"GOLDMAN, CRAIG",61.07,0.8737,REP,Craig Goldman,53.12,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,13,REP,"JACKSON, RONNY LYNN",90.16,1.0,REP,Ronny Lynn Jackson,65.26,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,14,REP,"WEBER, RANDY",65.27,0.9427,REP,Randy Weber,54.01,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,15,REP,"DE LA CRUZ, MONICA",55.15,0.7028,DEM,Bobby Pulido,62.32,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,16,DEM,"ESCOBAR, VERONICA",58.27,0.8035,DEM,Veronica Escobar,70.76,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,17,REP,"SESSIONS, PETE",63.41,0.9171,REP,"Peter Andrew ""Pete"" Sessions",53.56,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,18,DEM,"MENEFEE, CHRISTIAN",65.78,0.9485,DEM,Christian Dashaun Menefee,76.78,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,19,REP,"SELL, TOM",90.13,1.0,REP,Tom Sell,69.48,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,2,REP,"CRENSHAW, DANIEL",62.65,0.9044,REP,Steve Toth,50.98,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,20,DEM,"CASTRO, JOAQUIN",90.54,1.0,DEM,Joaquin Castro,77.61,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,21,REP,"TEIXEIRA, MARK CHARLES",60.71,0.8658,REP,"Mark Charles ""Tex"" Teixeira",54.52,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,22,REP,"NEHLS, TROY",60.05,0.8504,REP,Trever Nehls,51.82,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,23,REP,"GONZALES, ERNEST ANTHONY TONY II",59.93,0.8475,DEM,Katy Padilla Stout,52.13,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,24,REP,"VAN DUYNE, ELIZABETH ANN",58.48,0.8097,REP,"Elizabeth Ann ""Beth"" Van Duyne",53.43,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,25,REP,"WILLIAMS, ROGER",90.21,1.0,REP,Roger Williams,53.74,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,26,REP,"GILL, BRANDON",60.94,0.8708,REP,Brandon Gill,54.54,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,27,REP,"CLOUD, MICHAEL",63.15,0.9129,REP,Michael J. Cloud,51.15,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,28,DEM,"CUELLAR, HENRY R.",52.54,0.6036,DEM,Henry R. Cuellar,65.76,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,3,REP,"SELF, KEITH ALAN",60.3,0.8564,REP,Keith Alan Self,52.74,False,House_OLS_2024_Coefs,Y,Open Seat Matchup
+TX,30,DEM,"CROCKETT, JASMINE",90.36,1.0,DEM,Frederick D. Haynes,82.64,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,31,REP,"CARTER, JOHN R REP.",61.85,0.8896,REP,John Rice Carter,53.78,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,32,DEM,"BARRIOS, DAN F.",59.36,0.8333,REP,Jace Yarbrough,51.45,False,House_OLS_2024_Coefs,N,Open Seat Matchup
+TX,33,DEM,"ALLRED, COLIN",65.49,0.9452,DEM,Colin Allred,78.55,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,34,DEM,"GONZALEZ, VICENTE",50.85,0.535,DEM,Vicente GonzÃ¡lez,55.69,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,35,DEM,"GARCIA, JOHNNY",64.25,0.9295,DEM,Johnny C. Garcia,55.43,False,House_OLS_2024_Coefs,N,Open Seat Matchup
+TX,36,REP,"BABIN, BRIAN",65.8,0.9487,REP,Brian Babin,53.56,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,37,DEM,"CASAR, GREG",71.29,0.9861,DEM,"Gregorio ""Greg"" Casar",83.75,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,38,REP,"HUNT, WESLEY",60.39,0.8585,REP,Jon Bonck,51.54,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,4,REP,"FALLON, PATRICK",65.03,0.9399,REP,"Patrick ""Pat"" Fallon",56.06,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,5,REP,"GOODEN, LANCE",61.59,0.8845,REP,Lance Gooden,51.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,6,REP,"ELLZEY, JOHN KEVIN SR.",62.74,0.9061,REP,"John Kevin ""Jake"" Ellzey",52.16,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,7,DEM,"FLETCHER, ELIZABETH",59.62,0.84,DEM,"Elizabeth Pannill ""Lizzie"" Fletcher",70.84,False,House_OLS_2024_Coefs,Y,Valid match-up
+TX,8,REP,"STEINMANN, JESSICA HART",64.77,0.9365,REP,Jessica Hart Steinmann,53.21,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+TX,9,DEM,"VIRTS, TERRY",89.88,1.0,DEM,"Leticia ""Letty"" Gutierrez",57.55,False,House_OLS_2024_Coefs,N,Open Seat Matchup
+UT,1,REP,"OWEN, RILEY MONTGOMERY",62.52,0.9021,DEM,Ben McAdams,70.45,False,House_OLS_2024_Coefs,N,Open Seat Matchup
+UT,2,REP,"MOORE, BLAKE",60.55,0.8623,REP,Blake David Moore,49.72,True,House_OLS_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.7%)
+UT,3,REP,"MALOY, CELESTE",63.36,0.9163,REP,Celeste Maloy,56.4,False,House_OLS_2024_Coefs,Y,Valid match-up
+UT,4,REP,"KENNEDY, MIKE",64.51,0.9331,REP,"Michael S. ""Mike"" Kennedy",53.12,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,1,REP,"WITTMAN, ROBERT J. MR.",54.95,0.6954,DEM,Shannon Leigh Taylor,51.34,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,10,DEM,"SUBRAMANYAM, SUHAS",52.47,0.6006,DEM,Suhas Subramanyam,61.65,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,11,DEM,"CONNOLLY, GERALD EDWARD",64.08,0.9271,DEM,James R. Walkinshaw,74.34,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,2,REP,"KIGGANS, JENNIFER",51.3,0.5533,DEM,Elaine G. Luria,53.25,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,3,DEM,"SCOTT, ROBERT C",66.69,0.9577,DEM,"Robert Cortez ""Bobby"" Scott",72.91,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,5,REP,"MCGUIRE, JOHN J. MR. III",55.63,0.7196,REP,John J. McGuire,49.86,True,House_OLS_2024_Coefs,N,Open Seat Matchup | Plurality Win (<50% of Total Vote: 49.9%)
+VA,6,REP,"CLINE, BENJAMIN LEE",61.83,0.8892,REP,"Benjamin Lee ""Ben"" Cline",55.02,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,7,DEM,"VINDMAN, YEVGENY 'EUGENE'",51.3,0.5532,DEM,"Yevgeny S. ""Eugene"" Vindman",60.0,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,8,DEM,"BEYER, DONALD STERNOFF JR.",70.03,0.9808,DEM,"Donald Sternoff ""Don"" Beyer",79.49,False,House_OLS_2024_Coefs,Y,Valid match-up
+VA,9,REP,"GRIFFITH, H MORGAN",68.37,0.9712,REP,"H. Morgan ""Morgan"" Griffith",65.32,False,House_OLS_2024_Coefs,Y,Valid match-up
+VT,0,DEM,"BALINT, REBECCA 'BECCA'",90.53,1.0,DEM,"Rebecca ""Becca"" Balint",63.8,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,1,DEM,"DELBENE, SUZAN K",61.02,0.8725,DEM,Suzan Kay DelBene,67.48,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,3,DEM,"GLUESENKAMP PEREZ, MARIE",51.41,0.5579,DEM,Marie Gluesenkamp Perez,53.67,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,4,REP,"MCKINNEY, AMANDA",90.13,1.0,REP,Amanda McKinney,53.76,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+WA,5,REP,"BAUMGARTNER, MICHAEL JAMES",58.81,0.8187,REP,Michael James Baumgartner,52.22,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,6,DEM,"RANDALL, EMILY",56.08,0.7351,DEM,Emily Randall,62.47,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,7,DEM,"JAYAPAL, PRAMILA",77.82,0.998,DEM,Pramila Jayapal,87.6,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,8,DEM,"SCHRIER, KIM DR.",53.86,0.6548,DEM,Kim Schrier,57.09,False,House_OLS_2024_Coefs,Y,Valid match-up
+WA,9,DEM,"SMITH, D. ADAM",90.48,1.0,DEM,"David Adam ""Adam"" Smith",75.7,False,House_OLS_2024_Coefs,Y,Valid match-up
+WI,1,REP,"STEIL, BRYAN GEORGE",53.94,0.6582,DEM,Mitchell Berman,51.91,False,House_OLS_2024_Coefs,Y,Valid match-up
+WI,3,REP,"VAN ORDEN, DERRICK F. MR.",50.46,0.5189,DEM,Rebecca Cooke,52.43,False,House_OLS_2024_Coefs,Y,Valid match-up
+WI,5,REP,"FITZGERALD, SCOTT",61.89,0.8904,REP,Scott L. Fitzgerald,59.05,False,House_OLS_2024_Coefs,Y,Valid match-up
+WI,6,REP,"GROTHMAN, GLENN S.",59.36,0.8334,REP,Glenn S. Grothman,52.76,False,House_OLS_2024_Coefs,Y,Valid match-up
+WI,7,REP,"ALFONSO, MICHAEL",61.06,0.8734,REP,Michael Alfonso,56.4,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+WI,8,REP,"WIED, TONY",56.2,0.7392,REP,Tony Wied,53.9,False,House_OLS_2024_Coefs,Y,Valid match-up
+WV,1,REP,"MILLER, CAROL DEVINE",67.66,0.966,REP,Carol Devine Miller,57.06,False,House_OLS_2024_Coefs,Y,Valid match-up
+WV,2,REP,"MOORE, RILEY",66.91,0.9597,REP,Riley McGowan Moore,59.37,False,House_OLS_2024_Coefs,Y,Valid match-up
+WY,0,REP,"FRIESS, STEPHEN",70.31,0.9821,REP,"Charles Jan ""Chuck"" Gray",52.11,False,House_OLS_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary

@@ -13,10 +13,10 @@ from pathlib import Path
 # GLOBAL CONTROL FLAGS & CONFIGURATION
 # =========================================================
 GENERAL_ELECTION_ONLY = True
-MIN_SPENDING_THRESHOLD = 100
+MIN_SPENDING_THRESHOLD = 5000
 REDISTRICTING_YEARS = {2002, 2012, 2022}
 
-# Set to True to re-process historical files with P = 0.5 neutral encoding
+# Set to True to re-process historical files
 FORCE_RECALCULATE_HISTORICAL = False
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -34,7 +34,7 @@ cache_df_macro_chamber_path = os.path.join(
     cache_dir, 'cached_df_macro_chamber_1998_2024.csv'
 )
 
-NON_VOTING_DELEGATE_STATES = ['AS', 'GU', 'MP', 'PR', 'VI', 'DC']
+NON_VOTING_DELEGATE_MEMBERS = ['AS', 'GU', 'MP', 'PR', 'VI', 'DC']
 
 warnings.filterwarnings('ignore', category=FutureWarning)
 
@@ -53,7 +53,7 @@ def assign_P_value(pty_str):
     else:
         return 0.5
 
-def multi_layer_sanity_filter(df, min_spending_threshold=5000):
+def multi_layer_sanity_filter(df, min_spending_threshold):
     filter_results = []
     for idx, row in df.iterrows():
         reasons = []
@@ -88,19 +88,56 @@ def compute_macro_stats(fec_yr_df, yr):
     """Generates standardized macro trend aggregations for a single election year."""
     if fec_yr_df.empty: return None
     
-    is_dem = fec_yr_df['cand_pty_aff'].isin(['DEM', 'DEMOCRATIC PARTY'])
-    is_rep = fec_yr_df['cand_pty_aff'].isin(['REP', 'REPUBLICAN PARTY'])
+    # 1. Standardize and clean party strings
+    pty_clean = fec_yr_df['cand_pty_aff'].astype(str).str.strip().str.upper()
+    
+    dem_variants = ['DEM', 'DEMOCRATIC', 'DEMOCRATIC PARTY', 'DFL', 'DEMOCRATIC-FARMER-LABOR']
+    rep_variants = ['REP', 'REPUBLICAN', 'REPUBLICAN PARTY', 'GOP']
+    
+    is_dem = pty_clean.isin(dem_variants)
+    is_rep = pty_clean.isin(rep_variants)
     is_ind = ~(is_dem | is_rep)
     
-    incs = fec_yr_df[fec_yr_df['cand_ici'].astype(str).str.upper() == 'I']
-    chals = fec_yr_df[fec_yr_df['cand_ici'].astype(str).str.upper() == 'C']
+    incs = fec_yr_df[fec_yr_df['cand_ici'].astype(str).str.upper() == 'I'].copy()
+    chals = fec_yr_df[fec_yr_df['cand_ici'].astype(str).str.upper() == 'C'].copy()
     tot_incs = len(incs)
+    
+    if tot_incs == 0:
+        return None
+
+    incs_pty = incs['cand_pty_aff'].astype(str).str.strip().str.upper()
+    dem_incs = incs_pty.isin(dem_variants).sum()
+    rep_incs = incs_pty.isin(rep_variants).sum()
+    ind_incs = tot_incs - (dem_incs + rep_incs)
+
+    # Calculate winner shares if head-to-head race records are available for the year
+    inc_win_pct, chal_win_pct = np.nan, np.nan
+    dem_win_pct, rep_win_pct, ind_win_pct = np.nan, np.nan, np.nan
+
+    df_h2h_yr = df_all[df_all['year'] == yr]
+
+    if df_h2h_yr is not None and not df_h2h_yr.empty:
+        # Assuming CV > 50 indicates a challenger win in two-party races
+        total_races = len(df_h2h_yr.dropna(subset=['CV']))
+        if total_races > 0:
+            chal_wins = (df_h2h_yr['CV'] > 50).sum()
+            inc_wins = total_races - chal_wins
+            
+            inc_win_pct = (inc_wins / total_races) * 100
+            chal_win_pct = (chal_wins / total_races) * 100
+
+            dem_wins = ((df_h2h_yr['P'] == 1.0) & (df_h2h_yr['CV'] > 50)) | ((df_h2h_yr['P'] == 0.0) & (df_h2h_yr['CV'] <= 50))
+            rep_wins = ((df_h2h_yr['P'] == 0.0) & (df_h2h_yr['CV'] > 50)) | ((df_h2h_yr['P'] == 1.0) & (df_h2h_yr['CV'] <= 50))
+            
+            dem_win_pct = (dem_wins.sum() / total_races) * 100
+            rep_win_pct = (rep_wins.sum() / total_races) * 100
+            ind_win_pct = 100.0 - (dem_win_pct + rep_win_pct)
     
     return {
         'year': yr,
-        'dem_incs_pct': len(incs[incs['cand_pty_aff'].isin(['DEM', 'DEMOCRATIC PARTY'])]) / tot_incs if tot_incs else 0,
-        'rep_incs_pct': len(incs[incs['cand_pty_aff'].isin(['REP', 'REPUBLICAN PARTY'])]) / tot_incs if tot_incs else 0,
-        'ind_incs_pct': len(incs[~incs['cand_pty_aff'].isin(['DEM', 'DEMOCRATIC PARTY', 'REP', 'REPUBLICAN PARTY'])]) / tot_incs if tot_incs else 0,
+        'dem_incs_pct': dem_incs / tot_incs,
+        'rep_incs_pct': rep_incs / tot_incs,
+        'ind_incs_pct': ind_incs / tot_incs,
         'inc_exp': incs['total_expenditure'].sum(),
         'chal_exp': chals['total_expenditure'].sum(),
         'dem_exp': fec_yr_df.loc[is_dem, 'total_expenditure'].sum(),
@@ -114,7 +151,12 @@ def compute_macro_stats(fec_yr_df, yr):
         'rep_ind': fec_yr_df.loc[is_rep, 'total_indirect_spending'].sum(),
         'ind_dir': fec_yr_df.loc[is_ind, 'candidate_raised_spending'].sum(),
         'ind_com': fec_yr_df.loc[is_ind, 'party_committee_spending_total'].sum(),
-        'ind_ind': fec_yr_df.loc[is_ind, 'total_indirect_spending'].sum()
+        'ind_ind': fec_yr_df.loc[is_ind, 'total_indirect_spending'].sum(),
+        'inc_win_pct': inc_win_pct,
+        'chal_win_pct': chal_win_pct,
+        'dem_win_pct': dem_win_pct,
+        'rep_win_pct': rep_win_pct,
+        'ind_win_pct': ind_win_pct
     }
 
 # =========================================================
@@ -140,7 +182,7 @@ def load_year_fec_data(year, base_dir, general_only=True):
     df_webl['clean_receipts'] = df_webl['ttl_receipts'] - df_webl['trans_from_auth'].fillna(0)
     df_webl['office_letter'] = df_webl['cand_id'].str[0]
     df_webl = df_webl[df_webl['office_letter'].isin(['H', 'S'])].copy()
-    df_webl = df_webl[~df_webl['cand_office_st'].str.upper().isin(NON_VOTING_DELEGATE_STATES)].copy()
+    df_webl = df_webl[~df_webl['cand_office_st'].str.upper().isin(NON_VOTING_DELEGATE_MEMBERS)].copy()
     df_webl = df_webl[df_webl['ttl_disb'] > 0].copy()
 
     filter_df = multi_layer_sanity_filter(df_webl, min_spending_threshold=MIN_SPENDING_THRESHOLD)
@@ -168,8 +210,8 @@ def load_year_fec_data(year, base_dir, general_only=True):
     else:
         df_webl_sorted = df_webl.copy()
 
-    idx_dem_sorted = (df_webl_sorted['cand_pty_aff'].isin(['DEM', 'DEMOCRATIC', 'DEMOCRATIC PARTY', 'DFL'])) & (df_webl_sorted['cand_ici'] != 'I')
-    idx_rep_sorted = (df_webl_sorted['cand_pty_aff'].isin(['REP', 'REPUBLICAN', 'REPUBLICAN PARTY', 'GOP'])) & (df_webl_sorted['cand_ici'] != 'I')
+    idx_dem_sorted = df_webl_sorted['cand_pty_aff'].isin(['DEM', 'DEMOCRATIC', 'DEMOCRATIC PARTY', 'DFL'])
+    idx_rep_sorted = df_webl_sorted['cand_pty_aff'].isin(['REP', 'REPUBLICAN', 'REPUBLICAN PARTY', 'GOP'])
 
     main_dems = df_webl_sorted.loc[idx_dem_sorted].drop_duplicates(subset=['race_id'], keep='first').set_index('race_id')['cand_id'].to_dict()
     main_reps = df_webl_sorted.loc[idx_rep_sorted].drop_duplicates(subset=['race_id'], keep='first').set_index('race_id')['cand_id'].to_dict()
@@ -304,19 +346,16 @@ else:
 
     hist_years = list(range(1998, 2025, 2))
     all_years_pairs = []
-    macro_data = []
 
+    # =========================================================
+    # PASS 1: BUILD HEAD-TO-HEAD MATCHUP DATASET (df_all)
+    # =========================================================
     for yr in hist_years:
-        print(f"    Processing Historical Year {yr}...")
+        print(f"    [Pass 1] Processing H2H Races for Year {yr}...")
         fec_yr_df = load_year_fec_data(yr, BASE_DIR, general_only=GENERAL_ELECTION_ONLY)
         if fec_yr_df.empty:
             continue
-        
-        # MACRO TREND AGGREGATIONS
-        macro_stat = compute_macro_stats(fec_yr_df, yr)
-        if macro_stat: macro_data.append(macro_stat)
 
-        # H2H MATCHUP DATA PREP
         hist_yr_h = df_hist_house[df_hist_house['year'] == yr].copy()
         hist_yr_dem_rep_h = hist_yr_h[hist_yr_h['party'].astype(str).str.upper().isin(['DEMOCRAT', 'DEMOCRATIC', 'REPUBLICAN', 'DEM', 'REP'])].copy()
         
@@ -347,7 +386,6 @@ else:
                 inc = incumbents.nlargest(1, 'total_expenditure').iloc[0]
                 chal = challengers.nlargest(1, 'total_expenditure').iloc[0]
                 
-                # Neutral P encoding for historical dataset
                 P = assign_P_value(chal['cand_pty_aff'])
                 chal_party_code = 'DEM' if P == 1.0 else ('REP' if P == 0.0 else 'IND/OTH')
 
@@ -397,11 +435,28 @@ else:
                 })
 
     df_all = pd.DataFrame(all_years_pairs)
+
+    # =========================================================
+    # PASS 2: BUILD MACRO TREND AGGREGATIONS (df_macro)
+    # =========================================================
+    macro_data = []
+    for yr in hist_years:
+        print(f"    [Pass 2] Computing Macro Win Rates for Year {yr}...")
+        fec_yr_df = load_year_fec_data(yr, BASE_DIR, general_only=GENERAL_ELECTION_ONLY)
+        if fec_yr_df.empty:
+            continue
+            
+        df_h2h_yr = df_all[df_all['year'] == yr]
+        macro_stat = compute_macro_stats(fec_yr_df, yr)
+        if macro_stat: 
+            macro_data.append(macro_stat)
+
     df_macro = pd.DataFrame(macro_data)
 
+    # SAVE COMPLETED CHECKPOINTS
     df_all.to_csv(cache_df_all_path, index=False)
     df_macro.to_csv(cache_df_macro_path, index=False)
-    print("--> CHECKPOINT CREATED: Saved 1998-2024 processed data to cache directory.")
+    print("--> CHECKPOINT CREATED: Saved 1998-2024 processed data and win percentages to cache directory.")
 
 if (
     not FORCE_RECALCULATE_HISTORICAL
@@ -745,6 +800,7 @@ plot_model_time_series(pd.DataFrame(model1_res), "House Challenger Vote Share (C
 plot_model_time_series(pd.DataFrame(model2_res), "House Incumbent Expenditure (IE) OLS Standardized Coefficients", "model2_standardized.png", ['CE', 'P', 'CPS', 'IP', 'YRS'])
 plot_model_time_series(pd.DataFrame(model3_res), "Senate Challenger Vote Share (CV) Semilog Standardized Coefficients", "model3_standardized_senate.png", ['lnCE', 'lnIE', 'P'])
 
+
 def plot_macro_trends(df_macro, title_scope='Congressional', filename_prefix='macro_'):
     
     def plot_trend(ax_or_plt, x, y, color, label, marker='o', linestyle='-', alpha=1.0, linewidth=1.5):
@@ -757,7 +813,7 @@ def plot_macro_trends(df_macro, title_scope='Congressional', filename_prefix='ma
         if curr_mask.any():
             ax_or_plt.plot(x[curr_mask], y[curr_mask], color=color, marker=marker, markerfacecolor='white', markeredgewidth=1.5, linestyle='None', alpha=alpha)
 
-    # Figure 1: Incumbents by Party Stackplot
+    # Figure 1: Incumbents Up for Election by Party Stackplot
     plt.figure(figsize=(10, 6))
     plt.stackplot(df_macro['year'], df_macro['dem_incs_pct']*100, df_macro['rep_incs_pct']*100, df_macro['ind_incs_pct']*100, 
                   labels=['Democrat', 'Republican', 'Other'], colors=['#1f77b4', '#d62728', '#2ca02c'], alpha=0.8)
@@ -765,9 +821,9 @@ def plot_macro_trends(df_macro, title_scope='Congressional', filename_prefix='ma
     if (df_macro['year'] > 2024).any():
         plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
         plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
-        plt.title(f'Percentage of {title_scope} Incumbents by Party (1998-2026)', fontweight='bold')
+        plt.title(f'Percentage of {title_scope} Incumbents Up for Election by Party (1998-2026)', fontweight='bold')
     else:
-        plt.title(f'Percentage of {title_scope} Incumbents by Party (1998-2024)', fontweight='bold')
+        plt.title(f'Percentage of {title_scope} Incumbents Up for Election by Party (1998-2024)', fontweight='bold')
 
     plt.gca().yaxis.set_major_locator(plt.MultipleLocator(10))
     plt.ylabel('Percentage (%)')
@@ -778,38 +834,64 @@ def plot_macro_trends(df_macro, title_scope='Congressional', filename_prefix='ma
     plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}incumbents_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
-    # Figure 2: Incumbents vs Challengers Spline
-    plt.figure(figsize=(10, 6))
+    # Figure 2: Incumbents vs Challengers Expenditure & Win %
+    plt.figure(figsize=(11, 6))
     total_ici = df_macro['inc_exp'] + df_macro['chal_exp']
-    plot_trend(plt, df_macro['year'], (df_macro['inc_exp'] / total_ici) * 100, 'purple', 'Incumbents')
-    plot_trend(plt, df_macro['year'], (df_macro['chal_exp'] / total_ici) * 100, 'orange', 'Challengers')
-    plt.title(f'Share of {title_scope} Campaign Expenditures: Incumbents vs Challengers', fontweight='bold')
-    plt.ylabel('Share of Expenditure (%)')
+    inc_exp_pct = (df_macro['inc_exp'] / total_ici) * 100
+    chal_exp_pct = (df_macro['chal_exp'] / total_ici) * 100
+
+    # Expenditure Shares (Dashed Lines)
+    plot_trend(plt, df_macro['year'], inc_exp_pct, 'purple', 'Incumbent Expenditure Share (%)', linestyle='--')
+    plot_trend(plt, df_macro['year'], chal_exp_pct, 'orange', 'Challenger Expenditure Share (%)', linestyle='--')
+
+    # Winner Percentages (Solid Lines)
+    if 'inc_win_pct' in df_macro.columns and df_macro['inc_win_pct'].notna().any():
+        plot_trend(plt, df_macro['year'], df_macro['inc_win_pct'], 'purple', 'Incumbent Win Rate (%)', linestyle='-')
+        plot_trend(plt, df_macro['year'], df_macro['chal_win_pct'], 'orange', 'Challenger Win Rate (%)', linestyle='-')
+
+    plt.title(f'Share of {title_scope} Campaign Expenditures and Win Rates: Incumbents vs Challengers', fontweight='bold')
+    plt.ylabel('Percentage (%)')
     plt.ylim(0, 100)
     plt.xlabel('Election Year')
-    plt.legend()
+    plt.legend(loc='center left', bbox_to_anchor=(1, 0.5), frameon=True)
     plt.grid(True, linestyle=':', alpha=0.6)
+
     if (df_macro['year'] > 2024).any():
-            plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
-            plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
+        plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
+        plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
+
     plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}expenditure_inc_vs_chal.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
-    # Figure 3: Expenditures by Party
-    plt.figure(figsize=(10, 6))
+    # Figure 3: Expenditures by Party and Win %
+    plt.figure(figsize=(11, 6))
     total_party = df_macro['dem_exp'] + df_macro['rep_exp'] + df_macro['ind_exp']
-    plot_trend(plt, df_macro['year'], (df_macro['dem_exp'] / total_party) * 100, 'blue', 'Democrats')
-    plot_trend(plt, df_macro['year'], (df_macro['rep_exp'] / total_party) * 100, 'red', 'Republicans')
-    plot_trend(plt, df_macro['year'], (df_macro['ind_exp'] / total_party) * 100, 'green', 'Other')
-    plt.title(f'Share of {title_scope} Campaign Expenditures by Party', fontweight='bold')
-    plt.ylabel('Share of Expenditure (%)')
+    dem_exp_pct = (df_macro['dem_exp'] / total_party) * 100
+    rep_exp_pct = (df_macro['rep_exp'] / total_party) * 100
+    ind_exp_pct = (df_macro['ind_exp'] / total_party) * 100
+
+    # Expenditure Shares (Dashed Lines)
+    plot_trend(plt, df_macro['year'], dem_exp_pct, 'blue', 'Democrat Expenditure Share (%)', linestyle='--')
+    plot_trend(plt, df_macro['year'], rep_exp_pct, 'red', 'Republican Expenditure Share (%)', linestyle='--')
+    plot_trend(plt, df_macro['year'], ind_exp_pct, 'green', 'Other Expenditure Share (%)', linestyle='--')
+
+    # Winner Percentages (Solid Lines)
+    if 'dem_win_pct' in df_macro.columns and df_macro['dem_win_pct'].notna().any():
+        plot_trend(plt, df_macro['year'], df_macro['dem_win_pct'], 'blue', 'Democrat Win Rate (%)', linestyle='-')
+        plot_trend(plt, df_macro['year'], df_macro['rep_win_pct'], 'red', 'Republican Win Rate (%)', linestyle='-')
+        plot_trend(plt, df_macro['year'], df_macro['ind_win_pct'], 'green', 'Other Win Rate (%)', linestyle='-')
+
+    plt.title(f'Share of {title_scope} Campaign Expenditures and Win Rates by Party', fontweight='bold')
+    plt.ylabel('Percentage (%)')
     plt.ylim(0, 100)
     plt.xlabel('Election Year')
-    plt.legend()
+    plt.legend(loc='center left', bbox_to_anchor=(1, 0.5), frameon=True)
     plt.grid(True, linestyle=':', alpha=0.6)
+
     if (df_macro['year'] > 2024).any():
-            plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
-            plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
+        plt.axvline(2024, color='black', linestyle='--', alpha=0.5)
+        plt.text(2024.2, 5, '2026\nPartial\nData', fontsize=9, alpha=0.8)
+
     plt.savefig(os.path.join(output_fig_dir, f'{filename_prefix}expenditure_by_party.png'), dpi=300, bbox_inches='tight')
     plt.close()
 
@@ -1021,7 +1103,7 @@ def generate_2026_spending_timeline_plots(candidate_summary, output_dir):
     )
     ie_data = ie_data[
         ie_data['can_office'].isin(['H', 'S'])
-        & ~ie_data['can_office_state'].isin(NON_VOTING_DELEGATE_STATES)
+        & ~ie_data['can_office_state'].isin(NON_VOTING_DELEGATE_MEMBERS)
         & ie_data['support_opposition'].isin(['S', 'O'])
     ].dropna(subset=['party_group', 'dissem_date', 'exp_amo']).copy()
     ie_data['report_month'] = ie_data['dissem_date'].dt.to_period('M')
@@ -1369,6 +1451,21 @@ else:
     # ---------------------------------------------------------
     # 5. COMPUTE PREDICTIONS AND EXPORT
     # ---------------------------------------------------------
+    def build_pred_output(df, cv_series, rmse, model_name, is_senate=False):
+            cols = ['state'] if is_senate else ['state', 'district']
+            out = df[cols].copy()
+            chal_win = cv_series > 50
+            
+            out['Party'] = np.where(chal_win, df['chal_party_code'], df['inc_party_code'])
+            out['predicted_winner'] = np.where(chal_win, df['chal_name'], df['inc_name'])
+            out['predicted_winner_vote_share'] = np.where(chal_win, cv_series, 100 - cv_series).round(2)
+            out['confidence'] = stats.norm.cdf(abs(cv_series - 50) / rmse).round(4)
+            out['model_type'] = model_name
+            out['Incumbent (Y/N)'] = np.where(chal_win, 'N', 'Y')
+            out['NOTES'] = df['notes']
+            return out
+
+    
     c24_m1 = df_coefs_m1[df_coefs_m1['year'] == 2024].iloc[0] if not df_coefs_m1.empty else None
     c24_m3 = df_coefs_m3[df_coefs_m3['year'] == 2024].iloc[0] if not df_coefs_m3.empty else None
     rmse_m1 = rmses_m1[-1] if rmses_m1 else 1.0
@@ -1384,20 +1481,6 @@ else:
     cMean_m3 = df_coefs_m3.drop('year', axis=1, errors='ignore').mean() if not df_coefs_m3.empty else None
     rmse_mean_m1 = np.mean(rmses_m1) if rmses_m1 else 1.0
     rmse_mean_m3 = np.mean(rmses_m3) if rmses_m3 else 1.0
-
-    def build_pred_output(df, cv_series, rmse, model_name, is_senate=False):
-        cols = ['state'] if is_senate else ['state', 'district']
-        out = df[cols].copy()
-        chal_win = cv_series > 50
-        
-        out['Party'] = np.where(chal_win, df['chal_party_code'], df['inc_party_code'])
-        out['predicted_winner'] = np.where(chal_win, df['chal_name'], df['inc_name'])
-        out['predicted_winner_vote_share'] = np.where(chal_win, cv_series, 100 - cv_series).round(2)
-        out['confidence'] = stats.norm.cdf(abs(cv_series - 50) / rmse).round(4)
-        out['model_type'] = model_name
-        out['Incumbent (Y/N)'] = np.where(chal_win, 'N', 'Y')
-        out['NOTES'] = df['notes']
-        return out
 
     # House Export (Using M1 Only)
     if not df_pred_house.empty and c24_m1 is not None:
