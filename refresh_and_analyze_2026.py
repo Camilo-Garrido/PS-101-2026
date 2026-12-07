@@ -421,6 +421,34 @@ def lookup_2026_actual_winner(gp_race_df: pd.DataFrame):
     return win_party, win_name, win_total_share, is_plurality_under_50
 
 
+def incumbent_ran_in_2026_general(gp_race_df: pd.DataFrame, inc_row: pd.Series) -> bool:
+    """Returns True if the FEC-coded incumbent actually ran in the 2026 general election."""
+    if gp_race_df.empty:
+        return False
+
+    # Exclude write-in entries from general-election ballot verification
+    balloted_mask = ~gp_race_df["Balloted party(ies)"].fillna("").astype(str).str.upper().str.contains("WRITE-IN")
+    gp_balloted = gp_race_df[balloted_mask]
+    if gp_balloted.empty:
+        return False
+
+    # 1. Exact FEC candidate ID match
+    inc_id = str(inc_row["cand_id"]).strip().upper()
+    if inc_id and (gp_balloted["fec_id_clean"] == inc_id).any():
+        return True
+
+    # 2. Fallback: last-name match when FEC identifier is blank in Green Papers
+    raw_fec_name = str(inc_row["cand_name"]).strip().upper()
+    fec_last = re.sub(r"[^A-Z]", "", raw_fec_name.split(",")[0])
+    if len(fec_last) >= 3:
+        gp_no_id = gp_balloted[gp_balloted["fec_id_clean"] == ""]
+        for gp_last_raw in gp_no_id["Last"].dropna().astype(str):
+            gp_last = re.sub(r"[^A-Z]", "", gp_last_raw.upper())
+            if gp_last == fec_last:
+                return True
+
+    return False
+
 # =========================================================
 # CORE HELPER FUNCTIONS
 # =========================================================
@@ -1171,6 +1199,8 @@ if not hist_2024_house.empty:
             }
 
 pairs_2026 = []
+excluded_non_running_inc = 0
+
 if not fec_2026.empty:
     for race_id, group in fec_2026.groupby("race_id"):
         chamber = "H" if race_id.startswith("H_") else "S"
@@ -1181,14 +1211,20 @@ if not fec_2026.empty:
             inc = incumbents.nlargest(1, "total_expenditure").iloc[0]
             chal = challengers.nlargest(1, "total_expenditure").iloc[0]
 
-            P = assign_P_value(chal["cand_pty_aff"])
-            chal_party_code = "DEM" if P == 1.0 else ("REP" if P == 0.0 else "IND/OTH")
-
             gp_race = (
                 df_gp_2026[df_gp_2026["race_id"] == race_id]
                 if not df_gp_2026.empty
                 else pd.DataFrame()
             )
+
+            # Exclude races where the FEC incumbent retired or lost their primary
+            if not df_gp_2026.empty and not incumbent_ran_in_2026_general(gp_race, inc):
+                excluded_non_running_inc += 1
+                continue
+
+            P = assign_P_value(chal["cand_pty_aff"])
+            chal_party_code = "DEM" if P == 1.0 else ("REP" if P == 0.0 else "IND/OTH")
+
             inc_votes, chal_votes = lookup_2026_pair_votes(gp_race, inc, chal)
             if (
                 pd.notna(inc_votes)
@@ -1270,6 +1306,12 @@ if not df_2026_pairs.empty:
     df_all = pd.concat([df_all_hist, df_2026_pairs], ignore_index=True)
 else:
     df_all = df_all_hist.copy()
+
+if excluded_non_running_inc > 0:
+    print(
+        f"--> Excluded {excluded_non_running_inc} races where the FEC incumbent "
+        "did not run in the 2026 general election (primary loss or retirement)."
+    )
 
 # Build combined macro datasets (1998-2026)
 if not fec_2026.empty:
@@ -1627,9 +1669,23 @@ def add_partial_disclaimer_footer(fig):
     )
 
 
-def plot_model_time_series(df_res, model_title, filename, vars_to_plot):
+def plot_model_time_series(
+    df_res, model_title, filename, vars_to_plot, highlight_redistricting=True
+):
     if df_res.empty:
         return
+
+    VAR_LABELS = {
+        "CE": "Challenger Expenditure (CE)",
+        "IE": "Incumbent Expenditure (IE)",
+        "P": "Party (P)",
+        "CPS": "Challenger's Party Strength (CPS)",
+        "IP": "Incumbent Primary Opposition (IP)",
+        "YRS": "Years in Office (YRS)",
+        "lnCE": "Log Challenger Expenditure (lnCE)",
+        "lnIE": "Log Incumbent Expenditure (lnIE)",
+    }
+
     fig, axes = plt.subplots(
         len(vars_to_plot), 1, figsize=(10.5, 3.2 * len(vars_to_plot)), sharex=True
     )
@@ -1667,10 +1723,15 @@ def plot_model_time_series(df_res, model_title, filename, vars_to_plot):
         # 1998-2024 FEC Final Estimates
         if mod_final_mask.any():
             fec_df = vdf.loc[mod_final_mask]
-            for is_redistricting, year_df in (
-                (False, fec_df[~fec_df["year"].isin(REDISTRICTING_YEARS)]),
-                (True, fec_df[fec_df["year"].isin(REDISTRICTING_YEARS)]),
-            ):
+            groups = (
+                (
+                    (False, fec_df[~fec_df["year"].isin(REDISTRICTING_YEARS)]),
+                    (True, fec_df[fec_df["year"].isin(REDISTRICTING_YEARS)]),
+                )
+                if highlight_redistricting
+                else ((False, fec_df),)
+            )
+            for is_redistricting, year_df in groups:
                 if year_df.empty:
                     continue
                 ax.errorbar(
@@ -1718,7 +1779,8 @@ def plot_model_time_series(df_res, model_title, filename, vars_to_plot):
             )
 
         ax.axhline(0, color="red", linestyle="--", alpha=0.7)
-        ax.set_title(f"Effect of {var} Over Time (Standardized)")
+        var_display = VAR_LABELS.get(var, var)
+        ax.set_title(f"Effect of {var_display} Over Time (Standardized)")
         ax.set_ylabel("Std. Coefficient (\u03B2)")
         ax.grid(True, linestyle=":", alpha=0.6)
         ax.legend(loc="lower right", fontsize=8)
@@ -1760,6 +1822,7 @@ plot_model_time_series(
     "Senate Challenger Vote Share (CV) Semilog Standardized Coefficients (1972-2026)",
     "model3_standardized_senate.png",
     ["lnCE", "lnIE", "P"],
+    highlight_redistricting=False,
 )
 
 
@@ -2201,7 +2264,7 @@ def generate_2026_spending_timeline_plots(candidate_summary, output_dir):
             markersize=3,
             label=party,
         )
-    ax.set_title("2026 Midterm Spending by Party (Partial FEC Reports)", fontweight="bold")
+    ax.set_title("2026 Midterm Spending by Party", fontweight="bold")
     ax.set_xlabel("Month")
     style_spending_axis(ax)
     fig.text(
@@ -2243,7 +2306,7 @@ def generate_2026_spending_timeline_plots(candidate_summary, output_dir):
         ax.set_title(party)
         style_spending_axis(ax)
     axes[-1].set_xlabel("Month")
-    fig.suptitle("2026 Midterm Spending by Type and Party (Partial)", fontsize=14, fontweight="bold")
+    fig.suptitle("2026 Midterm Spending by Type and Party", fontsize=14, fontweight="bold")
     fig.text(
         0.5,
         0.01,

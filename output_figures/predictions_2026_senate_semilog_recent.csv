@@ -1,36 +1,36 @@
 state,Party,predicted_winner,predicted_two_party_share,confidence_head_to_head,reported_actual_party_partial,reported_actual_winner_partial,reported_actual_total_vote_share_partial,plurality_win_under_50pct,model_type,Incumbent (Y/N),NOTES
-AK,REP,"SULLIVAN, DAN",62.57,0.6861,DEM,Mary Sattler Peltola,50.28,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-AL,REP,"MOORE, FELIX BARRY",68.7,0.7646,REP,"Felix Barry ""Barry"" Moore",54.69,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-AR,REP,"COTTON, THOMAS",67.2,0.7464,REP,"Thomas B. ""Tom"" Cotton",54.21,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-CO,DEM,"HICKENLOOPER, JOHN W.",50.05,0.5008,DEM,John W. Hickenlooper,60.5,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-DE,REP,"KATZ, MICHAEL S DR.",51.36,0.521,DEM,"Christopher A. ""Chris"" Coons",63.38,False,Senate_Semilog_2024_Coefs,N,Valid match-up
-FL,REP,"MOODY, ASHLEY",63.49,0.6985,REP,Ashley Moody,50.86,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-GA,REP,"CARTER, EARL LEROY",53.13,0.548,DEM,"Thomas Jonathan ""Jon"" Ossoff",59.03,False,Senate_Semilog_2024_Coefs,N,Valid match-up
-IA,REP,"ARENHOLZ, ASHLEY HINSON",57.34,0.6114,DEM,"Joshua ""Josh"" Turek",50.51,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AK,REP,"SULLIVAN, DAN",62.37,0.6833,DEM,Mary Sattler Peltola,50.14,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+AL,REP,"MOORE, FELIX BARRY",68.73,0.7649,REP,"Felix Barry ""Barry"" Moore",54.69,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+AR,REP,"COTTON, THOMAS",67.08,0.7448,REP,"Thomas B. ""Tom"" Cotton",54.21,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+CO,DEM,"HICKENLOOPER, JOHN W.",50.6,0.5092,DEM,John W. Hickenlooper,60.5,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+DE,REP,"KATZ, MICHAEL S DR.",51.23,0.5189,DEM,"Christopher A. ""Chris"" Coons",63.38,False,Senate_Semilog_2024_Coefs,N,Valid match-up
+FL,REP,"MOODY, ASHLEY",63.6,0.7,REP,Ashley Moody,50.86,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+GA,REP,"COLLINS, MICHAEL A JR",52.95,0.5452,DEM,"Thomas Jonathan ""Jon"" Ossoff",59.03,False,Senate_Semilog_2024_Coefs,N,Valid match-up
+IA,REP,"ARENHOLZ, ASHLEY HINSON",57.24,0.6099,DEM,"Joshua ""Josh"" Turek",50.51,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
 ID,REP,"LAVE, DENNY",67.59,0.7511,REP,"James E. ""Jim"" Risch",56.5,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-IL,REP,"TRACY, DON",57.1,0.6079,DEM,Juliana Stratton,62.03,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-KS,REP,"MARSHALL, ROGER W",61.03,0.6646,DEM,Adam Hamilton,51.02,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-KY,REP,"BARR, GARLAND ANDY",64.27,0.7088,REP,"Garland ""Andy"" Barr",54.99,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-LA,REP,"LETLOW, JULIA",63.38,0.697,REP,Julia Letlow,50.88,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MA,REP,"DEATON, JOHN",58.34,0.6262,DEM,"Edward John ""Ed"" Markey",63.42,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-ME,REP,"COLLINS, SUSAN M.",65.1,0.7198,DEM,Troy Dale Jackson,52.99,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-MI,REP,"ROGERS, MICHAEL J",65.5,0.725,DEM,"Abdulrahman Mohamed El-Sayed ""Abdul"" El-Sayed",52.55,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+IL,REP,"TRACY, DON",57.31,0.611,DEM,Juliana Stratton,62.07,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+KS,REP,"MARSHALL, ROGER W",60.77,0.6609,DEM,Adam Hamilton,51.02,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+KY,REP,"BARR, GARLAND ANDY",64.53,0.7124,REP,"Garland ""Andy"" Barr",54.99,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+LA,REP,"LETLOW, JULIA",63.5,0.6986,REP,Julia Letlow,50.88,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MA,REP,"DEATON, JOHN",58.5,0.6284,DEM,"Edward John ""Ed"" Markey",63.78,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+ME,REP,"COLLINS, SUSAN M.",64.92,0.7175,DEM,Troy Dale Jackson,51.9,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+MI,REP,"ROGERS, MICHAEL J",65.2,0.7211,DEM,"Abdulrahman Mohamed El-Sayed ""Abdul"" El-Sayed",52.56,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
 MN,REP,"SCHWARZE, ADAM",53.3,0.5506,DEM,"Margaret ""Peggy"" Flanagan",53.72,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-MS,REP,"HYDE-SMITH, CINDY",58.25,0.6247,DEM,Scott Colom,49.38,True,Senate_Semilog_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.4%)
-MT,REP,"ALME, KURT",63.43,0.6976,REP,Kurt Alme,48.17,True,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 48.2%)
-NC,REP,"WHATLEY, MICHAEL",58.03,0.6216,DEM,Roy Asberry Cooper,58.75,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NE,REP,"RICKETTS, PETE",50.68,0.5104,REP,Pete Ricketts,50.14,False,Senate_Semilog_2024_Coefs,Y,Third-Party / Independent Challenger Matchup
-NH,REP,"SUNUNU, JOHN E",63.21,0.6947,DEM,"Christopher C. ""Chris"" Pappas",55.87,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-NJ,DEM,"BOOKER, CORY A.",53.1,0.5476,DEM,Cory A. Booker,62.66,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-NM,DEM,"LUJAN, BEN RAY",52.9,0.5445,DEM,Ben Ray LujÃ¡n,63.26,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-OH,REP,"HUSTED, JON",64.93,0.7175,DEM,Sherrod Brown,50.0,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-OK,REP,"HERN, KEVIN",72.48,0.807,REP,Kevin R. Hern,57.2,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-OR,REP,"SMITH, DAVID BROCK",52.53,0.5388,DEM,"Jeffrey Alan ""Jeff"" Merkley",58.07,False,Senate_Semilog_2024_Coefs,N,Valid match-up
-RI,REP,"MCKAY, RAYMOND TYLER MR",51.12,0.5172,DEM,"John Francis ""Jack"" Reed",66.78,False,Senate_Semilog_2024_Coefs,N,Valid match-up
-SC,REP,"GRAHAM, LINDSEY O.",62.01,0.6783,DEM,"Anne Lintzenich ""Annie"" Andrews",51.14,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-SD,REP,"ROUNDS, MIKE",65.95,0.7307,REP,"Marion Michael ""Mike"" Rounds",60.5,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-TN,REP,"HAGERTY, BILL",79.2,0.8698,REP,Bill Hagerty,55.08,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-TX,REP,"PAXTON, WARREN KENNETH JR.",64.81,0.716,DEM,James Talarico,55.06,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
-VA,DEM,"WARNER, MARK ROBERT",50.5,0.5076,DEM,Mark Robert Warner,61.6,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-WV,REP,"CAPITO, SHELLEY MOORE",69.31,0.7717,REP,Shelley Moore Capito,58.3,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
-WY,REP,"HAGEMAN, HARRIET",74.75,0.83,REP,Harriet Maxine Hageman,63.73,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+MS,REP,"HYDE-SMITH, CINDY",58.25,0.6248,DEM,Scott Colom,49.36,True,Senate_Semilog_2024_Coefs,Y,Plurality Win (<50% of Total Vote: 49.4%)
+MT,REP,"ALME, KURT",63.88,0.7037,REP,Kurt Alme,48.17,True,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary | Plurality Win (<50% of Total Vote: 48.2%)
+NC,REP,"WHATLEY, MICHAEL",57.63,0.6156,DEM,Roy Asberry Cooper,58.75,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NE,REP,"RICKETTS, PETE",50.67,0.5103,REP,Pete Ricketts,49.84,True,Senate_Semilog_2024_Coefs,Y,Third-Party / Independent Challenger Matchup | Plurality Win (<50% of Total Vote: 49.8%)
+NH,REP,"SUNUNU, JOHN E",58.41,0.6271,DEM,"Christopher C. ""Chris"" Pappas",55.87,False,Senate_Semilog_2024_Coefs,N,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+NJ,DEM,"BOOKER, CORY A.",53.38,0.5519,DEM,Cory A. Booker,62.66,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+NM,DEM,"LUJAN, BEN RAY",53.14,0.5481,DEM,Ben Ray LujÃ¡n,63.27,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+OH,REP,"HUSTED, JON",64.83,0.7163,DEM,Sherrod Brown,50.24,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+OK,REP,"HERN, KEVIN",72.83,0.8106,REP,Kevin R. Hern,57.2,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+OR,REP,"SMITH, DAVID BROCK",53.14,0.5481,DEM,"Jeffrey Alan ""Jeff"" Merkley",58.14,False,Senate_Semilog_2024_Coefs,N,Valid match-up
+RI,REP,"MCKAY, RAYMOND TYLER MR",50.27,0.5041,DEM,"John Francis ""Jack"" Reed",66.78,False,Senate_Semilog_2024_Coefs,N,Valid match-up
+SC,REP,"GRAHAM, LINDSEY O.",61.6,0.6726,DEM,"Anne Lintzenich ""Annie"" Andrews",51.14,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+SD,REP,"ROUNDS, MIKE",66.57,0.7385,REP,"Marion Michael ""Mike"" Rounds",60.5,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+TN,REP,"HAGERTY, BILL",78.24,0.8619,REP,Bill Hagerty,55.08,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+TX,REP,"PAXTON, WARREN KENNETH JR.",64.56,0.7127,DEM,James Talarico,55.06,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
+VA,DEM,"WARNER, MARK ROBERT",50.1,0.5016,DEM,Mark Robert Warner,61.6,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+WV,REP,"CAPITO, SHELLEY MOORE",69.7,0.7762,REP,Shelley Moore Capito,58.3,False,Senate_Semilog_2024_Coefs,Y,Valid match-up
+WY,REP,"HAGEMAN, HARRIET",74.31,0.8256,REP,Harriet Maxine Hageman,63.73,False,Senate_Semilog_2024_Coefs,Y,Open Seat Matchup | Formal Incumbent Outspent/Defeated in Primary
